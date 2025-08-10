@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Website</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="sarsha.css">
+    <link rel="preload" href="/fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body>
+  <div id="parent">
+    <!-- Created a fixed video that just has 0 opacity and just spawns in when hyper should -->
+    <video id="idk" class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/HyperSpeed-poster.jpg">
+            <source src="Assets/HyperSpeed.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Overlay -->
+    <div id="overlay">
+      <img src="Assets/Nebula.png" alt="Nebula Overlay"/>
+    </div>
+
+    <!-- Background -->
+    <div id="background">
+      <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
+        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+      </video>
+      <div id="hero-gradient"></div>
+    </div>
+
+    <!-- Scroll container -->
+    <div id="scroll-container">
+      <!-- Dark overlay for fades -->
+      <div id="dark-fade"></div>
+
+      <!-- Hero -->
+      <div id="hero-content" class="stage">
+        <h1>Sarsh<span class="a-font">a</span></h1>
+        <h2>&lt;Newton&gt;</h2>
+        <p>Designing warm, out of this world experiences</p>
+        <div class="lottie-wrapper">
+          <lottie-player src="Assets/ScrollArrows.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+        </div>
+      </div>
+
+      <!-- About -->
+      <div id="about-me-container" class="stage">
+        <div id="about-me">
+          <h2>Who Am I?</h2>
+          <p id="about-first">A UX and brand focused designer passionate about creating warm, out of this world experiences that feel human and memorable</p>
+          <p id="about-epic">Here, I'll show you</p>
+        </div>
+      </div>
+
+      <!-- Hyperspeed -->
+      <div id="hyper-speed-container">
+        <div id="hyper-speed" class="stage">
+          <!-- No hyperspeed video here. Too much work and I'm just a girl -->
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div id="projects">
+        <!-- <div class="spacer"></div> -->
+        <div id="projects-content">
+          <h2>Projects</h2>
+          <div id="caseStudies">
+            <div>
+              <img src="Assets/Oz.png" alt="Oz Project"/>
+            </div>
+            <div>
+              <img src="Assets/Thriller.png" alt="Thriller Project"/>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div id="contact">
+        <img src="Assets/Avatar.png" alt="Contact Me"/>
+      </div>
+    </div>
+  </div>
+<script>
+    // ===== Smooth scroll logic with rAF, minimal writes =====
+    const overlay = document.getElementById('overlay');
+    const stages = Array.from(document.querySelectorAll('.stage'));
+    const darkFade = document.getElementById('dark-fade');
+    const aboutDesc = document.getElementById('about-first');
+    const aboutEpic = document.getElementById('about-epic');
+    const about = document.getElementById('about-me-container');
+
+    let ticking = false;
+    let vw = window.innerWidth;
+    let vh = window.innerHeight;
+
+    const minWidth = 360, maxWidth = 1920, minMult = 0.8, maxMult = 1.2;
+
+    function calcZoomMultiplier(w){
+      const width = Math.min(Math.max(w, minWidth), maxWidth);
+      return minMult + (maxMult - minMult) * ((width - minWidth) / (maxWidth - minWidth));
+    }
+
+    const last = {
+      overlayHidden: null,
+      stageOpacity: new Map(),
+      darkFadeOpacity: null,
+      aboutDescOpacity: null,
+      aboutEpicOpacity: null,
+    };
+
+    function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
+    function clamp01(v){ return v < 0 ? 0 : v > 1 ? 1 : v; }
+
+    function onScrollFrame(){
+        ticking = false;
+
+        // READS
+        const y = window.scrollY;
+        const sectionHeight = vh * (stages.length + 1 );
+        const progress = Math.min(y / sectionHeight, 1);
+        const segment = 1 / stages.length;
+        const currentIndex = Math.floor(progress / segment);
+        const localProgress = (progress % segment) / segment;
+        const zoomMultiplier = calcZoomMultiplier(vw);
+
+		
+
+        // WRITES: Stage opacity (default: only the current stage is fully visible)
+        stages.forEach((stage, i) => {
+            // default for non-hyperspeed stages
+            let opacityVal = (i === currentIndex) ? 1 : 0;
+
+            // SPECIAL CASE: Hyperspeed stage (index 2) – it should be 1 only while on screen
+            if (i === 2) {
+            const rectHyper = stage.getBoundingClientRect();
+            const onScreen = rectHyper.bottom > 0 && rectHyper.top < vh;
+            opacityVal = onScreen ? 1 : 0; // no extra fades; video handles visuals
+            }
+
+            if (last.stageOpacity.get(stage) !== opacityVal) {
+            stage.style.opacity = opacityVal;
+            stage.style.pointerEvents = opacityVal > 0.05 ? 'auto' : 'none';
+            last.stageOpacity.set(stage, opacityVal);
+            }
+      });
+
+        // Overlay zoom during stage 0 (avoid display toggling)
+        const shouldHideOverlay = currentIndex !== 0;
+        if (last.overlayHidden !== shouldHideOverlay) {
+            overlay.classList.toggle('is-hidden', shouldHideOverlay);
+            last.overlayHidden = shouldHideOverlay;
+        }
+        if (!shouldHideOverlay) {
+            const t = easeOutCubic(localProgress);
+            const scale = 1 + t * zoomMultiplier;
+            overlay.style.transform = `scale(${scale})`;
+        }
+
+        // ===== PHASED BLACKOUT as a scene transition (purple → black → purple) =====
+        // Blackout sits UNDER hyperspeed (z-index lower than the stage) and is only used to
+        // fade to the black background before HyperSpeed appears, and to fade back afterward.
+        const hyperEl = document.getElementById('hyper-speed-container');
+        const rectH = hyperEl.getBoundingClientRect();
+        const aboutH = about.getBoundingClientRect();
+        const idk = document.getElementById('idk');
+
+        // how much scroll distance (in px) to use for pre/post fades
+        const enterSpan = 4 * vh; 
+        const exitSpan  = 0.6 * vh; 
+
+        let blackout = 0;
+        hyperEl.style.opacity = 0;
+
+        // About section micro-fades (independent of blackout)
+        if (currentIndex === 1) {
+            const desc = Math.min(localProgress / 0.5, 1);
+            if (last.aboutDescOpacity !== desc) { aboutDesc.style.opacity = desc; last.aboutDescOpacity = desc; }
+            let epic = (localProgress - 0.3) / 0.5; epic = Math.max(Math.min(epic, 1), 0);
+            if (last.aboutEpicOpacity !== epic) { aboutEpic.style.opacity = epic; last.aboutEpicOpacity = epic; }
+            const pIn = clamp01((enterSpan - aboutH.bottom) / enterSpan);
+            blackout = pIn; // 0 → 1
+            console.log(`About section fade: ${aboutH.bottom}`);
+        }
+        // PRE-ENTER: HyperSpeed is below the viewport (top > 0). As it approaches the top edge within
+        // enterSpan, ramp blackout 0 → 1. Once HyperSpeed actually hits/pins at the top, blackout turns off.
+        if (rectH.top > 40) {
+            const pIn = clamp01((enterSpan - aboutH.bottom) / enterSpan);
+            blackout = pIn; // 0 → 1
+            console.log(`About section fade: ${aboutH.bottom}`);
+            idk.style.opacity = 0; // fade in the video
+        }
+
+        if(rectH.top <= 40){
+            const pIn = clamp01((enterSpan - rectH.top) / enterSpan);
+            idk.style.opacity = pIn;
+            blackout = 1;
+            console.log(pIn)
+        }
+        if (rectH.bottom < window.innerHeight) {
+            // blackout: unchanged fade rate
+            const pOut = clamp01(rectH.bottom / exitSpan); // 1 → 0
+            blackout = pOut;
+
+            // hyperEl: finish fading before it enters view
+            const preEntryBuffer = 80; // px below viewport to be fully invisible
+            const fadeStart = exitSpan;
+            const fadeEnd = window.innerHeight + preEntryBuffer; // opacity 0 before visual entry
+
+            const cutoff = clamp01(fadeEnd / fadeStart);
+
+            // Remap pOut so it fades 1 → 0 between fadeStart and fadeEnd
+            let hyper = (cutoff < 1)
+                ? clamp01((pOut - cutoff) / (1 - cutoff))
+                : 0;
+
+            // Apply easing for smoother fade (0.5–0.8 = slower fade, 1 = linear)
+            hyper = Math.pow(hyper, 0.6);
+
+            // Prevent tiny leftover opacity from showing
+            idk.style.opacity = hyper < 0.02 ? 0 : hyper;
+
+            console.log(`blackout tracker: ${pOut}`, `hyper opacity: ${hyper}`);
+        }
+        if (last.darkFadeOpacity !== blackout) {
+        darkFade.style.opacity = blackout;
+        last.darkFadeOpacity = blackout;
+      }
+    }
+
+    function requestTick(){ if (!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); } }
+    window.addEventListener('scroll', requestTick, { passive: true });
+    window.addEventListener('resize', () => { vw = window.innerWidth; vh = window.innerHeight; requestTick(); });
+
+    // initial paint
+    requestTick();
+
+    // Optional: defer Lottie if needed
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(() => {
+        // place any heavy lazy inits here if needed
+      });
+    }
+
+    
+  </script>
+</body>
+</html>

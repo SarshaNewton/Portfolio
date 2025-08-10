@@ -1,0 +1,181 @@
+ :root { --ease-out: cubic-bezier(.22,1,.36,1); }
+
+    /* Base */
+    html, body { height: 100%; }
+    body{
+      position: relative;
+      font-family: 'Century Gothic', sans-serif;
+      color: grey;
+      padding: 0;
+      margin: 0;
+      overflow-x: hidden;
+      background: #000; /* ensures behind video is dark */
+    }
+    h1{
+      font-family: 'Starbim', sans-serif;
+      font-size: 7rem;
+      font-weight: 400;
+      color: #EB008C;
+    }
+    h2{
+      font-family: 'Backso', sans-serif;
+      font-size: 3rem;
+      font-weight: 400;
+      color: #FF71C5;
+    }
+    img{ object-fit: cover; }
+    a{ text-decoration: none; }
+
+    /* Layout */
+    #parent{ top: 0; width: 100%; }
+
+    /* Overlay (avoid display:none; fade with class) */
+    #overlay{
+      z-index: 4;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100vh;
+      pointer-events: none;
+      transform-origin: center;
+      will-change: transform;
+      transform: translateZ(0);
+      opacity: 1; visibility: visible;
+      transition: opacity .3s var(--ease-out), visibility 0s linear .3s;
+    }
+    #overlay.is-hidden{ opacity: 0; visibility: hidden; }
+    #overlay img{ width: 100%; height: 100%; object-fit: cover; object-position: center; }
+
+    /* Background */
+    #background{
+      position: fixed; inset: 0; height: 100vh; overflow: hidden; z-index: 0;
+    }
+    .video-background{
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2;
+      transform: translateZ(0);
+    }
+    #hero-gradient{
+      position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(to top, rgb(103, 0, 110), rgb(220, 1, 234));
+      opacity: 0.25;
+    }
+
+    /* Scroll container */
+    #scroll-container{ position: relative; display: block; z-index: 2; width: 100%; }
+    #scroll-container p{ color: white; font-size: 18px; }
+
+    /* Sticky stages */
+    #intro { height: 160vh; position: relative; }
+
+    #hero-content{
+      position: sticky; top: 0; z-index: 2;
+      height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+    }
+    #hero-content h1{ margin-bottom: 0; }
+    #hero-content h2{ font-size: 5rem; margin-top: -20px; margin-bottom: 0; }
+    #hero-content p{ margin-top: 0; }
+
+    #dark-fade{
+      position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 1;
+      will-change: opacity;
+      transition: opacity .4s var(--ease-out);
+    }
+
+    #about-me-container{
+      opacity: 0; position: relative; top: 0; height: 500vh; z-index: 2;
+      text-align: center; display: flex; justify-content: center;
+      will-change: opacity; contain: layout paint;
+    }
+    #about-me{
+      position: sticky; inset: 0; min-height: 100vh; height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    #about-me p{ margin: 10px; }
+
+    #idk{ opacity: 0; transition: opacity .5s var(--ease-out); position:fixed; z-index: 999; pointer-events: none;}
+    /* Fix: this was missing '#' before; it never matched */
+    #about-first{ opacity: 0; transition: opacity .5s var(--ease-out); }
+    #about-epic{ opacity: 0; transition: opacity .5s var(--ease-out); }
+
+    #hyper-speed-container{position:relative; height:300vh; width:100%; height:200vh;}
+    #hyper-speed{ position: sticky; height: 100vh; width: 100%; top: 0; z-index: 2; }
+
+    #projects{ position: sticky; width: 100%; }
+    #projects-content{ height: 100vh; }
+
+    #caseStudies{ display: grid; grid-template-columns: 1fr 1fr; gap: 0; place-items: center; }
+    @media (max-width: 768px){ #caseStudies{ grid-template-columns: 1fr; } }
+
+    /* Gradient hover border via pseudo-element to reduce heavy repaints */
+    #caseStudies img{
+    width: 90%;
+    height: auto;
+    border: 20px solid transparent;
+    border-radius: 40px;    
+    background: none;
+    transition: transform 0.5s ease, background 0.5s ease;
+}
+    #caseStudies img:hover{
+        transform:  rotate(5deg);
+        border: 20px solid transparent;
+        background: linear-gradient(white, white) padding-box, linear-gradient(
+            var(--angle),
+            #EB008C,
+            #FF71C5
+          ) border-box;
+        animation: 8s rotate linear infinite;
+    }
+    @keyframes rotate {
+        to {
+            --angle: 360deg;
+        }
+    }
+    @property --angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+    }
+
+    #contact{ 
+		width: 100px; 
+		height: 100px; 
+		position: absolute; 
+		bottom: 30px; 
+		right: 20px; 
+	}
+    #contact:hover{ 
+		transform: scale(1.1); 
+		transition: transform .3s var(--ease-out); 
+	}
+    #contact img{ 
+		width: 100%; 
+		height: 100%; 
+		object-fit: contain; 
+	}
+
+    #nav{ 
+		display: flex; 
+		width: 100%; 
+		align-items: center; 
+		justify-content: space-evenly; 
+	}
+    .nav-item{ 
+		padding: 0 20px; 
+		text-align: center; 
+		width: 100%; 
+		border-right: 2px solid white; 
+	}
+
+    /* Utility */
+    .lottie-wrapper{ display: flex; justify-content: center; }
+    .a-font{ font-family: 'Backso', sans-serif; display: inline-block; }
+    .spacer{ height: 50vh; }
+
+    /* Stages */
+    .stage{ opacity: 1; position: relative; transition: opacity .5s var(--ease-out); will-change: opacity, transform; contain: layout paint; }
+    .stage.unactive{ opacity: 0; pointer-events: none; }
+
+    /* Faders */
+    .fade-section{ opacity: 0; transition: opacity .6s var(--ease-out); }
+    .fade-section.visible{ opacity: 1; }
+    .fade-line{ opacity: 0; transition: opacity .8s var(--ease-out); }
+    .fade-line.visible{ opacity: 1; }
