@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Naughty Design Spotlight </title>
+        <link rel="icon" type="image/x-icon" href="Logo.ico">
+        <link rel="stylesheet" href="main.css">
+        <link rel="stylesheet" href="casestudies.css">
+        <link rel="stylesheet" href="naughty.css">
+        <link rel="stylesheet" href="casestudy-carousel.css">
+        <link rel="preload" href="/fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+    </head>
+    <body id="naughty" class="case-study">
+        <!-- Go Back -->
+        <div id="menu">
+            <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
+                <img src="/Assets/avatar.png" alt="Open menu"/>
+            </button>
+        </div>
+
+        <aside id="side-nav" hidden role="dialog" aria-modal="true" aria-labelledby="menu-button">
+            <div class="click-collector" hidden></div>
+            <div id="side-nav-panel">
+                <div id="close-menu" hidden>
+                    <button id="close-button" aria-label="Close menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#ffffff" width="28" height="28" class="size-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
+                <a class="side-nav-item" href="about.html"><p>About</p></a>
+                <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+
+                <!-- Background inside panel -->
+                <div >
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
+                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    </video>
+                    <div class="gradient"></div>
+                </div>
+            </div>
+        </aside>
+
+        <div id="slide-container">
+            <div class="click-collector" hidden></div>
+            
+            <div class="intro" id="naughty-intro">
+                <div class="intro-content">
+                    <img id="intro-logo" src="/Assets/Naughty/esnlogo2.png" alt="ESN logo"/>
+                    <p id="intro-description">ESN Timisoara Mascot Design</p>
+                    <div class ="role-snapshot">
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0M12 12.75h.008v.008H12v-.008Z" />
+                            </svg>
+                            <p>ESN Timisoara</p>  
+                        </div>
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                            </svg>
+                            <p>5 hours</p>  
+                        </div>
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+                            </svg>
+                            <p>August 2025</p>  
+                        </div>
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                            </svg>
+                            <p>Brand Designer</p>  
+                        </div> 
+                    </div>
+                </div>
+                <div class="intro-image">
+                    <img class="mockup" src="/Assets/Naughty/naughtymockup.png" alt="Naughty mockup"/>
+                </div>
+            </div>
+
+            <div class="content-container">
+                <div class = "content the-problem">
+                    <h3>The Problem</h3>
+                    <p>Without a digital version of Naughty the Sheep, ESN Timisoara’s mascot, members <span class="bolded">were unable to incorporate him</span> into promotional or instructional materials. This often led to the use of unrelated characters, <span class="bolded">weakening brand consistency.</span></p>
+                </div>
+
+                <!-- Overview -->
+                <div class="heading" id="explanation">
+                    <h3>Wait, What's A Naughty?</h3>
+                </div>
+
+                <div class="content"> 
+                    <div class="explained blurb">      
+                        <p>Every ESN chapter has a mascot, but for ESN Timisoara, Naughty the Sheep is more than just a symbol—he’s part of the family. From events to social media, Naughty’s presence brings a playful charm to everything we do. He even has his own <a class="underlined" href="https://www.instagram.com/naughtimi_esn/">instagram!</a></p>
+                    </div>
+
+                    <div class="flex-container">
+                        <div class="flex-item">
+                            <img class="rounded" src="/Assets/Naughty/naughtyoutside.png" alt="Accessibility Considerations"/></a>
+                        </div>
+                        <div class="flex-item">
+                            <h3>So Why Flatten Naughty?</h3>        
+                            <p>Recently, the new board of ESN Timisoara decided to step up our communications, both internal and external. One of the main challenges among volunteers has been a lack of understanding of the organization’s internal procedures. To address this, we agreed that engaging informational materials should be created to better inform our team.</p>
+                            <p>Last mandate, while serving as Events Counselor, I created such materials featuring a character to present the information in a more approachable and fun way. However, without a digital version of Naughty I had to use a random character, thus weakening both our brand identity and the impact of the material. Naughty’s absence was also felt in PR campaigns, where he could have played a key role in strengthening our external image.</p>
+                            <p>Now, as Events Manager and with even more informational content and amazing PR campaigns planned, I decided it was finally time to give Naughty a digital facelift.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- The process -->
+                <div class="heading" id="process">
+                    <h3>The Process: <br/><span>Inspiration, Ideation, Design</span></h3>
+                </div>
+
+                <div class="content">
+                    <div class="tools-container">
+                        <!-- The Tools -->
+                        <p class="font-25 bolded">Tools Used</p>
+                        <div class="tools-used">
+                            <div class="tool-item">
+                                <div class="tool-icon"><img src="/Assets/Naughty/pennpaper.png" alt="Pen and Paper"></div>
+                                    <p>Pen and Paper</p>
+                                    <span class="tooltip">Nothing beats good ole pen n'paper. Used for quick sketches of the initial concept</span>
+                                </div>
+                                <div id="illustrator" class="tool-item">
+                                    <div class="tool-icon"><img src="/Assets/Naughty/illustrator.png" alt="Illustrator Icon"/></div>
+                                    <p>Illustrator</p>
+                                    <span class="tooltip">Used to transform sketches into polished illustrations</span>
+                                </div>
+                                <div id="figma" class="tool-item">
+                                    <div class="tool-icon"><img src="/Assets/Naughty/figma.png" alt="Figma Icon"/></div>
+                                    <p>Figma</p>
+                                    <span class="tooltip">Used to create mockups and posters</span>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <!-- Naughty Design Process -->
+                    <div class="inspo-board">
+                        <img class="zoomable" src="/Assets/Naughty/inspoboard.png"/>
+                    </div>
+
+                    <div class="flex-container">
+                        <div class="flex-item">
+                            <h3>Vibe Check</h3>
+                            <p>The first step was defining Naughty’s digital style. Since he would need to appear in multiple poses with a variety of expressions, I opted for a simple, clean design that could be easily replicated. The focus was on amplifying his cuteness to make him approachable, friendly, and engaging. The perfect combo for both informational materials and PR campaigns.</p>
+                        </div>
+                        <div class="flex-item">
+                            <h3>References and Inspiration</h3>
+                            <p>With Naughty’s style finalized, I explored the ESN archives for inspiration. I aimed to stay as true as possible to his physical appearance, but ended up incorporating an old, decommissioned logo I found during my search as a nod to the volunteers who paved the path before us.</p>
+                        </div>
+                    </div>
+
+                    
+
+                    <div class="flex-container">
+                        <div class="flex-item">
+                            <h3>Sketch Him!</h3>
+                            <p>Next came sketches. Surprisingly it only took two iterations before Naughty was looking exactly like I wanted, clean and cute.</p>
+                        </div>
+                        <div class="flex-item center-image">
+                            <img class="rounded eighty" src="/Assets/Naughty/sketches.jpg
+                            " alt="Naughty Sketches"/>
+                        </div>
+                    </div>
+
+                    <div class="flex-container right">
+                        <div class="flex-item">
+                            <img class="rounded" src="/Assets/Naughty/simplenaughty.png" alt="Naughty Sketches"/>
+                        </div>
+                        <div class="flex-item">
+                            <h3>Vectorize Him!</h3>
+                            <p>Next came the vectorization process. I used Adobe Illustrator to trace the sketches and create clean, scalable vector graphics. This step was crucial for ensuring that Naughty would look great at any size, from small icons to large banners.</p>
+                        </div>
+                    </div>
+
+                    <div class="top-margin-20">
+                        <h3>Render Him!</h3>
+                        <p>Finally, I brought Naughty to life by adding more details such as shadows and his iconic ESN badge. It was at this step that I decided to use the old Naughty logo as a subtle background element, paying homage to the character's history while giving him a fresh new look.</p>
+                    </div>
+    
+                </div>
+
+                <div class="heading" id="content-intro">
+                    <h3>Here's Naughty!</h3>
+                </div>
+
+                <div class="content" id="tada-naughty">
+                    <img class="zoomable" src="/Assets/Naughty/fabulousnaughty.png" alt="Tada Naughty"/>
+                </div>
+
+                <div class="top-margin-20">
+                    <div class="casestudy-carousel">
+                        <button class="casestudy-carousel-btn prev">&#10094;</button>
+                        <div class="casestudy-carousel-track">
+                            <div class="casestudy-carousel-slide"><img src="/Assets/Naughty/normalnaughty.png" class="zoomable" alt="Normal Naughty Pose"></div>
+                            <div class="casestudy-carousel-slide"><img src="/Assets/Naughty/leftpointingnaughty.png" class="zoomable" alt="Left Pointing Naughty Pose"></div>
+                            <div class="casestudy-carousel-slide"><img src="/Assets/Naughty/rightpointingnaughty.png" class="zoomable" alt="Right Pointing Naughty Pose"></div>
+                            <div class="casestudy-carousel-slide"><img src="/Assets/Naughty/mewingnaughty.png" class="zoomable" alt="Mewing Naughty Pose"></div>
+                            <div class="casestudy-carousel-slide sixty-percent"><img src="/Assets/Naughty/regularnaughty.png" class="zoomable" alt="Normal Naughty Face"></div>
+                            <div class="casestudy-carousel-slide sixty-percent"><img src="/Assets/Naughty/pleasednaughty.png" class="zoomable" alt="Starry Eyed Naughty Face"></div>
+                            <div class="casestudy-carousel-slide sixty-percent"><img src="/Assets/Naughty/starryeyednaughty.png" class="zoomable" alt="Starry Eyed Naughty Face"></div>
+                            <div class="casestudy-carousel-slide sixty-percent"><img src="/Assets/Naughty/huhnaughty.png" class="zoomable" alt="Confused Naughty Face"></div>
+                            <div class="casestudy-carousel-slide sixty-percent"><img src="/Assets/Naughty/cryingnaughty.png" class="zoomable" alt="Crying Naughty Face"></div>
+                            <div class="casestudy-carousel-slide sixty-percent"><img src="/Assets/Naughty/chadnaughty.png" class="zoomable" alt="Mewing Naughty Face"></div>
+                        </div>
+                        <button class="casestudy-carousel-btn next">&#10095;</button>
+                    </div>
+                </div>
+
+                <div class="heading" id="conclusion">
+                        <h3>The Conclusion: <br/><span>Outcomes and Next Steps</span></h3>
+                </div>
+
+                <div class="content">
+                    <h3>Outcomes</h3>
+                    <p>Naughty is now the star of all our informational material with plans to make his face into cute pins that volunteers can earn and feature him on some upcoming promotional materials</p>
+
+                    <h3>Next Steps</h3>
+                    <p>I plan on expanding Naughty's poses and digital wardrobe. Adding looks for Christmas, New Years, Easter, etc with new poses to match and to meet the needs of the PR team and other departments.
+                        Naughty is now digitally and physically promotional material.
+                    </p>
+                </div>
+            </div>
+        </div>    
+        <div id="zoomed" class="zoom-overlay" role="dialog" aria-modal="true">
+                <img id="zoomed-image" src="" alt=""/>
+        </div>
+        <script src="zoom.js"></script>
+        <script src="side-menu.js"></script>
+        <script src="casestudy-carousel.js"></script>
+    </body>

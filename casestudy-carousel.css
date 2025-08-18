@@ -1,0 +1,69 @@
+.casestudy-carousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+  height: 420px; /* Set fixed height */
+}
+
+.casestudy-carousel-track {
+  display: flex;
+  gap: 1rem;
+  transition: transform 0.5s ease;
+  height: 100%;
+}
+
+.casestudy-carousel-slide {
+  flex: 0 0 auto;
+  width: calc(100% - 10vw);
+  max-width: 360px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.casestudy-carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.casestudy-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: white;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.casestudy-carousel-btn.prev { left: 10px; }
+.casestudy-carousel-btn.next { right: 10px; }
+
+@media (max-width: 768px) {
+  .casestudy-carousel {
+    padding: 0;
+    height: 360px;
+  }
+  .casestudy-carousel-track {
+    gap: 0;
+  }
+  .casestudy-carousel-slide {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+.sixty-percent img{
+  width: 60%;
+  height: auto;
+}

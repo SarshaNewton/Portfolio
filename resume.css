@@ -1,0 +1,164 @@
+#resume .video-background,
+#resume .gradient {
+    position: fixed;
+    height: 100vh;
+}
+#resume #nav {
+    position: fixed;
+    z-index: 1;
+    margin-bottom: 0px;
+}
+
+#download{
+    position: fixed;
+    top: 40px;
+    right: 80px;
+    z-index: 6;
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+#download img{
+    width: 50px;
+}
+#download:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#spine{
+    position: fixed;     
+    top: 50px;
+    bottom: 10vh;
+    left: 80px;         
+    width: 0;
+    border-left: 2px dashed rgba(255, 255, 255, 0.5);
+    z-index: 0;    
+}
+@media (max-width: 768px) {
+    #spine {
+        left: 45px;
+    }
+}
+#nav-rocket{
+    position: absolute;
+    width: 70px;
+    left: -65px;
+}
+#nav-rocket{
+    cursor: grab;
+}
+@media (max-width: 768px) {
+    #nav-rocket {
+        left: -60px;
+    }
+}
+.star{
+    position: absolute;
+    left: -11px;
+    opacity: 0.9;
+    z-index: 1;
+    display: flex;
+    gap: 10px;
+}
+.star:hover{
+    cursor: pointer;
+}
+.star img{
+    width: 20px;
+    object-fit: contain;
+}
+.star-label{
+    text-align: center;
+    font-size: 14px;
+    visibility: visible;
+}
+@media (max-width: 768px) {
+    .star-label{
+        visibility: hidden;
+    }
+}
+
+
+#resume-container{
+    position: fixed;         
+    top: 50px;              
+    right: 0;                
+    bottom: 10vh;           
+    width: 80%;
+    overflow-y: auto;        
+    padding-right: 50px;
+    z-index: 2;
+    height: auto;
+       
+}
+#resume-container::-webkit-scrollbar {
+  display: none;
+}
+@media (max-width: 1088px) {
+    #resume-container {
+        padding-right: 0;
+    }
+}
+
+.resume-items{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    width: 100%;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+@media (max-width: 1088px) {
+    .resume-items {
+        justify-content: left;
+        gap: 20px;
+    }
+}
+.resume-items img{
+    width: 150px;
+}
+
+#education, #experience, #skills, #projects {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#experience, #skills, #projects{
+    margin-top: 150px;
+}
+
+.card {
+    padding: 10px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    width: 300px;
+    height: 400px;
+    background-color: rgba(0, 0, 0, 0.327);
+}
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+@media (max-width: 874px) {
+    .card {
+        width: 100%;
+        height: auto;
+    }
+}
+.card ul{
+    width: 80%;
+    text-align: left;
+}
+.card.top {
+    justify-content: right;
+}
+
+.card.top.auto{
+    height: auto;
+}

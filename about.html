@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>About</title>
+        <link rel="icon" type="image/x-icon" href="Logo.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="main.css">
+        <link rel="stylesheet" href="about.css">
+        <link rel="preload" href="/fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+    </head>
+    <body id="about" class="about">
+        <!-- Go Back -->
+        <div id="menu">
+            <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
+                <img src="/Assets/avatar.png" alt="Open menu"/>
+            </button>
+        </div>
+
+        <aside id="side-nav" hidden role="dialog" aria-modal="true" aria-labelledby="menu-button">
+            <div class="click-collector" hidden></div>
+            <div id="side-nav-panel">
+                <div id="close-menu" hidden>
+                    <button id="close-button" aria-label="Close menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#ffffff" width="28" height="28" class="size-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
+                <a class="side-nav-item" href="about.html"><p>About</p></a>
+                <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+
+                <!-- Background inside panel -->
+                <div >
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
+                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    </video>
+                    <div class="gradient"></div>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- <div id="overlay">
+                <img src="Assets/About/croppedpalms.png" alt="Palms Overlay"/>
+        </div> -->
+
+        
+
+        <div id="slide-container">
+            <div id="about-hero">
+                <h2>It's me <br/> Sarsha... <br/>Again!</h2>
+                <video class="video-background" autoplay muted loop playsinline preload="auto">
+                    <source src="Assets/About/waves.mp4" type="video/mp4" />
+                </video>
+            </div>
+
+            <div id="about-content">
+                <div class="deco-container">
+                    <img id="starfish" src="Assets/About/starfish.png" alt="Starfish"/>
+                </div>
+                
+
+                <div class="flex-container first-flex">
+                    <div class="flex-item about-text">
+                        <p>Born and raised on the beautiful Spice Island of Grenada (really small Caribbean island), I moved to Romania to pursue a degree in Computer Science.</p>
+                    </div>
+                    <div class="flex-item">
+                        <img src="Assets/About/gndtoro.png" alt="Grenada to Romania"/>
+                    </div>
+                </div>
+
+                <div class="deco-container">
+                    <img id="sandbucket" src="Assets/About/sandbucket.png" alt="Sand Bucket"/>
+                    <img id="flippyflops" src="Assets/About/flipflops.png" alt="Flip Flops"/>
+                </div>
+
+                <div class="flex-container right">
+                    <div class="flex-item">
+                        <img src="Assets/About/techcreativity.png" alt="Tech + Creativity"/>
+                    </div>
+                    <div class="flex-item about-text-right">
+                        <p>I’ve always been a creative person and a tech lover, so when I discovered frontend development and UX, it felt like God himself had handed me a gift. I love how human UX while still being technologically forward and all about optimizing experiences with new tools.</p>
+                    </div>
+                </div>                
+
+                <div id="towel-container" class="flex-container">
+                    <div id="towel" class="flex-item about-text">
+                        <img src="Assets/About/towel.png" alt="Towel"/>
+                        <p>You’ve probably noticed my website is a bit… spacey. That’s because I love space. I can talk for hours about black holes or what’s really at the core of Jupiter. (Fun fact: I only barely chose Computer Science over Physics.)</p>
+                    </div>
+                    <div id="towel-pair" class="flex-item">
+                        <img class="itsbig" src="Assets/About/spacegorl.png" alt="Astronaught"/>
+                    </div>
+                </div>
+
+                <div class="deco-container">
+                    <img id="starfish" src="Assets/About/starfish.png" alt="Starfish"/>
+                    <img id="coconuts" src="Assets/About/coconuts.png" alt="Coconuts"/>
+                </div>
+                
+
+                 <div class="flex-container right">
+                    <div class="flex-item">
+                        <img class="itsbig" src="Assets/About/shadeslogo.png" alt="Shades"/>
+                    </div>
+                    <div class="flex-item about-text-right">
+                        <p>And of course, the shades. They're my go to accessory and a critical part of any outfit. The pair my avatar wears is an actual pair I own and if they break, I fear I might too.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="get-in-touch">
+                <h2>Let's Connect!</h2>
+                <div id="social-links">
+                    <img class="sparkles" src="Assets/About/sparkles.png" alt="Sparkles"/>
+                    <a href="https://www.linkedin.com/in/sarsha/"><img src="Assets/About/linkedin.png" alt="LinkedIn"/></a>
+                    <a href="https://github.com/SarshaNewton"><img src="Assets/About/git.png" alt="GitHub"/></a>
+                    <a href="mailto:sarsha.newton@gmail.com"><img src="Assets/About/gmail.png" alt="Email"/></a>
+                    <img class="sparkles-right" src="Assets/About/sparkles.png" alt="Sparkles"/>
+                </div>
+            </div>
+        </div>
+
+        <script src="side-menu.js" type="module"></script>
+    </body>
+</html>

@@ -1,0 +1,47 @@
+/* Oz Specific Styles */
+#oz h2{
+    color: #7CA3FF;
+}
+/* #oz{
+    background-color: #FFFAED;
+} */
+#oz #slide-container{
+    background-color: #FFFAED;
+} 
+#oz-intro{
+    background: linear-gradient(to top, #FFFAED, #FFFFFF);
+    background-image: 
+        url('/Assets/Oz/ozdesign.png'),
+        linear-gradient(to top, #FFFAED, #FFFFFF);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: contain;
+}
+#oz .tile-list li {
+    color: #03226b;
+    background-color: #3563ce52;
+}
+#oz .role-item{
+    background-color: #FFCE5F;
+}
+#oz #content-intro{
+    background: linear-gradient(var(--angle), #FDB614, #C07E4C);
+}
+#oz #content-intro h3{
+  font-family: "Magical Neverland";
+  color: white;
+}
+#oz tool.container{
+    margin:60px 0;
+}
+#oz-original{
+    margin-top: 20px;
+    width: 100%
+}
+#oz #zoomed img{
+    background-color: #f5faff;
+}
+#goals .tile-list li{
+    color: #03226b;
+    background-color: #3563ce92;
+}

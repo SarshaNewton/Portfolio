@@ -1,0 +1,102 @@
+/* Layout */
+    #parent{ top: 0; width: 100%; }
+    #home{
+      overflow-y: scroll;
+      overflow-x: hidden;
+      -ms-overflow-style: none;
+  }
+
+  body::-webkit-scrollbar {
+    display: none;
+  }
+    
+   
+
+    /* Background */
+    #background{
+      position: fixed; inset: 0; height: 100vh; overflow: hidden; z-index: 0;
+    }
+    .gradient{
+      box-shadow: none;
+    }    
+
+    /* Scroll container */
+    #scroll-container{ position: relative; display: block; z-index: 2; width: 100%; }
+    #scroll-container p{ color: white; font-size: 18px; }
+
+    /* Sticky stages */
+    #intro { height: 160vh; position: relative; }
+
+    #hero-content{
+      position: sticky; top: 0; z-index: 2;
+      height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+    }
+    #hero-content h1{ margin-bottom: 0; }
+    #hero-content h2{ font-size: 5rem; margin-top: -20px; margin-bottom: 0; }
+    #hero-content p{ margin-top: 0; }
+
+    #dark-fade{
+      position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 1;
+      will-change: opacity;
+      transition: opacity .4s var(--ease-out);
+    }
+
+    #about-me-container{
+      opacity: 0; 
+      position: relative; 
+      top: 0; 
+      height: 300vh; 
+      z-index: 2;
+      text-align: center; 
+      display: flex; 
+      justify-content: center;
+      will-change: opacity; contain: layout paint;
+    }
+    #about-me{
+      position: sticky; 
+      inset: 0; 
+      min-height: 100vh; 
+      height: 100vh;
+      display: flex; 
+      flex-direction: column; 
+      align-items: center; 
+      justify-content: center;
+    }
+    #about-me p{ 
+        margin: 10px;
+        font-size: 22px;
+        width: 80%;
+    }
+    @media (max-width: 768px) {
+        #about-me p{
+            font-size: 16px;
+            width: 100%;
+        }
+    }
+
+    #idk{ opacity: 0; transition: opacity .5s var(--ease-out); position:fixed; z-index: 999; pointer-events: none;}
+    /* Fix: this was missing '#' before; it never matched */
+    #about-first{ opacity: 0; transition: opacity .5s var(--ease-out); }
+    #about-epic{ opacity: 0; transition: opacity .5s var(--ease-out); }
+
+    #hyper-speed-container{position:relative; height:300vh; width:100%; height:200vh;}
+    #hyper-speed{ position: sticky; height: 100vh; width: 100%; top: 0; z-index: 2; }
+
+    #projects-container{ 
+		position: sticky; 
+		width: 100%; 
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		height: 100vh;
+	}
+
+  @media (max-width: 768px) {
+    h1{
+      font-size: 4rem;
+    }
+    h2{
+      font-size: 2rem;
+    }
+  } 
