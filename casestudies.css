@@ -1,3 +1,6 @@
+body{
+    color: #4f4f4f;
+}
 .case-study h3{
     font-size: 2rem;
 }
@@ -5,9 +8,6 @@
     font-size: 2rem;
     font-weight: bolder;
     margin-bottom: 10px;
-}
-.case-study p{
-    color: #4f4f4f;
 }
 
 #content-intro{
@@ -169,6 +169,11 @@
     background-image: url('/Assets/starsmotif4.svg');
     
 }
+#confidential{
+    background-image: url('/Assets/confidential.svg');
+    background-repeat: repeat;
+    background-size: 30px 50px;
+}
 .inspo-board{
     width: 100%;
     display: flex;
@@ -244,7 +249,6 @@
         flex-direction: column-reverse;
         justify-content: center;
         text-align: center;
-        padding: 10px;
         gap: 0.5rem;
     }
     .intro-content{
@@ -256,9 +260,6 @@
     }
     .role-item{
         font-size: 12px;
-    }
-    .content{
-        width: 70%;
     }
     .hero-statement h3{
         font-size: 3rem;
@@ -279,6 +280,21 @@
         width: clamp(150px, 45%, 500px); /* scale between 150px and 500px */
         height: auto;
     }
+}
+@media (max-width: 400px) {
+    #content-intro h3{
+        font-size: 2.7rem !important;
+    }
+    .content{
+        width: 100%;
+    }
+    .flex-container, .flex-containerd, .centered-container, .wireframes, .paragraph{
+         padding: 0px 10px;
+    }
+    .rounded{
+        border-radius: 20px !important;
+    }
+
 }
 
 /* Animations */

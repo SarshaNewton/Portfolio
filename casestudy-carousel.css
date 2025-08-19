@@ -13,16 +13,25 @@
   height: 100%;
 }
 
+/* stable width on desktop/tablet */
 .casestudy-carousel-slide {
-  flex: 0 0 auto;
-  width: calc(100% - 10vw);
-  max-width: 360px;
+  /* was: flex: 0 0 auto; width: calc(100% - 10vw); max-width: 360px; */
+  flex: 0 0 clamp(260px, 60vw, 360px); /* pick your middle value */
+  width: auto;              /* let flex-basis drive the width */
+  max-width: none;
   box-sizing: border-box;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100%;
 }
+
+/* keep this if you want full-width slides on mobile */
+@media (max-width: 768px) {
+  .casestudy-carousel-track { gap: 0; }
+  .casestudy-carousel-slide { flex-basis: 100%; }
+}
+
 
 .casestudy-carousel-slide img {
   width: 100%;
@@ -66,4 +75,9 @@
 .sixty-percent img{
   width: 60%;
   height: auto;
+}
+
+#casestudy-carousel-container{
+    margin-top: 20px;
+    width: 100%
 }

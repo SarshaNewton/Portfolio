@@ -34,10 +34,7 @@
 #oz tool.container{
     margin:60px 0;
 }
-#oz-original{
-    margin-top: 20px;
-    width: 100%
-}
+
 #oz #zoomed img{
     background-color: #f5faff;
 }

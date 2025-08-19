@@ -3,7 +3,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Thriller Case Study </title>
-        <link rel="icon" type="image/x-icon" href="Logo.ico">
+        <link rel="icon" type="image/x-icon" href="/Assets/Logo.ico">
         <link rel="stylesheet" href="main.css">
         <link rel="stylesheet" href="casestudies.css">
         <link rel="stylesheet" href="thriller.css">
@@ -29,11 +29,11 @@
                         </svg>
                     </button>
                 </div>
-
-                <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
-                <a class="side-nav-item" href="about.html"><p>About</p></a>
-                <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
-
+                <div id="panel-inner">
+                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                </div>
                 <!-- Background inside panel -->
                 <div >
                     <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
@@ -47,10 +47,10 @@
         <div id="slide-container">
             <div class="click-collector" hidden></div>
             
-            <div class="intro" id="oz-intro">
+            <div class="intro" id="thriller-intro">
                 <div class="intro-content">
-                    <img src="/Assets/Oz/ozlogo.png" alt="Oz logo"/>
-                    <p id="intro-description">A Flight Accessibility Application</p>
+                    <img id="logo" src="/Assets/Thriller/thrillerlogo.png" alt="Thriller logo"/>
+                    <p id="intro-description">Apartment Rental Website</p>
                     <div class ="role-snapshot">
                         <div class = "role-item">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
@@ -74,19 +74,19 @@
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
                             </svg>
-                            <p>UX | Frontend Prototype</p>  
+                            <p>UX Designer</p>  
                         </div> 
                     </div>
                 </div>
                 <div>
-                    <img class="mockup" src="/Assets/Oz/ozmockup.png" alt="Oz mockup"/>
+                    <img class="mockup" src="/Assets/Thriller/thrillermockup.png" alt="Thriller mockup"/>
                 </div>
             </div>
 
             <div class="content-container">
                 <div class = "content the-problem">
                     <h3>The Problem</h3>
-                    <p>Users <span class="bolded">struggle to find and trust rental listings online</span> due to <span class="bolded">outdated designs, poor usability, and lack of clear CTAs</span>. In Grenada, especially, finding information about anything is especially difficult.</p>
+                    <p>In Grenada, local renters <span class="bolded">struggle to find and trust rental listings</span>. Most <span class="bolded">sites are dated, hard to use, and lack clear CTAs.</span> Meanwhile <span class="bolded">big platforms charge high listing fees and market to foreigners</span>, pushing away local owners and renters.</p>
                 </div>
                 
                 <div class="heading" id="content-intro">
@@ -94,51 +94,46 @@
                 </div>
                 
                 <div class = "content">    
-                    <p class="explained">Thriller Apartments is a small rental complex in Grenada, West Indies. Digital-first apartment browsing is still a new concept locally, so the UX approach prioritized ease, clarity, and emotional trust-building over advanced filters or search tools.</p>
+                    <p class="explained">Thriller Apartments a small rental complex in Grenada West Indies, needed a custom brand-led site to make listings credible, clarify the booking path, and reach their target audience.</p>
                     <div class="tools-container">
                         <p>Tools Used</p>
                         <div class="tools-used">
                             <div class="tool-item">
-                                <div class="tool-icon"><img src="/Assets/Oz/ozpennpaper.png" alt="Pen and Paper"></div>
+                                <div class="tool-icon"><img src="/Assets/Thriller/thrillerpennpaper.png" alt="Pen and Paper"></div>
                                 <p>Pen and Paper</p>
-                                <span class="tooltip">Nothing beats good ole pen n'paper. Used in both the hackathon and redesign for quick iteration</span>
+                                <span class="tooltip">Nothing beats good ole pen n'paper. Used for quick iteration on layouts.</span>
                             </div>
                             <div class="tool-item">
-                                <div class="tool-icon"><img id="excalidraw" src="/Assets/Oz/ozexcalidraw.png" alt="Excalidraw Icon"/></div>
+                                <div class="tool-icon"><img id="excalidraw" src="/Assets/Thriller/thrillerexcalidraw.png" alt="Excalidraw Icon"/></div>
                                 <p>Excalidraw</p>
-                                <span class="tooltip">Used in the redesign to transform paper wireframes into clear, easy-to-read digital wireframes.</span>
-                            </div>
-                            <div class="tool-item">
-                                <div class="tool-icon"><img src="/Assets/Oz/ozfigma.png" alt="Figma Icon"/></div>
-                                <p>Figma</p>
-                                <span class="tooltip">Used in both design processes for creating high-fidelity prototypes and user testing</span>
+                                <span class="tooltip">Transformed paper sketches into digital wireframes for clear presentation.</span>
                             </div>
                             <div id="illustrator" class="tool-item">
-                                <div class="tool-icon"><img src="/Assets/Oz/ozillustrator.png" alt="Illustrator Icon"/></div>
+                                <div class="tool-icon"><img src="/Assets/Thriller/thrillerillustrator.png" alt="Illustrator Icon"/></div>
                                 <p>Illustrator</p>
-                                <span class="tooltip">Used in the redesign to create custom illustrations that fit the whimsical theme of Oz</span>
+                                <span class="tooltip">Used in to create high fidelity mockups, to vectorize the existing logo and for custom designs</span>
                             </div>
                             <div class="tool-item">
-                                <div class="tool-icon"><img id="istock" src="/Assets/Oz/ozistock.png" alt="iStock Icon"/></div>
+                                <div class="tool-icon"><img id="istock" src="/Assets/Thriller/thrillerhtml.png" alt="HTML Icon"/></div>
                                 <p>iStock</p>
-                                <span class="tooltip">Used in the redesign to source high-quality images that fit the whimsical theme of Oz</span>
+                                <span class="tooltip">Built a high-fidelity prototype to help the owner visualize the product.</span>
                             </div>
                             <div class="tool-item">
-                                <div class="tool-icon"><img src="/Assets/Oz/ozreact.png" alt="React Icon"/></div>
-                                <p>React</p>
-                                <span class="tooltip">Used in hackathon to build a dynamic and responsive user interface</span>
+                                <div class="tool-icon"><img src="/Assets/Thriller/thrillercss.png" alt="CSS Icon"/></div>
+                                <p>CSS</p>
+                                <span class="tooltip">Built a high-fidelity prototype to help the owner visualize the product.</span>
                             </div>
                         </div>
                     </div>
         
-                    <div>
-                        <h4>I Built The Frontend!</h4>
-                        <p>This project started at HackUPC, a 48 hour hackathon, built by a 4 person team. The team handled the boarding pass scanner, AR Mapping and other backend details whilst I dealt with information architecture, interaction flow, visual system and the React interface. Due to the limited time, the initial design focused on rapid prototyping and user feedback. In the redesign, I was able to iterate a bit more and come up with a design that is uniquely OZ's. Here's what I did:</p>
+                    <div class="paragraph">
+                        <h4>I Designed the UX!</h4>
+                        <p>I worked on this project independently, with the main focus being a frontend mockup. Here's what I did:</p>
                         <ul>
-                            <li><p><span class="bolded">Conducted research:</span> Seeing that nobody from the team could identify with the needs of a traveler with a disability traveler, the team came together to brainstorm possible afflictions by relating the experiences of friends/family that fit the profile. With the redesign I was able to take my time and then conducted secondary research that came in the form of learning about accessibility standards and best practices and reading up on the opinions of people with disabilities through forums.</p></li>
-                            <li><p><span class="bolded">Created personas and  iterated designs:</span>In the redesign, I was able to create personas to better empathize with our target audience and used this info + what I gathered from my research to iterate a couple wireframes.</p>
-                            <li><p><span class="bolded">Created interactive prototype:</span> I used Figma both in the initial design and the redesign to create high-fidelity prototypes and interactive prototypes that allowed users to visualize the app's functionality and provide feedback. In the redesign, I was able to iterate on these prototypes based on user input.</p></li>
-                            <li><p><span class="bolded">Developed the user interface:</span> I implemented the final design using React, ensuring a smooth and responsive user experience.</p></li>
+                            <li><p><span class="bolded">Conducted discovery:</span> Since this was one of my early UX projects and I was abroad at the time, research was limited to conversations with the owner. I combined his understanding of renter needs with my own local knowledge of Grenada to inform the design direction</p></li>
+                            <li><p><span class="bolded">Sketched, wireframed and iterated:</span> I explored multiple layout ideas, refined them through iteration, and presented the strongest options to the owner for feedback and decision-making.</p></li>
+                            <li><p><span class="bolded">Designed the visual identity & hi-fi screens:</span> I built a brand identity using the company’s existing logo while modernizing their typography to create a fresh yet consistent look and feel.</p></li>
+                            <li><p><span class="bolded">Created an HTML/CSS prototype and iterated:</span> I created a prototype using HTML and CSS so the owner could properly visualize what the product could be.</p></li>
                         </ul>
                     </div>
                 </div>
@@ -150,60 +145,58 @@
                 <div class="content">
                     <!-- Reaserch -->
                     
-                    <div class="flex-container">
-                        <div class="flex-item">
-                            <h3>Accessibility Considerations</h3>        
-                            <p>The first step was conducting research. Since designing for travelers with visual and auditory impairments was a priority, audio cues and colour accessibility were explored. Through this exploration I learnt about >WCAG 2.1 AA (Web Accessibility Standards) and gained the following insights:</p>
-                            <ul>
-                                <li><p><span class="bolded">Color & Contrast:</span> All color combinations meet WCAG 2.1 AA standards (minimum 4.5:1 ratio). Avoided red/green pairings, and used icons + labels instead of relying on color alone.</p></li>
-                                <li><p><span class="bolded">Text Alternatives:</span> Text alternatives were provided for non-text content to ensure accessibility for screen reader users.</p></li>
-                                <li><p><span class="bolded">Typography:</span> Minimum body text size of 16px, bold headings, and generous spacing for quick scanning at a distance.</p></li>
-                                <li><p><span class="bolded">Testing:</span> Used online contrast checkers and accessibility tools throughout the design process.</p></li>
-                            </ul>
-                        </div>
-                        <div class="flex-item rounded">
-                            <img style="width: 100%;" id="was" src="/Assets/Oz/was.png" alt="Accessibility Considerations"/>
-                            <a href="https://venngage.com/blog/accessible-colors/"><p class="caption">Infographic adapted from Venngage showcasing commonly used high and low contrast pairings and how different disabilities view them</p></a>
-                        </div>
-                    </div>
-                    <!-- Discovery and Pain Points -->
                     <div class="flex-container right">
                         <div class="flex-item">
-                            <img src="/Assets/Oz/aura.png" alt="Aura User Persona"/>
-                            <p class="caption left">Aura is a 28-year-old woman with a visual impairment. She relies on audio cues and tactile feedback to navigate her environment. Aura often travels alone and values clear, accessible information about her surroundings.</p>
-                        </div> 
+                            <img class="zoomable" src="/Assets/Thriller/competitors.png" alt="Big Platform"/>
+                            <p style="text-align:left;" class="caption">Screenshots of listings on <a href="https://www.airbnb.com/s/Grenada/homes?flexible_trip_lengths%5B%5D=one_week&monthly_start_date=2025-09-01&monthly_length=3&monthly_end_date=2025-12-01&date_picker_type=calendar&refinement_paths%5B%5D=%2Fhomes&source=structured_search_input_header&search_type=autocomplete_click&price_filter_input_type=2&price_filter_num_nights=5&channel=EXPLORE&zoom_level=13&location_bb=QUiWU8J1f7FBP7n7wnc5Pg%3D%3D&acp_id=3da8db4e-dcb0-467d-b971-69013a81e59d">airbnb</a>
+                                 and <a href="https://www.remaxgrenada.com/rentals/">remax</a>. All prices are listed in $USD when Grenada's local currency is $XCD.</p>
+                        </div>
                         <div class="flex-item right">
-                            <h3>Discovery and Pain Points</h3>
-                            <p>Next, to truly understand the experience of travelers with disabilities, I began by creating user personas informed by my secondary research and the web accessibility standards. These personas became a lens through which I could step into the shoes of my users thus feeling their challenges, anticipating their needs, and seeing the airport through their perspective.</p>
-                            <p>Through this process, I uncovered recurring frustrations:</p>
-                            <ul class="right-bullet">
-                                <li><p>Difficulty locating accessible routes and facilities</p></li>
-                                <li><p>Limited or unclear information on accessibility services</p></li>
-                                <li><p>Stress caused by time pressure and unfamiliar environments</p></li>
+                            <h3>Discovery and Insights</h3>
+                            <p>Discovery began with an interview with the owner. The main goals: showcase amenities and create a hub for current tenants. While large platforms can show amenities, their foreign-first focus makes a custom site better suited to Thriller’s local audience</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-container">
+                        <div class="flex-item">
+                            <h3>Key Insights</h3>
+                            <p>From the interview and my own local knowledge, I identified several key insights:</p>
+                            <ul>
+                                <li><p>Most rentals spread through word of mouth or Facebook so the site had to feel welcoming and easy to navigate.</p></li>
+                                <li><p>With only two small buildings, advanced features like a full search system would have overcomplicated the user experience.</p></li>
+                                <li><p>Big rental platforms often overlook the cultural context that matters to locals. Thriller’s website needed to reflect local expectations and offer an experience grounded in Grenadian life.</p></li>
                             </ul>
-                            <p>These insights guided design priorities such as clear wayfinding, prominent accessibility icons, and multiple input options (visual, tactile, audio).</p>
-                        </div>  
+                            <span class="note">
+                                    <img class="note-icon" src="/Assets/Thriller/thrillerinfo.png"/>
+                                    <span class="note-text">Today, I wouldn’t rely solely on the client’s or my own experience but I’d incorporate user testing and feedback to guide the design.</span>
+                            </span>
+                        </div>
+                        <div class="flex-item">
+                            <img src="/Assets/Thriller/facebookproof.png" alt="Facebook Rental Group"/>
+                            <a href="https://www.facebook.com/groups/1495321704281720/"><p class="caption">Screenshot of a facebook rental group chat in Grenada demanding that all prices be listed in $XCD</p></a>
+                        </div>
                     </div>
 
                     <!-- Constraints-->
                     <div id="goals-cons" class="flex-containerd">
-                        <div id="constraints" class="flex-item">
-                            <h3>Constraints</h3>        
-                            <p>Unfortunately due to the scope of the project being just for a hackathon and later, a redesign for proof of concept, quite a few constraints were present:</p> 
-                            <ul class="tile-list">
-                                <li><p><span class="bolded">No Extensive User Testing:</span> Unfortunately, there was no resources available for comprehensive user testing of the target audience, which limited the ability to gather feedback from real users.</p></li>
-                                <li><p><span class="bolded">No Airport Testing:</span> There was no opportunity to test the design in a real airport environment, which limited the ability to observe user interactions and gather contextual feedback.</p></li>
-                                <li><p><span class="bolded">48 Hour Hackathon:</span>The short time span of the hackathon limited the entire span of the application design process. Meaning that only a few features could be implemented limiting the overall effectiveness of the solution.</p></li>
-                            </ul>
-                        </div>
                         <div id="goals" class="flex-item">
                             <h3>Goals</h3>        
-                            <p>With the constraints of the application established the goals of the project were to:</p> 
+                            <p>Hence, with discovery complete the goals of the project were established:</p> 
                             <ul class="tile-list">
-                                <li><p><span class="bolded">Help Travelers Get to Their Location:</span>  using flight number, gate number or boarding pass.</p></li>
-                                <li><p><span class="bolded">Reduce Cognitive Load:</span> via the use of visual cues and friendly design</p></li>
-                                <li><p><span class="bolded">Create an AR guidance feature:</span> to make navigation more intuitive and engaging</p></li>
-                                <li><p><span class="bolded">Ensure Accessibility and Emotional Ease:</span> through theme and UI</p></li>
+                                <li><p><span class="bolded">Showcase the Property Clearly:</span> Make amenities and details visible online since information in Grenada is often hard to find.</p></li>
+                                <li><p><span class="bolded">Build Trust with Prospective Tenants:</span> Especially important for foreigners renting long-term who can’t rely on word of mouth.</p></li>
+                                <li><p><span class="bolded">Keep it Simple and Welcoming:</span> No need for a complex search system, just clear navigation and approachable design.</p></li>
+                                <li><p><span class="bolded">Provide Value for Current Tenants:</span> The site doubles as a hub where existing renters can access important information.</p></li>
+                            </ul>
+                        </div>
+
+                        <div id="constraints" class="flex-item">
+                            <h3>Constraints</h3>        
+                            <p>Unfortunately, there were some constraints that hindered the project:</p> 
+                            <ul class="tile-list">
+                                <li><p><span class="bolded">Limited access to users:</span> Since I was abroad during the project, I had limited access to potential users for feedback and testing.</p></li>
+                                <li><p><span class="bolded">Small Property Size:</span> The property’s size limited the range of features the website could realistically support.</p></li>
+                                <li><p><span class="bolded">Early UX Experience:</span> As this was very early in my UX journey there were many things I did incorrectly.</p></li>
                             </ul>
                         </div>
                     </div>
@@ -214,121 +207,114 @@
                 </div>
 
                 <div class="content">
-                    <h3>The Original</h3>
-                    <p>The original design of the Oz app was focused on quick iteration whilst providing a seamless travel experience for users. However, it became clear that the initial implementation fell short in several key areas.</p>
-                </div>
-
-                <div id="oz-original">
-                    <div class="casestudy-carousel">
-                        <button class="casestudy-carousel-btn prev">&#10094;</button>
-                        <div class="casestudy-carousel-track">
-                            <div class="casestudy-carousel-slide"><img src="/Assets/Oz/OldOz/oz-old-splash.png" alt="Case Study 1"></div>
-                            <div class="casestudy-carousel-slide"><img src="/Assets/Oz/OldOz/oz-old-gate.png" alt="Case Study 2"></div>
-                            <div class="casestudy-carousel-slide"><img src="/Assets/Oz/OldOz/oz-old-check.png" alt="Case Study 3"></div>
-                            <div class="casestudy-carousel-slide"><img src="/Assets/Oz/OldOz/oz-old-barcode.png" alt="Case Study 4"></div>
-                            <div class="casestudy-carousel-slide"><img src="/Assets/Oz/OldOz/oz-old-nav.png" alt="Case Study 5"></div>
-                            <div class="casestudy-carousel-slide"><img src="/Assets/Oz/OldOz/oz-old-arrived.png" alt="Case Study 6"></div>
-                        </div>
-                        <button class="casestudy-carousel-btn next">&#10095;</button>
+                    <div class="paragraph">
+                        <h3>User Flows</h3>
+                        <p>The flow of Thriller’s Apartments was divided into three primary tracks, each supporting a key user goal:</p>
                     </div>
-                </div>
-
-                <div class="content blurb">
-                    <h3>ACCESSIBILITY! ACCESSIBILITY! ACCESSIBILITY! </h3>
-                    <p>Going into the redesign, accessibility was my top priority. From the research and empathy phase, I learned that many users would have some degree of visual impairment. With that in mind, I ensured every element had high color contrast for readability and designed oversized buttons that are easy to press and identify whilst still maintaining brand identity.  This made the interface not only more usable but also more welcoming for those who need it most.
-                        After analyzing both the original design and with context from the research conducted I was able to iterate some wireframes
-                    </p>
-                </div>
-
-                <div class="content ">
-                    <img class="img-contain zoomable" src="/Assets/Oz/ozwireframe.png" alt="Oz Wireframe"/>
-                    <span class="caption">Wireframe showcasing the layout and key elements of the redesigned Oz app.</span>
                     
-                    <h3 class="blurb">Colour Scheme</h3>
-                    <p>When the team heard the prompt of guiding disabled travelers through we immediately jumped to the beacon of guidance. The yellow brick road from the Wizard of Oz. It served as a powerful metaphor for navigation and support and hence the olour scheme for Oz was rather easy to decide.
-                        Yellow was an obvious colour choice and with accessibility being at the forefront of the design process, the complementary color, blue, was chosen for ultimate contrast.</p>
+                    <div class="wireframes">
+                         <div class="thriller-list">
+                            <img src="/Assets/Thriller/one.png" alt="Flow One"/>
+                            <p class="bolded">The Main Flow</p>
+                        </div>
+                        <img class="img-contain zoomable" src="/Assets/Thriller/mainflow.png" alt="Main Flow Wireframe"/>
+                        
+                        <div class="thriller-list">
+                            <img src="/Assets/Thriller/two.png" alt="Flow Two"/>
+                            <p class="bolded">Contact Us Flow</p>
+                        </div>
+                        <img class="img-contain zoomable" src="/Assets/Thriller/contactusflow.png" alt="Contact Us Wireframe"/>
 
-                    <div class="flex-container">
+                        <div class="thriller-list">
+                            <img src="/Assets/Thriller/three.png" alt="Flow Three"/>
+                            <p class="bolded">Tenant Dashboard Flow</p>
+                        </div>
+                        <img class="img-contain zoomable" src="/Assets/Thriller/tenantdashboardflow.png" alt="Tenant Dashboard Wireframe"/>
+                        
+                    </div>
+                   
+                    <div class="flex-container right">
+                        <div class="flex-item">
+                            <img class="rounded" src="/Assets/Thriller/thrillersign.png" alt="Thriller's Sign"/>
+                        </div>
+                        <div class="flex-item right">
+                            <h3>Brand Identity</h3>
+                            <p>Thriller already had a logo, which became the foundation of the brand identity. I built the color scheme around it for consistency, but updated the typography to feel stronger and more dependable.</p>
+                            <span class="note">
+                                <span class="note-text">The thin, widely spaced style doesn’t convey the image of a strong and dependable rental complex hence it was changed to a typeface that felt more solid</span>
+                                <img class="note-icon" src="/Assets/Thriller/thrillerinfo.png"/>
+                            </span>
+                        </div>
+                    </div>
+                           
+                    <div class="flex-container bottom-margin-20">
                         <div class="flex-item">
                             <h3>Hi, Welcome!</h3>
-                            <p>The redesigned landing page transforms the first impression by clearly expressing the brand’s identity while immersing users in the spirit of travel. Beyond its visual appeal, it’s built to be functional, future-proof, and accessible. Multiple entry points let users start their journey in the way that suits them best, with the flexibility to one day save routes or even navigate on behalf of someone else.</p>
+                            <p>The landing page was designed to introduce Thriller Apartments’ brand and immediately build trust with potential renters. The layout balanced a vibrant Caribbean-inspired aesthetic with straightforward usability, ensuring information was easy to find for both locals and foreigners seeking long-term rentals.</p>
                             <span class="note">
-                                <img class="note-icon" src="/Assets/Oz/ozinfo.png"/>
-                                <span class="note-text">Multiple input paths reduce dependency on a single interaction method which is critical for accessibility and user autonomy.</span>
+                                <img class="note-icon" src="/Assets/Thriller/thrillerinfo.png"/>
+                                <span class="note-text">Utilizing a strong CTA and a real photo of the complex helped in building trust and encouraged immediate action from the start.</span>
                             </span>
                         </div>
                         <div class="flex-item">
-                            <div class="double-up">
-                                <img src="/Assets/Oz/NewOz/oz-light-splash.png" alt="Redesigned Light Landing Page"/>
-                                <img src="/Assets/Oz/NewOz/oz-dark-splash.png" alt="Redesigned Dark Landing Page"/>
+                            <img class="zoomable" src="/Assets/Thriller/herosection.png" alt="Hero Section"/>
+                        </div>
+                    </div>
+
+                    <div class="centered-container">
+                        <img class="zoomable small-picture rounded" src="/Assets/Thriller/landingpage.png" alt="Landing Page"/>
+                        <p>The extended landing page served to further reinforce trust and showcase the perks of Thriller. This was done by incorporating real reviews from Google and highlighting the major amenities that Thriller offers. </p>
+                    </div>
+
+                    <div class="paragraph">
+                        <h3>Your Dream Apartment is Here</h3>
+                        <p>Because Thriller is a small complex with only four apartment types (all sharing the same layout), I avoided the traditional ‘grid of cards’ approach.</p>
+                        <div class="flex-container bottom-margin-20">
+                            <div class="flex-item">
+                                <img class="zoomable" src="/Assets/Thriller/apartmentselect.png" alt="Apartment Select Page"/>
+                            </div>
+                            <div class="flex-item">
+                                <img class="zoomable" src="/Assets/Thriller/apartmentselecthover.png" alt="Apartment Select Hover"/>
                             </div>
                         </div>
                     </div>
 
-                    <h3>Where to?</h3>
-                    <p>This point in the journey is most important as this is where users select where they're headed. As a result, I opted to break up the process into two distinct screens in an effort to simplify the process thus reducing cognitive load. </p>
-                    
-                    <div class="flex-containerd">
-                        <div class="flex-item">
-                            <div>
-                                <div class="double-up">
-                                    <img src="/Assets/Oz/NewOz/oz-light-task.png" alt="Redesigned Light Task Select"/>
-                                    <img src="/Assets/Oz/NewOz/oz-dark-task.png" alt="Redesigned Dark Task Select"/>
-                                </div>
-                                <p class="bolded centered">Task Select</p>
-                                <p>I used oversized, high-contrast buttons to ensure navigation options were instantly recognizable, even in the middle of a bustling terminal</p>
-                                <span class="note">
-                                    <img class="note-icon" src="/Assets/Oz/ozinfo.png"/>
-                                    <span class="note-text">  Hit area increased by 75% and contrast checked against WCAG 2.1 AA. Users reported easier navigation through informal testing.</span>
-                                </span>
-                            </div>
-                        </div>
-                        <div class="flex-item">
-                            <div>
-                                <div class="double-up">
-                                    <img src="/Assets/Oz/NewOz/oz-light-method.png" alt="Redesigned Light Method Select"/>
-                                    <img src="/Assets/Oz/NewOz/oz-dark-method.png" alt="Redesigned Dark Method Select"/>
-                                </div>
-                                <p class="bolded centered">Method Select</p>
-                                <p>The method of selection was made fun and engaging by introducing even more vibrant colors and a playful boarding pass–style button for “Scan my Boarding Pass.” Alongside it, bold, clearly labeled buttons for Flight Number and Gate Number give travelers multiple points of entry</p>
-                                <span class="note">
-                                    <img class="note-icon" src="/Assets/Oz/ozinfo.png"/>
-                                    <span class="note-text">Multiple input paths reduce dependency on a single interaction method which is critical for accessibility and user autonomy.</span>
-                                </span>
-                            </div>
-                        </div>
+                    <div class="centered-container">
+                        <img class="zoomable small-picture rounded top-margin-20" src="/Assets/Thriller/apartmentdetails.png" alt="Apartment Details Page"/>
+                        <p>The extended landing page served to further reinforce trust and showcase the perks of Thriller. This was done by incorporating real reviews from Google and highlighting the major amenities that Thriller offers. </p>
                     </div>
 
                     <div class="flex-container right">
                         <div class="flex-item">
-                            <img class="small-picture" src="/Assets/Oz/NewOz/oz-ar-nav.png" alt="Redesigned AR Navigation"/>
+                            <img class="zoomable" src="/Assets/Thriller/contactus.png" alt="Contact Us Page"/>
                         </div>
                         <div class="flex-item right">
-                            <h3>See In Real Life</h3>
-                            <p>Staying true to the brand’s identity, I redesigned the AR navigation to be both clearer and more visually captivating by transforming it into a true “Yellow Brick Road”. Features like an ETA indicator, toggle buttons for map or AR view and a high contrast close button were also added to enhance usability.</p>
+                            <h3>Get In Touch</h3>
+                            <p>The Contact Us page was designed to remove barriers and make it effortless for potential renters to reach out. Users could schedule a viewing directly through a simple form, find the property on an embedded map, or reach out instantly via phone, email, or WhatsApp.</p>
                             <span class="note">
-                                <img class="note-icon" src="/Assets/Oz/ozinfo.png"/>
-                                <span class="note-text">Toggle and ETA added to address user anxiety about timing and control.</span>
+                                <span class="note-text">WhatsApp is the dominant communication tool in Grenada (and the owner’s preferred channel), so it’s emphasized throughout the site.</span>
+                                <img class="note-icon" src="/Assets/Thriller/thrillerinfo.png"/>
                             </span>
                         </div>
                     </div>
 
                     <div class="flex-container">
                         <div class="flex-item">
-                            <h3>...Or Follow Along</h3>
-                            <p>In keeping with the overall design philosophy, the map navigation was reimagined to provide a more intuitive and engaging user experience. I created a custom map with universal symbols and introduced a more vibrant color scheme to make key information stand out.</p>
+                            <h3>Check Your Info</h3>
+                            <p>The tenant dashboard was built to be welcoming, informative, and adaptable for the future. While its initial purpose was to provide tenants with easy access to essential updates, I also designed it with scalability in mind.</p>
                             <span class="note">
-                                <img class="note-icon" src="/Assets/Oz/ozinfo.png"/>
-                                <span class="note-text">   Universal icons selected to reduce localization costs and improve recognition among international travelers.</span>
+                                <img class="note-icon" src="/Assets/Thriller/thrillerinfo.png"/>
+                                <span class="note-text">The hamburger menu created space for potential features such as viewing lease documents in their original format; the profile picture hinted at future personalization and could serve as an entry point for community features like tenant boards.</span>
                             </span>
                         </div>
-                        <div class="flex-item" id="uncentered-pic">
-                            <img class="small-picture" src="/Assets/Oz/NewOz/oz-map-nav.png" alt="Redesigned Map Navigation"/>
+                        <div class="flex-item">
+                            <img class="zoomable" src="/Assets/Thriller/tenantdashboard.png" alt="Tenant Dashboard"/>
                         </div>
                     </div>
+                </div>
 
-                    <h3>Final Prototype</h3>
-                    <img alt="Final Prototype"/>
+                <div class="paragraph">
+                    <p style="font-style: italic;">Prototype coming soon: currently rebuilding a lightweight interactive demo that can be embedded</p>
                 </div>
 
                 <div class="heading" id="conclusion">
@@ -339,18 +325,18 @@
                     <div class="flex-containerd">
                         <div class="flex-item">
                             <h3>What went well</h3>
-                            <p>The 2024 hackathon phase allowed us to quickly validate the concept that AR navigation can significantly reduce cognitive load for travelers with accessibility needs. As it was my first hackathon and my first time working in Figma, this outcome was especially rewarding.
-                                In the 2025 redesign, I was able to build on this solid concept and explore it creatively, resulting in a more robust, brand-aligned product that emphasizes emotional ease and inclusive design.</p>
+                            <p>I successfully created a design that balances a warm, welcoming aesthetic with clear, conversion-focused UX. By leveraging strong local touchpoints like WhatsApp integration and highlighting trust signals such as Google reviews, 
+                                the design feels approachable and culturally relevant. The hover interactions and preview flows also make browsing feel engaging and intuitive.</p>
                         </div>
                         <div class="flex-item">
                             <h3>What I'd Improve</h3>
-                            <p>Given more time and resources, I would conduct extensive usability testing directly with the target audience in real airport environments. This would ensure the application truly meets the needs of travelers with accessibility challenges, rather than relying 
-                                solely on assumptions or secondary research.</p>
+                            <p>Given more time, I would conduct A/B testing on different homepage hero layouts and call-to-action placements to further optimize conversion rates with a larger, more diverse focus group. (My initial feedback was limited to the owner and a close friend.) 
+                                I would also enhance overall contrast to better accommodate users with accessibility needs.</p>
                         </div>
                     </div>
                     <h3>What I Learnt</h3>
-                    <p>Through Oz, I learned how to deeply integrate accessibility into my design process, balancing whimsical storytelling with strict accessibility guidelines thus proving that inclusive design doesn’t have to be boring. I also strengthened my skills in 
-                                translating a fast-paced hackathon MVP (2024) into a more comprehensive, scalable, and emotionally supportive redesign (2025), while maintaining a strong brand identity throughout.</p>
+                    <p>This project deepened my understanding of designing for trust in a local context. I learned how to carefully balance persuasive design elements (like bold CTAs and statistics) with authentic storytelling to avoid overwhelming the user. 
+                        It also reinforced the importance of prioritizing culturally relevant communication methods when designing for a specific audience.</p>
                 </div>
             </div>
         </div>    

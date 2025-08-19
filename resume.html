@@ -3,7 +3,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Sarsha Resume </title>
-        <link rel="icon" type="image/x-icon" href="Logo.ico">
+        <link rel="icon" type="image/x-icon" href="/Assets/Logo.ico">
         <link rel="stylesheet" href="main.css">
         <link rel="stylesheet" href="resume.css">
         <link rel="preload" href="/fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
@@ -222,7 +222,7 @@
             <a href="index.html#projects-container">
                 <div class="nav-item">
                     <div class="lottie-wrapper hidden">
-                        <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                        <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
                     </div>
                     <p>Projects</p>
                 </div>
@@ -231,7 +231,7 @@
             <a href="about.html">
                 <div class="nav-item">
                     <div class="lottie-wrapper hidden">
-                        <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                        <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
                     </div>
                     <p>About</p>
                 </div>
@@ -240,14 +240,24 @@
             <a href="resume.html">
                 <div class="nav-item-active">
                     <div class="lottie-wrapper">
-                        <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                        <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
                     </div>
                     <p>Resume</p>
                 </div>
             </a>
         </div>
 
+        <!-- Overlay menu (mobile) -->
+        <div id="nav-overlay" hidden aria-hidden="true">
+            <div class="nav-backdrop" tabindex="-1"></div>
+            <ul class="nav-sheet" role="menu" aria-label="Navigation">
+                <!-- JS will populate other links here -->
+            </ul>
+        </div>
+
+
         <script src="rocket-nav.js"></script>
         <script src="resume.js"></script>
+        <script src="nav.js"></script>
     </body>
 </html>    

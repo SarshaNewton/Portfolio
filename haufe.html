@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Haufe Industry Experience</title>
+        <link rel="icon" type="image/x-icon" href="/Assets/Logo.ico">
+        <link rel="stylesheet" href="main.css">
+        <link rel="stylesheet" href="casestudies.css">
+        <link rel="stylesheet" href="haufe.css">
+        <link rel="stylesheet" href="casestudy-carousel.css">
+        <link rel="preload" href="/fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+    </head>
+    <body id="haufe" class="case-study">
+        <!-- Go Back -->
+        <div id="menu">
+            <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
+                <img src="/Assets/avatar.png" alt="Open menu"/>
+            </button>
+        </div>
+
+        <aside id="side-nav" hidden role="dialog" aria-modal="true" aria-labelledby="menu-button">
+            <div class="click-collector" hidden></div>
+            <div id="side-nav-panel">
+                <div id="close-menu" hidden>
+                    <button id="close-button" aria-label="Close menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#ffffff" width="28" height="28" class="size-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+                <div id="panel-inner">
+                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                </div>
+                <!-- Background inside panel -->
+                <div >
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
+                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    </video>
+                    <div class="gradient"></div>
+                </div>
+            </div>
+        </aside>
+
+        <div id="slide-container">
+            <div class="click-collector" hidden></div>
+            
+            <div class="intro" id="haufe-intro">
+                <img id="intro-design" src="/Assets/Haufe/haufedesign.png" alt="Haufe design"/>
+                <div class="intro-content">
+                    <img id="logo" src="/Assets/Haufe/haufelogo.png" alt="Haufe logo"/>
+                    <p id="intro-description">Internal Productivity Tools</p>
+                    <div class ="role-snapshot">
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0M12 12.75h.008v.008H12v-.008Z" />
+                            </svg>
+                            <p>Haufe Group</p>  
+                        </div>
+                        <!-- <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                            </svg>
+                            <p>2 Weeks</p>  
+                        </div> -->
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+                            </svg>
+                            <p>Nov 2024 - May 2025</p>  
+                        </div>
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                            </svg>
+                            <p>Full Stack Developer</p>  
+                        </div> 
+                    </div>
+                </div>
+                <div id="intro-image">
+                    <img class="mockup" src="/Assets/Haufe/haufemockup.png" alt="Haufe mockup"/>
+                </div>
+            </div>
+
+            <div class="content-container">
+                <div class = "content the-problem">
+                    <h3>The Problem</h3>
+                    <p>At Haufe Group, employees <span class="bolded">needed better tools to manage conferences and performance appraisals.</span> Existing processes were <span class="bolded">fragmented across different systems</span>, making it hard to track sessions, evaluations, and feedback in one place. This led to <span class="bolded">frustration, inefficiency, and limited visibility</span> for both managers and employees.</p>
+                </div>
+                
+                <div class="heading" id="content-intro">
+                    <h3>Enter ME</h3>
+                </div>
+                
+                <div class = "content">    
+                    <div class="blurb">
+                        <p>I worked as a fullstack intern with a primary focus on UX to design two internal productivity tools:</p> 
+                        <ol>
+                            <li>A Conference Management Module that made suggesting and registering for sessions intuitive.</li>
+                            <li>A Performance Appraisal Module that streamlined evaluations and made feedback more transparent.</li>
+                        </ol>
+                        <p>Both solutions were designed with a focus on clarity, usability, and scalability to support hundreds of employees across the organization.</p>
+                    </div>
+
+                    <div class="tools-container">
+                        <p>Tools Used</p>
+                        <div class="tools-used">
+                            <div class="tool-item">
+                                <div class="tool-icon"><img src="/Assets/haufe/haufepennpaper.png" alt="Pen and Paper"></div>
+                                <p>Pen and Paper</p>
+                                <span class="tooltip">Nothing beats good ole pen n'paper. Used for quick iteration on layouts.</span>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-icon"><img id="excalidraw" src="/Assets/Haufe/haufeexcalidraw.png" alt="Excalidraw Icon"/></div>
+                                <p>Excalidraw</p>
+                                <span class="tooltip">Transformed paper sketches into digital wireframes for clear presentation.</span>
+                            </div>
+                            <div id="figma" class="tool-item">
+                                <div class="tool-icon"><img src="/Assets/Haufe/haufefigma.png" alt="Figma Icon"/></div>
+                                <p>Figma</p>
+                                <span class="tooltip">Used to create high fidelity mockups, to vectorize the existing logo and for custom designs</span>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-icon"><img id="laravel" src="/Assets/Haufe/haufelaravel.png" alt="Laravel Icon"/></div>
+                                <p>Laravel</p>
+                                <span class="tooltip">Implemented backend and frontend flows in Laravel to create a functional prototype for internal use.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="paragraph">
+                        <h4>I Did Fullstack!</h4>
+                        <p>As a UX Intern at Haufe Group, I worked on two key internal tools: a <strong>Conference Module</strong> (UX-focused) and a <strong>Performance Appraisal Module</strong> (full-stack implementation). Here's what I did:</p>
+                        <ul>
+                            <li><p><span class="bolded">Conference Module – UX Design:</span> I conducted discovery with stakeholders, sketched and iterated wireframes, and designed hi-fi screens to simplify how employees browse and register for sessions.</p></li>
+                            <li><p><span class="bolded">Performance Appraisal Module – Fullstack Development:</span> I implemented both the frontend and backend, ensuring a smooth flow for evaluations and feedback while aligning with Haufe’s design system.</p></li>
+                            <li><p><span class="bolded">Prototyping & Iteration:</span> For both tools, I created interactive prototypes, gathered feedback, and refined the designs for usability and clarity.</p></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="heading" id="confidential">
+                    <h3>Unfortuantely... <br/><span>That’s All I Can Share</span></h3>
+                </div>
+                
+                <div class="content">
+                    <div class="paragraph blurb">
+                        <p><em>Due to confidentiality, I cannot share the final screens or code, but my role spanned discovery, design, and development across these projects.</em></p>
+                    </div>
+                </div>
+
+                <div class="heading" id="conclusion">
+                    <h3>The Conclusion: <br/><span>Outcomes, Reflections, Next Steps</span></h3>
+                </div>
+                <div class="content">
+                    <div class="flex-containerd">
+                        <div class="flex-item">
+                            <h3>Outcomes</h3>
+                            <p>The two tools I worked on at Haufe provided a more streamlined experience for both employees and managers. The conference module simplified how sessions were suggested and registered, while the performance appraisal module created a smoother and more transparent evaluation flow. Together, these solutions improved clarity, reduced fragmentation, and set the stage for more scalable internal tools within Haufe’s ecosystem.</p>
+                        </div>
+                        <div class="flex-item">
+                            <h3>Reflections</h3>
+                            <p>This project taught me how to balance the responsibilities of UX design and full-stack development, often switching between big-picture design thinking and hands-on implementation. I learned the importance of scalability in enterprise environments, where tools must support hundreds of employees without breaking down. Working within Haufe’s design system pushed me to find the balance between consistency and creativity, and collaborating with stakeholders improved my ability to communicate design decisions clearly and effectively.</p>
+                        </div>
+                    </div>
+                    <div class="paragraph">
+                        <h3>Next Steps</h3>
+                        <p>If I had continued the project, I would have prioritized deeper user testing to validate and refine design decisions. I also saw the opportunity to integrate analytics to better track tool adoption and employee engagement, providing measurable insights into effectiveness. Finally, I would have explored adding mobile-friendly views to make the tools more accessible and flexible for employees on the go.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="side-menu.js"></script>
+    </body>
+</html>

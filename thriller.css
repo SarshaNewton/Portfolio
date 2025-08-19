@@ -1,0 +1,84 @@
+#thriller-intro{
+    background: linear-gradient(to top, #FDEFEF, #FFFFFF);
+    background-image: 
+        url('/Assets/Thriller/thrillerdesign.png'),
+        linear-gradient(to top, #FDEFEF, #FFFFFF);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: contain;
+    padding-top: 70px;
+    padding-bottom: 20px;
+}
+#thriller #slide-container{
+    background-color: #FDEFEF;
+}
+.thriller-list{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 20px;
+}
+#thriller .thriller-list img{
+    width: 30px;
+    object-fit: contain;
+}
+#thriller #zoomed img{
+    background-color: #fdf8f6;
+}
+.wireframes{
+    margin-bottom: 150px;
+}
+#goals .tile-list li{
+    color: #a76406;
+    background-color: #f3ba29d1;
+}
+#constraints .tile-list li {
+    color: #a76406;
+    background-color: #f3ba297a;
+}
+#thriller .flex-container, #thriller .centered-container{
+    margin-bottom: 150px;
+}
+
+.bottom-margin-20 {
+    margin-bottom: 20px !important;
+}   
+
+#thriller .small-picture{
+    max-width: 50%;
+}
+
+#logo{
+    width: 80%;
+}
+#thriller .intro-content{
+   padding-top: 100px;
+}
+
+#thriller .role-item{
+    background-color: #EA313F;
+    color: white;
+}
+
+#thriller .role-snapshot{
+    justify-content: space-around;
+}
+
+#thriller #content-intro{
+    background: linear-gradient(var(--angle), #F3BA29, #EA313F);
+}
+#thriller #content-intro h3{
+  font-family: "Eras ITC", "Eras Medium ITC",  sans-serif ;
+  font-weight: 500;
+  color: white;
+  font-size: 4rem;
+}
+
+#thriller .flex-item img{
+    width: 100%;
+    height: auto;
+}
+
+#thriller .centered-container{
+    text-align: center;
+}

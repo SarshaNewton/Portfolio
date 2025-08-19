@@ -223,22 +223,24 @@
     display:flex;
     justify-content: center;
     align-items: center;
-    gap: 60px;
+    gap: 100px;
     position: relative;
+    padding-bottom: 20px;
 }
 #social-links a{
     will-change: transform;
     background-color: transparent;
     transition: ease 0.3s transform;
     border-radius: 30px;
+    font-family: "happy monkey", sans-serif;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.3);
 }
 #social-links a:hover{
     transform: scale(1.1);
-    transition: transform 0.3s ease-in-out;
 
 }
 #social-links img{
-    width: 200px;
+    width: 100px;
 }
 @media (max-width: 768px) {
     #social-links {

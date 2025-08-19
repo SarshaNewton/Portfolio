@@ -57,7 +57,8 @@ button{
     padding: 0px 10px; 
     position: absolute;
     bottom: 0;
-    height: 10vh;
+    height: 10dvh;
+    min-height: 10vh;
 }
 #nav a{ 
     display: flex;
@@ -76,6 +77,44 @@ button{
 #nav p{
     font-size: 15px !important;
 }
+.nav-popover {
+  position: fixed;         /* body-level, above everything */
+  z-index: 99999;
+  min-width: 220px;
+  max-width: 92vw;
+  background: rgba(64, 2, 57, 0.551);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.45);
+  padding: 8px;
+  display: none;
+}
+.nav-popover.open { display: grid; gap: 6px; }
+
+.nav-popover a {
+  display: flex; align-items: center; justify-content: center;
+  gap: 10px; text-decoration: none; color: #fff;
+  padding: 10px 12px; border-radius: 10px;
+}
+.nav-popover a:hover { background: rgba(255,255,255,.06); }
+
+/* tiny caret */
+/* caret pointing down into the pill (popover sits ABOVE it) */
+.nav-popover::after {
+  content:"";
+  position:absolute; 
+  bottom:-8px;         /* caret attaches at the bottom edge of the popover */
+  left:50%; 
+  transform:translateX(-50%);
+  border-left:8px solid transparent;
+  border-right:8px solid transparent;
+  border-top:8px solid #2801239e;
+}
+
+
+
 
 /* Menu */
 #menu{
@@ -100,6 +139,7 @@ button{
     position: fixed;
     z-index: 0;
     transition: transform 1s ease;
+    background-color: #3C0235;
 
 }
 #side-nav-panel{
@@ -107,13 +147,17 @@ button{
     height: 100%;
     position: absolute;
     right: 0px;
+    color: white;
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.18);
+}
+#panel-inner{
     display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 40px;
     align-items: center;
-    color: white;
-    box-shadow: inset 0 0 30px rgba(0,0,0,0.18);
+          height: 100%;
+        width: 100%;
 }
 #side-nav .click-collector{
     z-index: 0;
@@ -160,7 +204,8 @@ button{
       z-index: 4;
       position: fixed;
       top: 0; left: 0;
-      width: 100%; height: 100vh;
+      width: 100%; height: 100dvh;
+      min-height: 100vh;
       pointer-events: none;
       transform-origin: center;
       will-change: transform;
@@ -182,6 +227,7 @@ button{
     transition: transform 1s ease;
     z-index: 998;
     will-change: transform;
+    overflow: hidden;
 }
 .flex-container{
     display: flex;
@@ -240,10 +286,16 @@ button{
     font-weight: 800;
 }
 .rounded{
-    border-radius: 40px;
+    border-radius: 40px !important;
 }
 .centered{
     text-align: center;
+}
+.centered-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 .underlined{
     text-decoration: underline;
@@ -291,7 +343,7 @@ button{
 }
 .note{
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     margin: 10px 0;
     gap: 10px;
 }
@@ -303,7 +355,11 @@ button{
     transform: scale(1.1);
 }
 .note-text{
-    font-size: 14px;
+    font-size: 14px;            
+    white-space: normal;
+    word-break: break-word; 
+    flex: 1 1 auto;    
+    min-width: 0;
 }
 .font-25{
     font-size: 25px !important;
@@ -316,16 +372,14 @@ button{
 }
 
 
-@media (max-width: 768px) {
+
+@media (max-width: 1000px) {
     #nav{
         position: absolute;
         bottom: 0;
         left: 0;
         width: 100%;
         padding: 10px 0;
-    }
-    #nav p{
-        font-size: 12px !important;
     }
     #nav-item p{
         font-size: 12px;
@@ -336,17 +390,19 @@ button{
     .nav-item:hover{
         background-color: transparent;
     }
-       #side-nav-panel{
+    #side-nav-panel{
         width: 100%;
         height: 25%;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-evenly;
-        gap: 0px;
         position:absolute;
         bottom: -25%;
         transition: transform 1s ease;
         will-change: transform;
+        padding: 0px;
+    }
+    #panel-inner{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
     }
 }    
 @media (max-width: 1000px) {
@@ -388,11 +444,28 @@ button{
         flex-direction: column;
     }
 }
+@media (max-width: 425px) {
+  #nav.is-compact {
+    justify-content: flex-end;
+    gap: 8px;
+  }
+  #nav.is-compact a { border-right: none; }
+  #nav.is-compact a:not(.is-active-link) { display: none; }
 
+  /* make the active pill comfy to tap on tiny screens */
+  #nav.is-compact .nav-item-active {
+    height: 100%;
+    width: 100%;
+  }
+
+  .tile-list li{
+    padding: 5px 10px !important;
+  } 
+}
 /* Utility */
 .lottie-wrapper{ display: flex; justify-content: center; }
 .a-font{ font-family: 'Backso', sans-serif; display: inline-block; }
-.spacer{ height: 50vh; }
+.spacer{ height: 50dvh; min-height: 50vh;}
 .tool-item {
     position: relative;
     display: inline-block;

@@ -17,6 +17,12 @@
     transition: transform 0.3s ease;
     will-change: transform;
 }
+@media (max-width: 872px) {
+    #download {
+        top: 15px;
+        right: 20px;
+    }
+}
 #download img{
     width: 50px;
 }
@@ -40,6 +46,8 @@
     }
 }
 #nav-rocket{
+    touch-action: none;      
+    -webkit-user-drag: none;
     position: absolute;
     width: 70px;
     left: -65px;
@@ -162,3 +170,4 @@
 .card.top.auto{
     height: auto;
 }
+

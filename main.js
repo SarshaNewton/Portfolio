@@ -7,7 +7,7 @@
   const stages    = Array.from(document.querySelectorAll('.stage'));
   const hyperWrap = document.getElementById('hyper-speed-container');
   const hyperVid  = document.getElementById('idk');
-  const download = document.getElementById('download');
+ 
   // ===== State =====
   let ticking = false;
   let vw = window.innerWidth;
@@ -46,7 +46,7 @@
 
     // === READS (do all reads first)
     const y = window.scrollY;
-    const sectionHeight = vh * (stages.length + 1);
+    const sectionHeight = vh * (stages.length);
     const progress = Math.min(y / sectionHeight, 1);
     const segment = 1 / stages.length;
     const currentIndex = Math.floor(progress / segment);
@@ -167,15 +167,4 @@
     });
   }
 
-  download.addEventListener('click', function() {
-    // Replace with your actual file URL and filename
-    const fileUrl = 'path/to/your/file.pdf';
-    const fileName = 'MyFile.pdf';
-
-    const a = document.createElement('a');
-    a.href = fileUrl;
-    a.download = fileName;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-  });
+ 

@@ -3,7 +3,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>OZ Case Study </title>
-        <link rel="icon" type="image/x-icon" href="Logo.ico">
+        <link rel="icon" type="image/x-icon" href="/Assets/Logo.ico">
         <link rel="stylesheet" href="main.css">
         <link rel="stylesheet" href="casestudies.css">
         <link rel="stylesheet" href="oz.css">
@@ -19,7 +19,7 @@
             </button>
         </div>
 
-        <aside id="side-nav" hidden role="dialog" aria-modal="true" aria-labelledby="menu-button">
+         <aside id="side-nav" hidden role="dialog" aria-modal="true" aria-labelledby="menu-button">
             <div class="click-collector" hidden></div>
             <div id="side-nav-panel">
                 <div id="close-menu" hidden>
@@ -29,11 +29,11 @@
                         </svg>
                     </button>
                 </div>
-
-                <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
-                <a class="side-nav-item" href="about.html"><p>About</p></a>
-                <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
-
+                <div id="panel-inner">
+                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                </div>
                 <!-- Background inside panel -->
                 <div >
                     <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
@@ -79,7 +79,7 @@
                     </div>
                 </div>
                 <div>
-                    <img class="mockup" src="/Assets/Oz/ozmockup.png" alt="Oz mockup"/>
+                    <img class="mockup" src="/Assets/Oz/ozmockup.png" alt="Redesigned Oz mockup"/>
                 </div>
             </div>
 
@@ -94,7 +94,7 @@
                 </div>
                 
                 <div class = "content">    
-                    <p class="explained">Oz is a whimsical, accessibility-first airport navigation app inspired by the Wizard of Oz designed to help travelers find their gate or check-in desk through multiple input methods. This includes boarding pass scanning and an AR “Yellow Brick Road” guidance system.</p>
+                    <p class="explained">Oz is a whimsical, accessibility-first airport navigation app inspired by the Wizard of Oz designed to help travelers reach their gate or check-in desk using multiple input methods. This includes boarding pass scanning and an AR “Yellow Brick Road” guidance system.</p>
                     <div class="tools-container">
                         <p>Tools Used</p>
                         <div class="tools-used">
@@ -119,11 +119,6 @@
                                 <span class="tooltip">Used in the redesign to create custom illustrations that fit the whimsical theme of Oz</span>
                             </div>
                             <div class="tool-item">
-                                <div class="tool-icon"><img id="istock" src="/Assets/Oz/ozistock.png" alt="iStock Icon"/></div>
-                                <p>iStock</p>
-                                <span class="tooltip">Used in the redesign to source high-quality images that fit the whimsical theme of Oz</span>
-                            </div>
-                            <div class="tool-item">
                                 <div class="tool-icon"><img src="/Assets/Oz/ozreact.png" alt="React Icon"/></div>
                                 <p>React</p>
                                 <span class="tooltip">Used in hackathon to build a dynamic and responsive user interface</span>
@@ -136,7 +131,7 @@
                         <p>This project started at HackUPC, a 48 hour hackathon, built by a 4 person team. The team handled the boarding pass scanner, AR Mapping and other backend details whilst I dealt with information architecture, interaction flow, visual system and the React interface. Due to the limited time, the initial design focused on rapid prototyping and user feedback. In the redesign, I was able to iterate a bit more and come up with a design that is uniquely OZ's. Here's what I did:</p>
                         <ul>
                             <li><p><span class="bolded">Conducted research:</span> Seeing that nobody from the team could identify with the needs of a traveler with a disability traveler, the team came together to brainstorm possible afflictions by relating the experiences of friends/family that fit the profile. With the redesign I was able to take my time and then conducted secondary research that came in the form of learning about accessibility standards and best practices and reading up on the opinions of people with disabilities through forums.</p></li>
-                            <li><p><span class="bolded">Created personas and  iterated designs:</span>In the redesign, I was able to create personas to better empathize with our target audience and used this info + what I gathered from my research to iterate a couple wireframes.</p>
+                            <li><p><span class="bolded">Created personas and  iterated designs:</span>In the redesign, I was able to create personas to better empathize with our target audience and used this info + what I gathered from my research to iterate a couple wireframes.</p></li>
                             <li><p><span class="bolded">Created interactive prototype:</span> I used Figma both in the initial design and the redesign to create high-fidelity prototypes and interactive prototypes that allowed users to visualize the app's functionality and provide feedback. In the redesign, I was able to iterate on these prototypes based on user input.</p></li>
                             <li><p><span class="bolded">Developed the user interface:</span> I implemented the final design using React, ensuring a smooth and responsive user experience.</p></li>
                         </ul>
@@ -153,7 +148,7 @@
                     <div class="flex-container">
                         <div class="flex-item">
                             <h3>Accessibility Considerations</h3>        
-                            <p>The first step was conducting research. Since designing for travelers with visual and auditory impairments was a priority, audio cues and colour accessibility were explored. Through this exploration I learnt about >WCAG 2.1 AA (Web Accessibility Standards) and gained the following insights:</p>
+                            <p>The first step was conducting research. Since designing for travelers with visual and auditory impairments was a priority, audio cues and colour accessibility were explored. Through this exploration I learnt about WCAG 2.1 AA (Web Accessibility Standards) and gained the following insights:</p>
                             <ul>
                                 <li><p><span class="bolded">Color & Contrast:</span> All color combinations meet WCAG 2.1 AA standards (minimum 4.5:1 ratio). Avoided red/green pairings, and used icons + labels instead of relying on color alone.</p></li>
                                 <li><p><span class="bolded">Text Alternatives:</span> Text alternatives were provided for non-text content to ensure accessibility for screen reader users.</p></li>
@@ -191,7 +186,7 @@
                             <h3>Constraints</h3>        
                             <p>Unfortunately due to the scope of the project being just for a hackathon and later, a redesign for proof of concept, quite a few constraints were present:</p> 
                             <ul class="tile-list">
-                                <li><p><span class="bolded">No Extensive User Testing:</span> Unfortunately, there was no resources available for comprehensive user testing of the target audience, which limited the ability to gather feedback from real users.</p></li>
+                                <li><p><span class="bolded">No Extensive User Testing:</span> Unfortunately, due to the hackathon’s scope and timeline, we weren’t able to conduct comprehensive user testing of the target audience, which limited the ability to gather feedback from real users.</p></li>
                                 <li><p><span class="bolded">No Airport Testing:</span> There was no opportunity to test the design in a real airport environment, which limited the ability to observe user interactions and gather contextual feedback.</p></li>
                                 <li><p><span class="bolded">48 Hour Hackathon:</span>The short time span of the hackathon limited the entire span of the application design process. Meaning that only a few features could be implemented limiting the overall effectiveness of the solution.</p></li>
                             </ul>
@@ -218,7 +213,7 @@
                     <p>The original design of the Oz app was focused on quick iteration whilst providing a seamless travel experience for users. However, it became clear that the initial implementation fell short in several key areas.</p>
                 </div>
 
-                <div id="oz-original">
+                <div id="casestudy-carousel-container">
                     <div class="casestudy-carousel">
                         <button class="casestudy-carousel-btn prev">&#10094;</button>
                         <div class="casestudy-carousel-track">
@@ -245,7 +240,7 @@
                     <span class="caption">Wireframe showcasing the layout and key elements of the redesigned Oz app.</span>
                     
                     <h3 class="blurb">Colour Scheme</h3>
-                    <p>When the team heard the prompt of guiding disabled travelers through we immediately jumped to the beacon of guidance. The yellow brick road from the Wizard of Oz. It served as a powerful metaphor for navigation and support and hence the olour scheme for Oz was rather easy to decide.
+                    <p>When the team heard the prompt of guiding disabled travelers through we immediately jumped to the beacon of guidance. The yellow brick road from the Wizard of Oz. It served as a powerful metaphor for navigation and support and hence the colour scheme for Oz was rather easy to decide.
                         Yellow was an obvious colour choice and with accessibility being at the forefront of the design process, the complementary color, blue, was chosen for ultimate contrast.</p>
 
                     <div class="flex-container">
@@ -349,7 +344,7 @@
                     </div>
                     <h3>What I Learnt</h3>
                     <p>Through Oz, I learned how to deeply integrate accessibility into my design process, balancing whimsical storytelling with strict accessibility guidelines thus proving that inclusive design doesn’t have to be boring. I also strengthened my skills in 
-                                translating a fast-paced hackathon MVP (2024) into a more comprehensive, scalable, and emotionally supportive redesign (2025), while maintaining a strong brand identity throughout.</p>
+                                translating a fast-paced hackathon MVP (2024) into a more comprehensive, scalable, and emotionally supportive redesign (2025), while maintaining a strong brand identity throughout. Next, I’d love to test Oz in real airport environments with accessibility advocates to refine and validate the concept.</p>
                 </div>
             </div>
         </div>    
