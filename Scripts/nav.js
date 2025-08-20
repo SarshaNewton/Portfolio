@@ -162,5 +162,86 @@ requestAnimationFrame(updateSurface);
     if (pop.classList.contains('open')) closePopover();
   }, { passive:true });
 
+    // --- Swipe gestures: open on swipe up from bottom, close on swipe down ---
+  function addSwipeGestures(){
+    const GESTURE_ZONE_PX = 90;        // bottom edge to start an open-swipe
+    const SWIPE_Y_THRESHOLD = 60;      // min vertical px to count as a swipe
+    const MAX_X_DRIFT = 80;            // ignore swipes that are too diagonal
+    let startY = 0, startX = 0, tracking = false, lockedDirection = null;
+
+    function inCompact() { return nav.classList.contains('is-compact'); }
+    function isOpen() { return pop.classList.contains('open'); }
+
+    function shouldStartOpenZone(y) {
+      return (window.innerHeight - y) <= GESTURE_ZONE_PX;
+    }
+
+    function onPointerDown(e){
+      // Only touch/pen to avoid fighting with mouse drag/select
+      if (e.pointerType === 'mouse') return;
+      if (!inCompact()) return;
+
+      startY = e.clientY;
+      startX = e.clientX;
+      lockedDirection = null;
+
+      // Only allow swipe-up start near the bottom when closed; allow anywhere when open (for close)
+      if (isOpen() || shouldStartOpenZone(startY)) {
+        tracking = true;
+      } else {
+        tracking = false;
+      }
+    }
+
+    function onPointerMove(e){
+      if (!tracking) return;
+      const dy = e.clientY - startY;
+      const dx = e.clientX - startX;
+
+      // lock direction when it becomes clear to reduce jitter with page scroll
+      if (!lockedDirection) {
+        if (Math.abs(dy) > Math.abs(dx) * 1.2) lockedDirection = 'vertical';
+        else if (Math.abs(dx) > Math.abs(dy) * 1.2) lockedDirection = 'horizontal';
+      }
+
+      // If likely vertical intent and movement is significant, prevent the page from scrolling
+      if (lockedDirection === 'vertical' && Math.abs(dy) > 10) {
+        e.preventDefault(); // requires non-passive listener (set below)
+      }
+    }
+
+    function onPointerUp(e){
+      if (!tracking) return;
+      tracking = false;
+
+      const endY = e.clientY;
+      const endX = e.clientX;
+      const diffY = startY - endY;      // positive = swipe up, negative = down
+      const diffX = endX - startX;
+
+      // Filter diagonal swipes
+      if (Math.abs(diffX) > MAX_X_DRIFT) return;
+
+      // Execute actions
+      if (diffY > SWIPE_Y_THRESHOLD) {
+        // swipe UP
+        if (!isOpen() && activeAnchor) {
+          openPopoverAt(activeAnchor);
+        }
+      } else if (diffY < -SWIPE_Y_THRESHOLD) {
+        // swipe DOWN
+        if (isOpen()) closePopover();
+      }
+    }
+
+    // Non-passive so we can preventDefault() when we detect a vertical swipe
+    document.addEventListener('pointerdown', onPointerDown, { passive: true });
+    document.addEventListener('pointermove', onPointerMove, { passive: false });
+    document.addEventListener('pointerup', onPointerUp, { passive: true });
+
+    // Safety: if layout changes, don’t leave tracking on
+    window.addEventListener('blur', () => { tracking = false; }, { passive: true });
+    window.addEventListener('resize', () => { tracking = false; }, { passive: true });
+  }
   setCompactMode();
 })();
