@@ -4,8 +4,8 @@
   const spine = document.getElementById('spine');
   const download = document.getElementById('download');
 
-  const defaultStar = "../Assets/starwhite.png";
-  const activeStar  = "../Assets/starpink.png";
+  const defaultStar = "Assets/starwhite.png";
+  const activeStar  = "Assets/starpink.png";
 
   // --- helpers ---
   const clamp = (v, min, max) => Math.max(min, Math.min(v, max));
