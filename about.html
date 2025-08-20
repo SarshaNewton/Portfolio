@@ -13,6 +13,10 @@
         <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
     </head>
     <body id="about" class="about">
+        <canvas id="starCanvas"
+            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
+        </canvas>
+
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
@@ -126,6 +130,7 @@
             </div>
         </div>
 
+        <script src="Scripts/cosmic.js"></script>
         <script src="Scripts/side-menu.js" type="module"></script>
     </body>
 </html>

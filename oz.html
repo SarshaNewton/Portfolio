@@ -13,6 +13,10 @@
         <link rel="stylesheet" href="Styles/devices.min.css" type="text/css">
     </head>
     <body id="oz" class="case-study">
+        <canvas id="starCanvas"
+            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
+        </canvas>
+        
         <!-- Fullscreen rocket video overlay -->
         <video id="rocketVideo"
             style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
@@ -402,6 +406,7 @@
             <img id="zoomed-image" src="" alt=""/>
         </div>
 
+        <script src="Scripts/cosmic.js"></script>
         <script src="Scripts/rocketlaunch.js"></script>
         <script src="Scripts/zoom.js"></script>
         <script src="Scripts/side-menu.js"></script>
