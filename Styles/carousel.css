@@ -97,7 +97,25 @@
     opacity: 1 !important;
   }
   .carousel-btn {
-    font-size: 40px;
     padding: 10px 20px;
+  }
+  .carousel-item-inner a {
+    display: flex;
+    justify-content: center;
+  }
+  .carousel-item-inner img {
+    width: 70%;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-btn {
+    color: #ff029a;
+  }
+  .carousel-btn:hover {
+    color: #FF71C5;
+  }
+ .carousel-item-inner img {
+    width: 100%;
   }
 }

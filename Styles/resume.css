@@ -3,10 +3,11 @@
     position: fixed;
     height: 100vh;
 }
-#resume #nav {
+#resume{
     position: fixed;
     z-index: 1;
     margin-bottom: 0px;
+    width: 100%;
 }
 
 #download{
@@ -91,12 +92,13 @@
     position: fixed;         
     top: 50px;              
     right: 0;                
-    bottom: 10vh;           
+    bottom: 0vh;           
     width: 80%;
     overflow-y: auto;        
     padding-right: 50px;
     z-index: 2;
     height: auto;
+    padding-bottom: 50px;
        
 }
 #resume-container::-webkit-scrollbar {
@@ -169,5 +171,17 @@
 
 .card.top.auto{
     height: auto;
+}
+
+@media (max-width: 425px) {
+    #resume-container{
+        top: 20px;
+    }
+    #spine {
+        top: 20px;
+    }
+    .card:hover{
+        transform: none;
+    }
 }
 

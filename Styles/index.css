@@ -97,6 +97,23 @@
     min-height: 100vh;
 	}
 
+  #nav{
+    backdrop-filter: blur(0px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s ease;
+  }
+  .nav-surface{
+    backdrop-filter: blur(10px);
+  }
+
+  .nav-visible{
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+
+  #nav-sentinel{ height: 1px; }
+
   @media (max-width: 768px) {
     h1{
       font-size: 4rem;

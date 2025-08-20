@@ -96,48 +96,43 @@
                             </div> 
                         </div>
                         <button class="carousel-btn next">&#10095;</button>
-                    </div>
-
-                    <div id="nav">
-                        <a href="index.html#projects-container">
-                            <div class="nav-item-active">
-                                <div class="lottie-wrapper">
-                                    <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                                </div>
-                                <p>Projects</p>
-                            </div>
-                        </a>
-
-                        <a href="about.html">
-                            <div class="nav-item">
-                                <div class="lottie-wrapper hidden">
-                                    <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                                </div>
-                                <p>About</p>
-                            </div>
-                        </a>
-
-                        <a href="resume.html">
-                            <div class="nav-item">
-                                <div class="lottie-wrapper hidden">
-                                    <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                                </div>
-                                <p>Resume</p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- Overlay menu (mobile) -->
-                    <div id="nav-overlay" hidden aria-hidden="true">
-                        <div class="nav-backdrop" tabindex="-1"></div>
-                        <ul class="nav-sheet" role="menu" aria-label="Navigation">
-                            <!-- JS will populate other links here -->
-                        </ul>
+                        <div id="nav-sentinel" aria-hidden="true"></div>
                     </div>
                 </div>
-            </div>    
+            </div>  
         </div>
 
+        <div id="nav">
+                <a href="index.html#projects-container">
+                    <div class="nav-item-active">
+                        <div class="lottie-wrapper">
+                            <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                        </div>
+                        <p>Projects</p>
+                        <img class="chevron" src="Assets/chevron-up.svg" alt="Chevron Icon" />
+                    </div>
+                </a>
+
+                <a href="about.html">
+                    <div class="nav-item">
+                        <div class="lottie-wrapper hidden">
+                            <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                        </div>
+                        <p>About</p>
+                    </div>
+                </a>
+
+                <a href="resume.html">
+                    <div class="nav-item">
+                        <div class="lottie-wrapper hidden">
+                            <lottie-player src="Assets/briefcase.json" background="transparent" speed="1" style="width: 30px; height: 50px;" loop autoplay></lottie-player>
+                        </div>
+                        <p>Resume</p>
+                    </div>
+                </a>
+            </div>
+
+        <script src="Scripts/hide-nav.js"></script>
         <script src="Scripts/rocketlaunch.js"></script>
         <script src="Scripts/nav.js"></script>
         <script src="Scripts/main.js"></script>

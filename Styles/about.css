@@ -10,7 +10,8 @@
 }
 #about #slide-container{
     background-color: #f3ba45;
-    background-image: url("../Assets/About/sand.png");
+    background-image: url("../Assets/About/sand.webp");
+    background-repeat: repeat;
     background-size: contain;
     display: flex;
     flex-direction: column;

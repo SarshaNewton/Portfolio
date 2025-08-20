@@ -45,14 +45,17 @@
   top: 50%;
   transform: translateY(-50%);
   z-index: 10;
-  background: white;
+  color: white;
+  background-color: #e20087b8;
+  padding: 0px 40px;
   border-radius: 50%;
   border: none;
   cursor: pointer;
-  font-size: 1.5rem;
-  width: 40px;
-  height: 40px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  font-size: 7rem;
+  width: max-content;
+  height: max-content;
+  font-weight: 700;
+  box-shadow: 0 2px 8px #49002cb3;
 }
 
 .casestudy-carousel-btn.prev { left: 10px; }
@@ -70,8 +73,18 @@
     width: 100%;
     max-width: 100%;
   }
+  .casestudy-carousel-btn{
+    background-color: transparent;
+    color: #ff029a;
+    text-shadow: 0 2px 8px #49002cb3;
+    box-shadow: none;
+  }
 }
 
+@media (max-width: 480px) {
+  .casestudy-carousel-btn.prev { left: -10px; }
+.casestudy-carousel-btn.next { right: -10px; }
+}
 .sixty-percent img{
   width: 60%;
   height: auto;
