@@ -59,7 +59,10 @@
         margin-top: 0px;
     }
 }
-
+#haufe .role-item{
+    background-color: #a1c933;
+    color: white;
+}
 #haufe #content-intro{
     background: linear-gradient(var(--angle), #D2FF5A, #789B1A);
 }

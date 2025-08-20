@@ -86,8 +86,8 @@
   // --- download (unchanged placeholder) ---
   if (download) {
     download.addEventListener('click', function() {
-      const fileUrl = 'path/to/your/file.pdf';
-      const fileName = 'MyFile.pdf';
+      const fileUrl = 'Assets/SarshaNewtonResume.pdf';
+      const fileName = 'Sarsha Newton Resume.pdf';
       const a = document.createElement('a');
       a.href = fileUrl;
       a.download = fileName;

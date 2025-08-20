@@ -6,7 +6,7 @@
 #naughty-intro{
     background: linear-gradient(to top, #E2F6FF, #FFFFFF);
     background-image: 
-        url('/Assets/Naughty/naughtydesign.png'),
+        url('Assets/Naughty/naughtydesign.png'),
         linear-gradient(to top, #E2F6FF, #FFFFFF);
     background-repeat: no-repeat;
     background-position: top center;

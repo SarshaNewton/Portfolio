@@ -11,7 +11,7 @@
 #oz-intro{
     background: linear-gradient(to top, #FFFAED, #FFFFFF);
     background-image: 
-        url('/Assets/Oz/ozdesign.png'),
+        url('Assets/Oz/ozdesign.png'),
         linear-gradient(to top, #FFFAED, #FFFFFF);
     background-repeat: no-repeat;
     background-position: top center;

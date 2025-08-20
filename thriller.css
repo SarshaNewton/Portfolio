@@ -1,7 +1,7 @@
 #thriller-intro{
     background: linear-gradient(to top, #FDEFEF, #FFFFFF);
     background-image: 
-        url('/Assets/Thriller/thrillerdesign.png'),
+        url('Assets/Thriller/thrillerdesign.png'),
         linear-gradient(to top, #FDEFEF, #FFFFFF);
     background-repeat: no-repeat;
     background-position: top center;
