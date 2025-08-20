@@ -29,7 +29,7 @@
 }
 #download:hover {
     transform: scale(1.1);
-    cursor: pointer;
+    cursor: url('../Assets/pointer.png') 8 8, auto;
 }
 
 #spine{
@@ -50,11 +50,12 @@
     touch-action: none;      
     -webkit-user-drag: none;
     position: absolute;
-    width: 70px;
+    display: flex;
+    align-items: baseline;
     left: -65px;
 }
 #nav-rocket{
-    cursor: grab;
+    cursor: url('../Assets/grab.png') 8 8, auto;
 }
 @media (max-width: 768px) {
     #nav-rocket {
@@ -70,7 +71,7 @@
     gap: 10px;
 }
 .star:hover{
-    cursor: pointer;
+    cursor: url('../Assets/pointer.png') 8 8, auto;
 }
 .star img{
     width: 20px;

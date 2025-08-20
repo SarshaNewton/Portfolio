@@ -50,7 +50,7 @@
   padding: 0px 40px;
   border-radius: 50%;
   border: none;
-  cursor: pointer;
+  cursor: url('../Assets/pointer.png') 8 8, auto;
   font-size: 7rem;
   width: max-content;
   height: max-content;

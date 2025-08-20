@@ -8,9 +8,16 @@ a, button {
 }
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #EB008C; /* your brand color */
+  outline: 2px solid #EB008C;
   outline-offset: 3px;
 }
+body {
+  cursor: url('../Assets/cursor.png') 8 8, auto;
+}
+a, button{
+    cursor: url('../Assets/pointer.png') 8 8, auto;
+}
+
 /* Base */
 @font-face {
   font-family: 'Starbim';
@@ -80,7 +87,6 @@ button{
     text-decoration: none;
     background-color: transparent;
     border: none;
-    cursor: pointer;
     font-family: inherit;
 }
 #nav{ 
@@ -553,7 +559,6 @@ border-bottom-right-radius: 0;
     position: relative;
     display: inline-block;
     text-align: center;
-    cursor: pointer;
 }
 .tooltip {
     visibility: hidden;

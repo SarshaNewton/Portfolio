@@ -70,7 +70,7 @@
   border: none;
   color: white;
   padding: 10px 40px;
-  cursor: pointer;
+  cursor: url('../Assets/pointer.png') 8 8, auto;
   border-radius: 60px;
   z-index: 3;
   display: flex;
