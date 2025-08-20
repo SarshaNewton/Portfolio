@@ -12,6 +12,16 @@
     </head>
 
     <body id="resume">
+        <!-- Fullscreen rocket video overlay -->
+        <video id="rocketVideo"
+            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
+            playsinline
+            muted>
+            <!-- Main (transparent) -->
+            <source src="Assets/rocketlaunch.webm" type="video/webm">
+            <!-- Fallback (Safari, no alpha) -->
+            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
+        </video>
 
         <!-- Background -->
         <div id="background">
@@ -253,7 +263,7 @@
             </ul>
         </div>
 
-
+        <script src="Scripts/rocketlaunch.js"></script>
         <script src="Scripts/rocket-nav.js"></script>
         <script src="Scripts/resume.js"></script>
         <script src="Scripts/nav.js"></script>

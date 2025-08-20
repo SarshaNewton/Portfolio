@@ -12,6 +12,17 @@
         <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
     </head>
     <body id="naughty" class="case-study">
+        <!-- Fullscreen rocket video overlay -->
+        <video id="rocketVideo"
+            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
+            playsinline
+            muted>
+            <!-- Main (transparent) -->
+            <source src="Assets/rocketlaunch.webm" type="video/webm">
+            <!-- Fallback (Safari, no alpha) -->
+            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
+        </video>
+        
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
@@ -227,6 +238,7 @@
         <div id="zoomed" class="zoom-overlay" role="dialog" aria-modal="true">
                 <img id="zoomed-image" src="" alt=""/>
         </div>
+        <script src="Scripts/rocketlaunch.js"></script>
         <script src="Scripts/zoom.js"></script>
         <script src="Scripts/side-menu.js"></script>
         <script src="Scripts/casestudy-carousel.js"></script>
