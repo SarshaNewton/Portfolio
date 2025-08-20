@@ -6,7 +6,6 @@
   function toggleNav() {
     const rect = sentinel.getBoundingClientRect();
     const inView = rect.top < window.innerHeight && rect.bottom >= 0;
-    console.log('Sentinel in view:', inView);
     if (inView) {
       nav.classList.add('nav-visible');
     } else {
