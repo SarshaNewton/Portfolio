@@ -78,7 +78,7 @@
   justify-content: center;
   transition: transform 0.4s ease, background-color 0.2s ease;
 }
-.carousel-btn:hover { background-color: rgba(0, 0, 0, 0.5); }
+.carousel-btn:hover { color:#ff029a; }
 .carousel-btn.prev {
   left: 10px;
   text-shadow: 1px 2px 6px rgba(0,0,0,0.18);

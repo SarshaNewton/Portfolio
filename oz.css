@@ -42,3 +42,31 @@
     color: #03226b;
     background-color: #3563ce92;
 }
+
+#device-container{
+    text-align: center;
+    display: block;
+}
+#device-container .marvel-device {
+  height: 800px;
+}
+
+#oz #figma-link {
+    text-align: center;
+    display: none;
+}
+#oz #figma-link button{
+    font-size: 20px;
+    padding: 20px;
+    color: #03226b;
+    background-color: #3563ce92;
+    border-radius: 20px;
+}
+@media (max-width: 560px) {
+    #oz #figma-link {
+        display: block;
+    }
+    #device-container {
+        display: none;
+    }
+}

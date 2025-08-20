@@ -14,118 +14,131 @@
 
     <body id="home">
         <div id="parent">
+            <!-- Fullscreen rocket video overlay -->
+            <video id="rocketVideo"
+                style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
+                playsinline
+                muted>
+                <!-- Main (transparent) -->
+                <source src="/Assets/rocketlaunch.webm" type="video/webm">
+                <!-- Fallback (Safari, no alpha) -->
+                <source src="/Assets/rocketlaunch.mp4" type="video/mp4">
+            </video>
+
             <!-- Created a fixed video that just has 0 opacity and just spawns in when hyper should -->
             <video id="idk" class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/HyperSpeed-poster.jpg">
                     <source src="Assets/HyperSpeed.mp4" type="video/mp4" />
             </video>
 
-        <!-- Overlay -->
-        <div id="overlay">
-            <img src="Assets/Nebula.png" alt="Nebula Overlay"/>
-        </div>
-
-        <!-- Background -->
-        <div id="background">
-            <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
-                <source src="Assets/MovingStars.mp4" type="video/mp4" />
-            </video>
-            <div class="gradient"></div>
-        </div>
-
-        <!-- Scroll container -->
-        <div id="scroll-container">
-            <!-- Dark overlay for fades -->
-            <div id="dark-fade"></div>
-
-            <!-- Hero -->
-            <div id="hero-content" class="stage">
-                <h1>Sarsh<span class="a-font">a</span></h1>
-                <h2>&lt;Newton&gt;</h2>
-                <p>Designing warm, out of this world experiences</p>
-                <div class="lottie-wrapper">
-                    <lottie-player src="Assets/ScrollArrows.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
-                </div>
+            <!-- Overlay -->
+            <div id="overlay">
+                <img src="Assets/Nebula.png" alt="Nebula Overlay"/>
             </div>
 
-            <!-- About -->
-            <div id="about-me-container" class="stage">
-                <div id="about-me">
-                <h2>Who Am I?</h2>
-                <p id="about-first">A UX and brand focused designer passionate about creating warm, out of this world experiences that feel human and memorable</p>
-                <p id="about-epic">Here, I'll show you</p>
-                </div>
+            <!-- Background -->
+            <div id="background">
+                <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.jpg">
+                    <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                </video>
+                <div class="gradient"></div>
             </div>
 
-            <!-- Hyperspeed -->
-            <div id="hyper-speed-container">
-                <div id="hyper-speed" class="stage">
-                <!-- No hyperspeed video here. Too much work and I'm just a girl -->
-                </div>
-            </div>
+            <!-- Scroll container -->
+            <div id="scroll-container">
+                <!-- Dark overlay for fades -->
+                <div id="dark-fade"></div>
 
-            <!-- Projects -->
-            <div id="projects-container">
-                <div class="carousel-container">
-                    <button class="carousel-btn prev">&#10094;</button>
-                    <div class="carousel-track-container">
-                        <div class="carousel-track">
-                            <div class="carousel-item"><div class="carousel-item-inner">
-                                <a href="oz.html"><img src="Assets/Oz.png" alt="Oz Project"></a>
-                            </div></div>
-                            <div class="carousel-item"><div class="carousel-item-inner">
-                                <a href="thriller.html"><img src="Assets/Thriller.png" alt="Thriller Project"></a>
-                            </div></div>
-                            <div class="carousel-item"><div class="carousel-item-inner">
-                                <a href="naughty.html"><img src="Assets/Naughty.png" alt="Naughty Project"></a>
-                            </div></div>
-                            <div class="carousel-item"><div class="carousel-item-inner">
-                                <a href="haufe.html"><img src="Assets/Haufe.png" alt="Haufe Project"></a>
-                            </div></div>
-                            <!-- more projects here -->
-                        </div> 
+                <!-- Hero -->
+                <div id="hero-content" class="stage">
+                    <h1>Sarsh<span class="a-font">a</span></h1>
+                    <h2>&lt;Newton&gt;</h2>
+                    <p>Designing warm, out of this world experiences</p>
+                    <div class="lottie-wrapper">
+                        <lottie-player src="Assets/ScrollArrows.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
                     </div>
-                    <button class="carousel-btn next">&#10095;</button>
                 </div>
 
-                <div id="nav">
-                    <a href="index.html#projects-container">
-                        <div class="nav-item-active">
-                            <div class="lottie-wrapper">
-                                <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                            </div>
-                            <p>Projects</p>
-                        </div>
-                    </a>
-
-                    <a href="about.html">
-                        <div class="nav-item">
-                            <div class="lottie-wrapper hidden">
-                                <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                            </div>
-                            <p>About</p>
-                        </div>
-                    </a>
-
-                    <a href="resume.html">
-                        <div class="nav-item">
-                            <div class="lottie-wrapper hidden">
-                                <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                            </div>
-                            <p>Resume</p>
-                        </div>
-                    </a>
+                <!-- About -->
+                <div id="about-me-container" class="stage">
+                    <div id="about-me">
+                    <h2>Who Am I?</h2>
+                    <p id="about-first">A UX and brand focused designer passionate about creating warm, out of this world experiences that feel human and memorable</p>
+                    <p id="about-epic">Here, I'll show you</p>
+                    </div>
                 </div>
 
-                <!-- Overlay menu (mobile) -->
-                <div id="nav-overlay" hidden aria-hidden="true">
-                    <div class="nav-backdrop" tabindex="-1"></div>
-                    <ul class="nav-sheet" role="menu" aria-label="Navigation">
-                        <!-- JS will populate other links here -->
-                    </ul>
+                <!-- Hyperspeed -->
+                <div id="hyper-speed-container">
+                    <div id="hyper-speed" class="stage">
+                    <!-- No hyperspeed video here. Too much work and I'm just a girl -->
+                    </div>
                 </div>
-            </div>
-        </div>    
 
+                <!-- Projects -->
+                <div id="projects-container">
+                    <div class="carousel-container">
+                        <button class="carousel-btn prev">&#10094;</button>
+                        <div class="carousel-track-container">
+                            <div class="carousel-track">
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="oz.html"><img src="Assets/Oz.png" alt="Oz Project"></a>
+                                </div></div>
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="thriller.html"><img src="Assets/Thriller.png" alt="Thriller Project"></a>
+                                </div></div>
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="naughty.html"><img src="Assets/Naughty.png" alt="Naughty Project"></a>
+                                </div></div>
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="haufe.html"><img src="Assets/Haufe.png" alt="Haufe Project"></a>
+                                </div></div>
+                                <!-- more projects here -->
+                            </div> 
+                        </div>
+                        <button class="carousel-btn next">&#10095;</button>
+                    </div>
+
+                    <div id="nav">
+                        <a href="index.html#projects-container">
+                            <div class="nav-item-active">
+                                <div class="lottie-wrapper">
+                                    <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                                </div>
+                                <p>Projects</p>
+                            </div>
+                        </a>
+
+                        <a href="about.html">
+                            <div class="nav-item">
+                                <div class="lottie-wrapper hidden">
+                                    <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                                </div>
+                                <p>About</p>
+                            </div>
+                        </a>
+
+                        <a href="resume.html">
+                            <div class="nav-item">
+                                <div class="lottie-wrapper hidden">
+                                    <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                                </div>
+                                <p>Resume</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Overlay menu (mobile) -->
+                    <div id="nav-overlay" hidden aria-hidden="true">
+                        <div class="nav-backdrop" tabindex="-1"></div>
+                        <ul class="nav-sheet" role="menu" aria-label="Navigation">
+                            <!-- JS will populate other links here -->
+                        </ul>
+                    </div>
+                </div>
+            </div>    
+        </div>
+
+        <script src="rocketlaunch.js"></script>
         <script src="nav.js"></script>
         <script src="main.js"></script>
         <script src="carousel.js"></script>

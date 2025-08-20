@@ -10,6 +10,7 @@
         <link rel="stylesheet" href="casestudy-carousel.css">
         <link rel="preload" href="/fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="stylesheet" href="devices.min.css" type="text/css">
     </head>
     <body id="oz" class="case-study">
         <!-- Go Back -->
@@ -126,7 +127,7 @@
                         </div>
                     </div>
         
-                    <div>
+                    <div class="paragraph">
                         <h4>I Built The Frontend!</h4>
                         <p>This project started at HackUPC, a 48 hour hackathon, built by a 4 person team. The team handled the boarding pass scanner, AR Mapping and other backend details whilst I dealt with information architecture, interaction flow, visual system and the React interface. Due to the limited time, the initial design focused on rapid prototyping and user feedback. In the redesign, I was able to iterate a bit more and come up with a design that is uniquely OZ's. Here's what I did:</p>
                         <ul>
@@ -209,8 +210,10 @@
                 </div>
 
                 <div class="content">
-                    <h3>The Original</h3>
-                    <p>The original design of the Oz app was focused on quick iteration whilst providing a seamless travel experience for users. However, it became clear that the initial implementation fell short in several key areas.</p>
+                    <div class="paragraph">
+                        <h3>The Original</h3>
+                        <p>The original design of the Oz app was focused on quick iteration whilst providing a seamless travel experience for users. However, it became clear that the initial implementation fell short in several key areas.</p>
+                    </div>
                 </div>
 
                 <div id="casestudy-carousel-container">
@@ -228,7 +231,7 @@
                     </div>
                 </div>
 
-                <div class="content blurb">
+                <div class="content blurb paragraph">
                     <h3>ACCESSIBILITY! ACCESSIBILITY! ACCESSIBILITY! </h3>
                     <p>Going into the redesign, accessibility was my top priority. From the research and empathy phase, I learned that many users would have some degree of visual impairment. With that in mind, I ensured every element had high color contrast for readability and designed oversized buttons that are easy to press and identify whilst still maintaining brand identity.  This made the interface not only more usable but also more welcoming for those who need it most.
                         After analyzing both the original design and with context from the research conducted I was able to iterate some wireframes
@@ -236,13 +239,15 @@
                 </div>
 
                 <div class="content ">
-                    <img class="img-contain zoomable" src="/Assets/Oz/ozwireframe.png" alt="Oz Wireframe"/>
-                    <span class="caption">Wireframe showcasing the layout and key elements of the redesigned Oz app.</span>
-                    
-                    <h3 class="blurb">Colour Scheme</h3>
-                    <p>When the team heard the prompt of guiding disabled travelers through we immediately jumped to the beacon of guidance. The yellow brick road from the Wizard of Oz. It served as a powerful metaphor for navigation and support and hence the colour scheme for Oz was rather easy to decide.
-                        Yellow was an obvious colour choice and with accessibility being at the forefront of the design process, the complementary color, blue, was chosen for ultimate contrast.</p>
+                    <div class="paragraph">
+                        <img class="img-contain zoomable" src="/Assets/Oz/ozwireframe.png" alt="Oz Wireframe"/>
+                        <span class="caption">Wireframe showcasing the layout and key elements of the redesigned Oz app.</span>
 
+                        <h3 class="blurb">Colour Scheme</h3>
+                        <p>When the team heard the prompt of guiding disabled travelers through we immediately jumped to the beacon of guidance. The yellow brick road from the Wizard of Oz. It served as a powerful metaphor for navigation and support and hence the colour scheme for Oz was rather easy to decide.
+                        Yellow was an obvious colour choice and with accessibility being at the forefront of the design process, the complementary color, blue, was chosen for ultimate contrast.</p>
+                    </div>
+                    
                     <div class="flex-container">
                         <div class="flex-item">
                             <h3>Hi, Welcome!</h3>
@@ -260,8 +265,10 @@
                         </div>
                     </div>
 
-                    <h3>Where to?</h3>
-                    <p>This point in the journey is most important as this is where users select where they're headed. As a result, I opted to break up the process into two distinct screens in an effort to simplify the process thus reducing cognitive load. </p>
+                    <div class="paragraph">
+                        <h3>Where to?</h3>
+                        <p>This point in the journey is most important as this is where users select where they're headed. As a result, I opted to break up the process into two distinct screens in an effort to simplify the process thus reducing cognitive load. </p>
+                    </div>
                     
                     <div class="flex-containerd">
                         <div class="flex-item">
@@ -322,9 +329,39 @@
                         </div>
                     </div>
                     
-                    <h3>Final Prototype</h3>
+                    <div class="paragraph">
+                        <h3>Final Prototype</h3>
+
+                        <div id="figma-link">
+                            <a href="https://www.figma.com/proto/SCK21lBBcdFT10zo2M6ZF3/Oz-Travel-App?node-id=122-308&p=f&t=HFQzKn91JF09R8q1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=122%3A308&show-proto-sidebar=1"><button>Open Prototype</button></a>
+                        </div>
+                    </div>
+
+                    <div id="device-container">
+                        <div class="marvel-device iphone-x">
+                            <div class="notch">
+                                <div class="camera"></div>
+                                <div class="speaker"></div>
+                            </div>
+                            <div class="top-bar"></div>
+                            <div class="sleep"></div>
+                            <div class="bottom-bar"></div>
+                            <div class="volume"></div>
+                            <div class="overflow">
+                                <div class="shadow shadow--tr"></div>
+                                <div class="shadow shadow--tl"></div>
+                                <div class="shadow shadow--br"></div>
+                                <div class="shadow shadow--bl"></div>
+                            </div>
+                            <div class="inner-shadow"></div>
+                            <div class="screen">
+                                <iframe width="100%" height="100%" src="https://embed.figma.com/proto/SCK21lBBcdFT10zo2M6ZF3/Oz-Travel-App?node-id=122-308&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=122%3A308&show-proto-sidebar=1&embed-host=share&hide-ui=1" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="100%" height="850" src="https://embed.figma.com/proto/SCK21lBBcdFT10zo2M6ZF3/Oz-Travel-App?node-id=122-308&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=122%3A308&show-proto-sidebar=1&embed-host=share&hide-ui=1" allowfullscreen></iframe>
+                
+                
                 <div class="heading" id="conclusion">
                         <h3>The Conclusion: <br/><span>Outcomes, Reflections, Next Steps</span></h3>
                 </div>
@@ -342,9 +379,11 @@
                                 solely on assumptions or secondary research.</p>
                         </div>
                     </div>
-                    <h3>What I Learnt</h3>
-                    <p>Through Oz, I learned how to deeply integrate accessibility into my design process, balancing whimsical storytelling with strict accessibility guidelines thus proving that inclusive design doesn’t have to be boring. I also strengthened my skills in 
+                    <div class="paragraph">
+                        <h3>What I Learnt</h3>
+                        <p>Through Oz, I learned how to deeply integrate accessibility into my design process, balancing whimsical storytelling with strict accessibility guidelines thus proving that inclusive design doesn’t have to be boring. I also strengthened my skills in 
                                 translating a fast-paced hackathon MVP (2024) into a more comprehensive, scalable, and emotionally supportive redesign (2025), while maintaining a strong brand identity throughout. Next, I’d love to test Oz in real airport environments with accessibility advocates to refine and validate the concept.</p>
+                    </div>
                 </div>
             </div>
         </div>    

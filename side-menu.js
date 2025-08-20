@@ -41,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		isPeeping = false;
 		isOpen = true;
 		menuButton.classList.add('pop-out');
+		menu.style.pointerEvents = 'none';
 		nav.hidden = false;
 		Array.from(clickCollectors).forEach(el => {
 			el.hidden = false;
@@ -58,6 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		
 		slider.addEventListener('transitionend', () => {
 			nav.classList.remove('transform');
+			menu.style.pointerEvents = 'all';
 			closeMenu.hidden = true;
 			nav.style.zIndex = '0';
 			menuButton.classList.remove('pop-out');

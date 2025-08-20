@@ -19,12 +19,12 @@
 }
 @media (max-width: 872px) {
     #download {
-        top: 15px;
+        top: 25px;
         right: 20px;
     }
 }
 #download img{
-    width: 50px;
+    width: 40px;
 }
 #download:hover {
     transform: scale(1.1);
@@ -104,7 +104,7 @@
 }
 @media (max-width: 1088px) {
     #resume-container {
-        padding-right: 0;
+        padding-right: 10px;
     }
 }
 
