@@ -1,6 +1,29 @@
  :root { --ease-out: cubic-bezier(.22,1,.36,1); }
 
 /* Base */
+@font-face {
+  font-family: 'Starbim';
+  src: url('../Fonts/Starbim.woff2') format('woff2'),
+       url('../Fonts/Starbim.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Backso';
+  src: url('../Fonts/Backso.woff2') format('woff2'),
+       url('../Fonts/Backso.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Magical Neverland';
+  src: url('../Fonts/MagicalNeverland.woff2') format('woff2'),
+       url('../Fonts/MagicalNeverland.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
 html, body {
   margin: 0;
   padding: 0;
@@ -9,7 +32,7 @@ html, body {
 
 body{
     position: relative;
-    font-family: 'Century Gothic', sans-serif;
+    font-family: 'Century Gothic', 'Montserrat', sans-serif;
     color: #ffffff;
     padding: 0;
     margin: 0;
@@ -147,7 +170,6 @@ button{
     position: absolute;
     right: 0px;
     color: white;
-    background-color: #3C0235;
     box-shadow: inset 0 0 30px rgba(0,0,0,0.18);
 }
 #panel-inner{

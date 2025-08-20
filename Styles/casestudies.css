@@ -153,24 +153,24 @@ body{
 
 
 #explanation{
-    background-image: url('Assets/question.svg');
+    background-image: url('../Assets/question.svg');
     background-repeat: repeat;
 }
 #process{
-    background-image: url('Assets/plot.svg');
+    background-image: url('../Assets/plot.svg');
     background-repeat: repeat;
 
 }
 #solution{
-    background-image: url('Assets/grid.svg');
+    background-image: url('../Assets/grid.svg');
     background-repeat: repeat;
 }
 #conclusion{
-    background-image: url('Assets/starsmotif4.svg');
+    background-image: url('../Assets/starsmotif4.svg');
     
 }
 #confidential{
-    background-image: url('Assets/confidential.svg');
+    background-image: url('../Assets/confidential.svg');
     background-repeat: repeat;
     background-size: 30px 50px;
 }
