@@ -190,7 +190,7 @@ if ('requestIdleCallback' in window) {
         proj.classList.toggle('visible', entry.isIntersecting);
       });
     },
-    { threshold: 1 } // toggle when ~50% is in view
+    { threshold: 0.81 } // toggle when ~81% is in view
   );
 
   observer.observe(proj);
