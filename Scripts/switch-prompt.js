@@ -6,13 +6,13 @@ function handleChange(e) {
         // Mobile animation
         for (const el of document.querySelectorAll('.scroll-prompt')) {
             el.load("Assets/swipeup.json");
-            el.style.width = "200px";
+            el.style.height = "100px";
         }
     } else {
         // Desktop animation
         for (const el of document.querySelectorAll('.scroll-prompt')) {
-            el.load("Assets/scrolldown.json");
-            el.style.width = "200px";
+            el.load("Assets/scrollwitharrow.json");
+            el.style.height = "125px";
         }
     }
 }
