@@ -6,6 +6,7 @@
 #naughty-intro{
     background: linear-gradient(to top, #E2F6FF, #FFFFFF);
     background-image: 
+        url()
         url('../Assets/Naughty/naughtydesign.png'),
         linear-gradient(to top, #E2F6FF, #FFFFFF);
     background-repeat: no-repeat;
@@ -30,7 +31,7 @@
 }
 #naughty .role-item{
     color: white;
-    background-color: #5EC4EF;
+    background-color: #1193cb;
 }
 #naughty .intro-image{
     display: flex;

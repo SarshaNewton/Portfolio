@@ -1,14 +1,19 @@
 <!DOCTYPE html>
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Naughty Design Spotlight </title>
+        <title>Naughty Design Spotlight</title>
+         <meta name="description" content="Design Spotlight highlighting the digitalization of the ESN Timisoara mascot">
         <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
-        <link rel="stylesheet" href="Styles/main.css">
-        <link rel="stylesheet" href="Styles/casestudies.css">
-        <link rel="stylesheet" href="Styles/naughty.css">
-        <link rel="stylesheet" href="Styles/casestudy-carousel.css">
-        <link rel="preload" href="Fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/Styles/main.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/Styles/casestudies.css"></noscript>
+        <link rel="preload" href="/Styles/casestudies.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/Styles/main.css"></noscript>
+        <link rel="preload" href="/Styles/naughty.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/Styles/naughty.css"></noscript>
+        <link rel="preload" href="/Styles/casestudy-carousel.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/Styles/casestudy-carousel.css"></noscript>
         <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
     </head>
     <body id="naughty" class="case-study">
@@ -30,7 +35,11 @@
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
-                <img src="Assets/Avatar.png" alt="Open menu"/>
+                <picture>
+                    <source srcset="Assets/Avatar.webp" type="image/webp">
+                    <source srcset="Assets/Avatar.png" type="image/png">
+                    <img src="Assets/Avatar.png" alt="Open menu"/>
+                </picture>
             </button>
         </div>
 
@@ -51,10 +60,11 @@
                 </div>
                 <!-- Background inside panel -->
                 <div >
-                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.png">
+                    <video class="video-background" autoplay muted loop playsinline preload="none" poster="Assets/MovingStars-poster.webp">
                         <source src="Assets/MovingStars.mp4" type="video/mp4" />
                     </video>
                     <div class="gradient"></div>
+                    <link rel="preload" as="image" href="/Assets/MovingStars-poster.webp">
                 </div>
             </div>
         </aside>
@@ -94,7 +104,11 @@
                     </div>
                 </div>
                 <div class="intro-image">
-                    <img class="mockup" src="Assets/Naughty/naughtymockup.png" alt="Naughty mockup"/>
+                    <picture>
+                        <source srcset="Assets/Naughty/naughtymockup.webp" type="image/webp">
+                        <source srcset="Assets/Naughty/naughtymockup.png" type="image/png">
+                        <img class="mockup" src="Assets/Naughty/naughtymockup.png" alt="Naughty mockup"/>
+                    </picture>
                 </div>
             </div>
 
@@ -116,7 +130,11 @@
 
                     <div class="flex-container">
                         <div class="flex-item">
-                            <img class="rounded" src="Assets/Naughty/naughtyoutside.png" alt="Accessibility Considerations"/></a>
+                            <picture>
+                                <source srcset="Assets/Naughty/naughtyoutside.webp" type="image/webp">
+                                <source srcset="Assets/Naughty/naughtyoutside.png" type="image/png">
+                                <img class="rounded" src="Assets/Naughty/naughtyoutside.png" alt="Accessibility Considerations"/>
+                            </picture>
                         </div>
                         <div class="flex-item">
                             <h3>So Why Flatten Naughty?</h3>        
@@ -135,26 +153,49 @@
                         <p class="font-25 bolded">Tools Used</p>
                         <div class="tools-used">
                             <div class="tool-item">
-                                <div class="tool-icon"><img src="Assets/Naughty/pennpaper.png" alt="Pen and Paper"></div>
-                                    <p>Pen and Paper</p>
-                                    <span class="tooltip">Nothing beats good ole pen n'paper. Used for quick sketches of the initial concept</span>
+                                <div class="tool-icon">
+                                    <picture>
+                                        <source srcset="Assets/Naughty/pennpaper.webp" type="image/webp">
+                                        <source srcset="Assets/Naughty/pennpaper.png" type="image/png">
+                                        <img src="Assets/Naughty/pennpaper.png" alt="Pen and Paper" loading="lazy" decoding="async">
+                                    </picture>
+                                    
                                 </div>
-                                <div id="illustrator" class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Naughty/illustrator.png" alt="Illustrator Icon"/></div>
-                                    <p>Illustrator</p>
-                                    <span class="tooltip">Used to transform sketches into polished illustrations</span>
+                                <p>Pen and Paper</p>
+                                <span class="tooltip">Nothing beats good ole pen n'paper. Used for quick sketches of the initial concept</span>
+                            </div>
+                            <div id="illustrator" class="tool-item">
+                                <div class="tool-icon">
+                                    <picture>
+                                        <source srcset="Assets/Naughty/illustrator.webp" type="image/webp">
+                                        <source srcset="Assets/Naughty/illustrator.png" type="image/png">
+                                        <img src="Assets/Naughty/illustrator.png" alt="Illustrator Icon" loading="lazy" decoding="async">
+                                    </picture>
                                 </div>
-                                <div id="figma" class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Naughty/figma.png" alt="Figma Icon"/></div>
-                                    <p>Figma</p>
-                                    <span class="tooltip">Used to create mockups and posters</span>
+                                <p>Illustrator</p>
+                                <span class="tooltip">Used to transform sketches into polished illustrations</span>
+                            </div>
+                            <div id="figma" class="tool-item">
+                                <div class="tool-icon">
+                                    <picture>
+                                        <source srcset="Assets/Naughty/figma.webp" type="image/webp">
+                                        <source srcset="Assets/Naughty/figma.png" type="image/png">
+                                        <img src="Assets/Naughty/figma.png" alt="Figma Icon" loading="lazy" decoding="async">
+                                    </picture>
+                                </div>
+                                <p>Figma</p>
+                                <span class="tooltip">Used to create mockups and posters</span>
                             </div>
                         </div>
                     </div>
         
                     <!-- Naughty Design Process -->
                     <div class="inspo-board">
-                        <img class="zoomable" src="Assets/Naughty/inspoboard.png"/>
+                        <picture>
+                            <source srcset="Assets/Naughty/inspoboard.webp" type="image/webp">
+                            <source srcset="Assets/Naughty/inspoboard.png" type="image/png">
+                            <img class="zoomable" src="Assets/Naughty/inspoboard.png" alt="The Inspiration Board" loading="lazy" decoding="async"/>
+                        </picture>
                     </div>
 
                     <div class="flex-container">
@@ -174,14 +215,21 @@
                             <p>It only took two iterations before Naughty looked just right - clean and cute.</p>
                         </div>
                         <div class="flex-item center-image">
-                            <img class="rounded eighty" src="Assets/Naughty/sketches.jpg
-                            " alt="Naughty Sketches"/>
+                            <picture>
+                                <source srcset="Assets/Naughty/sketches.webp" type="image/webp">
+                                <source srcset="Assets/Naughty/sketches.jpg" type="image/jpeg">
+                                <img class="rounded eighty" src="Assets/Naughty/sketches.jpg" alt="Naughty Sketches" loading="lazy" decoding="async"/>
+                            </picture>
                         </div>
                     </div>
 
                     <div class="flex-container right">
                         <div class="flex-item">
-                            <img class="rounded" src="Assets/Naughty/simplenaughty.png" alt="Naughty Sketches"/>
+                            <picture>
+                                <source srcset="Assets/Naughty/simplenaughty.webp" type="image/webp">
+                                <source srcset="Assets/Naughty/simplenaughty.png" type="image/png">
+                                <img class="rounded" src="Assets/Naughty/simplenaughty.png" alt="Naughty Sketches" loading="lazy" decoding="async"/>
+                            </picture>
                         </div>
                         <div class="flex-item">
                             <h3>Vectorize Him!</h3>
@@ -201,23 +249,87 @@
                 </div>
 
                 <div class="content" id="tada-naughty">
-                    <img class="zoomable" src="Assets/Naughty/fabulousnaughty.png" alt="Tada Naughty"/>
+                    <picture>
+                        <source srcset="Assets/Naughty/fabulousnaughty.webp" type="image/webp">
+                        <source srcset="Assets/Naughty/fabulousnaughty.png" type="image/png">
+                        <img class="zoomable" src="Assets/Naughty/fabulousnaughty.png" alt="Tada Naughty" loading="lazy" decoding="async"/>
+                    </picture>
                 </div>
 
                 <div id="casestudy-carousel-container">
                     <div class="casestudy-carousel">
                         <button class="casestudy-carousel-btn prev">&#10094;</button>
                         <div class="casestudy-carousel-track">
-                            <div class="casestudy-carousel-slide"><img src="Assets/Naughty/normalnaughty.png" class="zoomable" alt="Normal Naughty Pose"></div>
-                            <div class="casestudy-carousel-slide"><img src="Assets/Naughty/leftpointingnaughty.png" class="zoomable" alt="Left Pointing Naughty Pose"></div>
-                            <div class="casestudy-carousel-slide"><img src="Assets/Naughty/rightpointingnaughty.png" class="zoomable" alt="Right Pointing Naughty Pose"></div>
-                            <div class="casestudy-carousel-slide"><img src="Assets/Naughty/mewingnaughty.png" class="zoomable" alt="Mewing Naughty Pose"></div>
-                            <div class="casestudy-carousel-slide sixty-percent"><img src="Assets/Naughty/regularnaughty.png" class="zoomable" alt="Normal Naughty Face"></div>
-                            <div class="casestudy-carousel-slide sixty-percent"><img src="Assets/Naughty/pleasednaughty.png" class="zoomable" alt="Starry Eyed Naughty Face"></div>
-                            <div class="casestudy-carousel-slide sixty-percent"><img src="Assets/Naughty/starryeyednaughty.png" class="zoomable" alt="Starry Eyed Naughty Face"></div>
-                            <div class="casestudy-carousel-slide sixty-percent"><img src="Assets/Naughty/huhnaughty.png" class="zoomable" alt="Confused Naughty Face"></div>
-                            <div class="casestudy-carousel-slide sixty-percent"><img src="Assets/Naughty/cryingnaughty.png" class="zoomable" alt="Crying Naughty Face"></div>
-                            <div class="casestudy-carousel-slide sixty-percent"><img src="Assets/Naughty/chadnaughty.png" class="zoomable" alt="Mewing Naughty Face"></div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/normalnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/normalnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/normalnaughty.png" class="zoomable" alt="Normal Naughty Pose" loading="lazy" decoding="async">
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/leftpointingnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/leftpointingnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/leftpointingnaughty.png" class="zoomable" alt="Left Pointing Naughty Pose" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/rightpointingnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/rightpointingnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/rightpointingnaughty.png" class="zoomable" alt="Right Pointing Naughty Pose" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide">
+                                <picture>
+                                    <source srcset="Assets/Naughty/mewingnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/mewingnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/mewingnaughty.png" class="zoomable" alt="Mewing Naughty Pose" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/regularnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/regularnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/regularnaughty.png" class="zoomable" alt="Normal Naughty Face" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/pleasednaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/pleasednaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/pleasednaughty.png" class="zoomable" alt="Pleased Naughty Face" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/starryeyednaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/starryeyednaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/starryeyednaughty.png" class="zoomable" alt="Starry Eyed Naughty Face" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/huhnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/huhnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/huhnaughty.png" class="zoomable" alt="Confused Naughty Face" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/cryingnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/cryingnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/cryingnaughty.png" class="zoomable" alt="Crying Naughty Face" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
+                            <div class="casestudy-carousel-slide sixty-percent">
+                                <picture>
+                                    <source srcset="Assets/Naughty/chadnaughty.webp" type="image/webp">
+                                    <source srcset="Assets/Naughty/chadnaughty.png" type="image/png">
+                                    <img src="Assets/Naughty/chadnaughty.png" class="zoomable" alt="Chad Naughty Face" loading="lazy" decoding="async"/>
+                                </picture>
+                            </div>
                         </div>
                         <button class="casestudy-carousel-btn next">&#10095;</button>
                     </div>

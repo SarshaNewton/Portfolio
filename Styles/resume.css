@@ -53,10 +53,12 @@
     display: flex;
     align-items: baseline;
     left: -65px;
+    cursor: url('../Assets/grab.webp') 8 8, 
+          url('../Assets/grab.png') 8 8, 
+          auto;
 }
-#nav-rocket{
-    cursor: url('../Assets/grab.png') 8 8, auto;
-}
+
+
 @media (max-width: 768px) {
     #nav-rocket {
         left: -60px;

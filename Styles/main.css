@@ -12,12 +12,16 @@ button:focus-visible {
   outline-offset: 3px;
 }
 body {
-  cursor: url('../Assets/cursor.png') 8 8, auto;
-}
-a, button{
-    cursor: url('../Assets/pointer.png') 8 8, auto;
+  cursor: url('../Assets/cursor.webp') 8 8, 
+          url('../Assets/cursor.png') 8 8, 
+          auto;
 }
 
+a, button {
+  cursor: url('../Assets/pointer.webp') 8 8, 
+          url('../Assets/pointer.png') 8 8, 
+          auto;
+}
 /* Base */
 @font-face {
   font-family: 'Starbim';
@@ -25,6 +29,7 @@ a, button{
        url('../Fonts/Starbim.woff') format('woff');
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -33,6 +38,7 @@ a, button{
        url('../Fonts/Backso.woff') format('woff');
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -41,6 +47,7 @@ a, button{
        url('../Fonts/MagicalNeverland.woff') format('woff');
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 html, body {
   margin: 0;
@@ -52,8 +59,6 @@ body{
     position: relative;
     font-family: 'Century Gothic', 'Montserrat', sans-serif;
     color: #ffffff;
-    padding: 0;
-    margin: 0;
     overflow-x: hidden;
 }
 
@@ -77,8 +82,7 @@ h2{
 }
 img{ 
     object-fit: cover; 
-}
-    
+}  
 a{ 
     text-decoration: none; 
     color: inherit;
@@ -120,15 +124,11 @@ button{
     font-size: 15px !important;
 }
 .nav-popover {
-  position: fixed;         /* body-level, above everything */
+  position: fixed;
   z-index: 99999;
   width: 100dvh;
-  /* background: #fc91044d; */
   color: #fff;
-  /* border: 1px solid rgba(255,255,255,.12); */
   border-radius: 16px;
-  /* backdrop-filter: blur(10px); */
-  /* box-shadow: 0 10px 30px rgba(0,0,0,.45); */
   padding: 8px;
   display: none;
 }
@@ -141,34 +141,22 @@ button{
 }
 .nav-popover a:hover { background: rgba(255,255,255,.06); }
 
-/* tiny caret */
-/* caret pointing down into the pill (popover sits ABOVE it) */
-.nav-popover::after {
-  content:"";
-  /* position:absolute; 
-  bottom:-8px;          caret attaches at the bottom edge of the popover 
-  left:50%; 
-  transform:translateX(-50%);
-  border-left:8px solid transparent;
-  border-right:8px solid transparent;
-  border-top:8px solid #2801239e; */
-}
 .nav-surface {
-  position: fixed;
-  left: 0;                 /* match your gutter */
-  right: 0;
-  bottom: 0;
-  width: 100%;
-  height: 0;                  /* set via JS */
-  background: rgba(252,145,4,0.30);
-  backdrop-filter: blur(20px);
-border-top-left-radius: 16px;
-border-top-right-radius: 16px;
-border-bottom-left-radius: 0;
-border-bottom-right-radius: 0;
-  pointer-events: none;       /* don’t block clicks */
-  z-index: 9998;              /* below your nav/popover (9999/99999) */
-  transition: height .28s var(--ease-out, ease);
+    position: fixed;
+    left: 0;                
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0;                  /* set via JS */
+    background: rgba(252,145,4,0.30);
+    backdrop-filter: blur(20px);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    pointer-events: none;       
+    z-index: 9998;              
+    transition: height .28s var(--ease-out, ease);
 }
 
 .compact-open {
