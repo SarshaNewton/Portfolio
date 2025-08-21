@@ -7,6 +7,7 @@ const about     = document.getElementById('about-me-container');
 const stages    = Array.from(document.querySelectorAll('.stage'));
 const hyperWrap = document.getElementById('hyper-speed-container');
 const hyperVid  = document.getElementById('idk');
+const projectsContainer = document.getElementById('projects-container');
 
 // ===== State =====
 let ticking = false;
