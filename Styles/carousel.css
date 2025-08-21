@@ -110,10 +110,10 @@
 
 @media (max-width: 480px) {
   .carousel-btn {
-    color: #ff029a;
+    color: #ff029aa9;
   }
   .carousel-btn:hover {
-    color: #FF71C5;
+    color: #FF71C5a9;
   }
  .carousel-item-inner img {
     width: 100%;

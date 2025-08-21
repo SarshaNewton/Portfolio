@@ -1,13 +1,17 @@
-const player = document.getElementById('scroll-prompt');
+const player = document.querySelector('.scroll-prompt');
 const mq = window.matchMedia("(max-width: 768px)");
 
 function handleChange(e) {
     if (e.matches) {
-    // Mobile animation
-    player.load("Assets/swipeup.json");
+        // Mobile animation
+        for (const el of document.querySelectorAll('.scroll-prompt')) {
+            el.load("Assets/swipeup.json");
+        }
     } else {
-    // Desktop animation
-    player.load("Assets/mousescroll.json");
+        // Desktop animation
+        for (const el of document.querySelectorAll('.scroll-prompt')) {
+            el.load("Assets/mousescroll.json");
+        }
     }
 }
 
