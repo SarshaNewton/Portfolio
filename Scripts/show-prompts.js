@@ -57,14 +57,15 @@
   window.addEventListener('pointerdown', onActivity);
 })();
 
-/* ======== GAP overlay: show after 4s only when BETWEEN Projects & About (once per session) ======== */
+/* ======== GAP overlay: show after 4s only when BETWEEN Projects & About (once per session, not in Hero) ======== */
 (() => {
   const pagePrompt   = document.getElementById('page-prompt'); // full-page overlay
   const projectsWrap = document.getElementById('projects-container');
-  const aboutCore    = document.getElementById('about-me'); // inner About content
-  if (!pagePrompt || !projectsWrap || !aboutCore) return;
+  const aboutCore    = document.getElementById('about-me');
+  const hero         = document.getElementById('hero-content');
+  if (!pagePrompt || !projectsWrap || !aboutCore || !hero) return;
 
-  // Use the carousel viewport (not the whole wrapper height)
+  // Core carousel area (not entire wrapper height)
   const projectsCore =
     projectsWrap.querySelector('.carousel-track-container') ||
     projectsWrap.querySelector('.carousel-container') ||
@@ -76,21 +77,21 @@
   let seen = sessionStorage.getItem(SESSION_KEY) === '1';
   let idleTimer = null;
   const IDLE_MS = 4000;  // wait while in the “gap”
-  const RATIO   = 0.25;  // % of core height visible to count as "in view"
+  const RATIO   = 0.25;  // % visible to count as "in view"
 
-  const isCoreVisible = (el) => {
+  const isVisible = (el, ratio = RATIO) => {
     const r = el.getBoundingClientRect();
     const vh = window.innerHeight || document.documentElement.clientHeight;
     const h = Math.max(r.height, 1);
     const visiblePx = Math.min(vh, r.bottom) - Math.max(0, r.top);
-    const ratio = Math.max(0, Math.min(visiblePx / h, 1));
-    return ratio >= RATIO;
+    const visRatio = Math.max(0, Math.min(visiblePx / h, 1));
+    return visRatio >= ratio;
   };
 
   const show = () => {
     pagePrompt.style.transition = 'opacity 0.35s ease';
     pagePrompt.style.opacity = '1';
-    pagePrompt.style.pointerEvents = 'none'; // hint only; don't block input
+    pagePrompt.style.pointerEvents = 'none';
   };
   const hide = () => {
     pagePrompt.style.transition = 'opacity 0.25s ease';
@@ -102,9 +103,10 @@
   function scheduleIfGap() {
     if (seen || idleTimer) return;
     idleTimer = setTimeout(() => {
-      const inProj  = isCoreVisible(projectsCore);
-      const inAbout = isCoreVisible(aboutCore);
-      if (!inProj && !inAbout) {
+      const inProj  = isVisible(projectsCore);
+      const inAbout = isVisible(aboutCore);
+      const inHero  = isVisible(hero, 0.15); // if hero is even ~15% visible, cancel
+      if (!inProj && !inAbout && !inHero) {
         show();
         seen = true;
         sessionStorage.setItem(SESSION_KEY, '1');
@@ -114,11 +116,12 @@
   }
 
   function evaluate() {
-    const inProj  = isCoreVisible(projectsCore);
-    const inAbout = isCoreVisible(aboutCore);
+    const inProj  = isVisible(projectsCore);
+    const inAbout = isVisible(aboutCore);
+    const inHero  = isVisible(hero, 0.15);
 
-    if (!inProj && !inAbout) {
-      scheduleIfGap();   // user is "in the gap"
+    if (!inProj && !inAbout && !inHero) {
+      scheduleIfGap();
     } else {
       clearIdle();
       hide();
