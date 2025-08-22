@@ -78,3 +78,12 @@
 #haufe .blurb p{
     font-size: 20px;
 }
+.fifty-percent{
+    width: 50% !important;
+}
+#haufe .flex-item-graphic{
+    flex: 0 0 auto;
+}
+#haufe .flex-item{
+    flex: 1 1 auto; 
+}

@@ -310,7 +310,7 @@ picture{
 }
 
 .video-background{
-      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2;
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3;
       transform: translateZ(0);
     backface-visibility: hidden;
     will-change: transform;
