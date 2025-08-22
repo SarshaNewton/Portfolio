@@ -31,6 +31,22 @@
     transform: scale(1.1);
     cursor: url('../Assets/pointer.png') 8 8, auto;
 }
+#download .tooltip{
+    bottom: -40%;
+    background-color: #FF71C5;
+    color: #8a015a;
+    padding: 8px 0px;
+    text-align: center;
+}
+.tooltip::after {
+    content: "";
+    top: -30%;
+    border-color: transparent transparent #FF71C5 transparent;
+}
+#download:hover .tooltip{
+    visibility: visible;
+    opacity: 1;
+}
 
 #spine{
     position: fixed;     
@@ -91,7 +107,6 @@
     }
 }
 
-
 #resume-container{
     position: fixed;         
     top: 50px;              
@@ -103,6 +118,7 @@
     z-index: 2;
     height: auto;
     padding-bottom: 50px;
+    padding-left: 20px;
        
 }
 #resume-container::-webkit-scrollbar {
@@ -111,6 +127,7 @@
 @media (max-width: 1088px) {
     #resume-container {
         padding-right: 10px;
+        padding-left: 5px;
     }
 }
 
@@ -174,7 +191,9 @@
 .card.top {
     justify-content: right;
 }
-
+.card:hover{
+        transform: none;
+    }
 .card.top.auto{
     height: auto;
 }
@@ -186,8 +205,6 @@
     #spine {
         top: 20px;
     }
-    .card:hover{
-        transform: none;
-    }
+    
 }
 
