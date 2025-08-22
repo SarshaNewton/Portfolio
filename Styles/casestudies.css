@@ -221,7 +221,7 @@ body{
     display: flex;
     justify-content: center;
     gap: 1rem;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
 }
 .double-up img{
     max-width: 100%; /* never exceed container */
@@ -279,6 +279,11 @@ body{
         max-width: 150px; /* never exceed container */
         width: clamp(150px, 45%, 500px); /* scale between 150px and 500px */
         height: auto;
+    }
+}
+@media (max-width: 768px) {
+    .double-up{
+        flex-wrap: wrap;
     }
 }
 @media (max-width: 400px) {
