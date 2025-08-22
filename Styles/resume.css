@@ -61,7 +61,8 @@
 
 @media (max-width: 768px) {
     #nav-rocket {
-        left: -60px;
+        left: -42px;
+        width: 30px;
     }
 }
 .star{

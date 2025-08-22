@@ -1,7 +1,8 @@
 /* Viewport clips overflow so no awkward edges */
 .carousel-container {
+  margin-inline: auto;  
   position: relative;
-  width: 100%;            /* key: hide outside content */
+  width: 100%; 
 }
 
 /* Track: pure flex row, no gaps/margins/padding */
@@ -59,26 +60,53 @@
   transform: scale(0.9);
   opacity: 0.8;
 }
-
-/* Buttons */
+/* Dots (shared) */
+.carousel-dots {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  gap: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -60px;
+}
+.carousel-dots button {
+  width: 9px;
+  height: 12px;
+  border-radius: 100px;
+  border: 0;
+  background: rgba(255,255,255,0.6);
+}
+.carousel-dots button[aria-selected="true"] {
+  background: rgba(255,255,255,1);
+  outline: 2px solid rgba(255,255,255,0.9);
+}
+.carousel-hitbox {
+  position: absolute;
+  height: 100%;
+  width: 70%;
+}
+/* ===== Buttons ===== */
 .carousel-btn {
-  font-size: 100px;
-  font-family: 'Backso';
+  cursor: url('../Assets/pointer.png') 8 8, auto;
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
   border: none;
-  color: white;
-  padding: 10px 40px;
-  cursor: url('../Assets/pointer.png') 8 8, auto;
-  border-radius: 60px;
+  color: rgb(255, 255, 255);
+  width: 64px;              
+  height: 64px;             
+  border-radius: 50%; 
+  font-size: 50px;  
   z-index: 3;
   display: flex;
   align-items: center;
   justify-content: center;
+  padding-bottom: 10px;
   transition: transform 0.4s ease, background-color 0.2s ease;
+  background-color: #ff029ac2;
 }
-.carousel-btn:hover { color:#ff029a; }
+.carousel-btn:hover { background-color:#FF71C5c2; }
 .carousel-btn.prev {
   left: 10px;
   text-shadow: 1px 2px 6px rgba(0,0,0,0.18);
@@ -88,34 +116,89 @@
   text-shadow: 2px 1px 6px rgba(0,0,0,0.18);
 }
 
-/* Mobile: show 1 at a time, no scaling for stability */
 @media (max-width: 768px) {
-  .carousel-item { flex: 0 0 100%; }
-  .carousel-item.center,
-  .carousel-item:not(.center) {
-    transform: none !important;
-    opacity: 1 !important;
+  /* Section layout */
+
+  /* Carousel sizing */
+  .carousel-container {
+    position: relative;
+    height: 90dvh;         /* your chosen height */
+    overflow: hidden;      /* JS controls movement */
   }
-  .carousel-btn {
-    padding: 10px 20px;
-  }
-  .carousel-item-inner a {
+
+  /* Ensure the sizing chain resolves so 3 items = 90dvh / 3 */
+  .carousel-track-container { height: 100%; }
+  .carousel-track {
+    height: 100%;
     display: flex;
-    justify-content: center;
+    flex-direction: column;       /* vertical stack */
+    will-change: transform;
+    transition: transform 0.4s ease-in-out;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+    overflow: visible;            /* allow scaled center to “spill” */
   }
+
+  /* Three items per screen (each 33.333% of container height) */
+  .carousel-item {
+    box-sizing: border-box;
+    min-height: 0;
+    transform-origin: center;
+    transition: transform .25s ease, opacity .25s ease;
+  }
+  .carousel-item-inner { height: 100%; }
+  .carousel-item-inner picture,
   .carousel-item-inner img {
-    width: 70%;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    border-radius: 0px;
   }
+  .carousel-item img:hover{
+    transform: none;
+    background: transparent;
+    border: none;
+  }
+
+  /* Buttons at bottom */
+  .carousel-btn {
+    position: absolute;    /* sit above nav; tweak if needed */
+    transform: none;
+    bottom: 10px;
+    top: auto;
+    width: 80px;
+    height: 80px;
+    font-size: 35px;
+    padding-bottom: 0px;
+    border-radius: 999px;
+    z-index: 6;       /* above hitbox */
+  }
+  .carousel-btn.prev { left: 12px; }
+  .carousel-btn.next { right: 12px; }
+
+  /* Optional: dots vertical on the right (remove if not using dots) */
+  .carousel-dots {
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    z-index: 6;
+  }
+  .carousel-dots button{
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+  .carousel-dots button[aria-selected="true"] {
+    background: rgb(0, 0, 0);
+    outline: 2px solid rgba(0, 0, 0, 0.9);
+  }
+}
+@media (max-width: 425px){
+  .carousel-container{
+    width: 90%;
+  }
+  .carousel-btn.prev { left: 0; }
+  .carousel-btn.next { right: 0; }
+    
 }
 
-@media (max-width: 480px) {
-  .carousel-btn {
-    color: #ff029aa9;
-  }
-  .carousel-btn:hover {
-    color: #FF71C5a9;
-  }
- .carousel-item-inner img {
-    width: 100%;
-  }
-}

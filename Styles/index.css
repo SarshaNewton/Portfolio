@@ -91,17 +91,17 @@
     #hyper-speed{ position: sticky; height: 50dvh; min-height: 50vh; width: 100%; top: 0; z-index: 2; }
 
     #projects-container{ 
-		position: sticky; 
+		position: relative; 
 		width: 100%; 
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		justify-content: center;
-		height: 100vh;
+    justify-content: center; 
+		height: 100dvh;
     min-height: 100vh;
 	}
   .carousel-container {
-    opacity: 0;
+    opacity: 0.3;
     transition: opacity 9s var(--ease-out);
   }
   .carousel-container.visible {
@@ -138,7 +138,7 @@
     pointer-events: auto !important;
   }
 
-  #nav-sentinel{ height: 1px; }
+  #nav-sentinel{ height: 1px; position: absolute; top: 50%;}
 
   @media (max-width: 768px) {
     h1{
@@ -147,4 +147,5 @@
     h2{
       font-size: 3rem;
     }
+     #projects-container { justify-content: flex-start; }
   } 
