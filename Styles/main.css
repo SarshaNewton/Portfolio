@@ -2,26 +2,7 @@
 * {
   -webkit-tap-highlight-color: transparent; /* iOS Safari & Chrome */
 }
-a, button {
-  outline: none;            /* remove default focus */
-  -moz-tap-highlight-color: transparent; /* experimental Firefox thing */
-}
-a:focus-visible,
-button:focus-visible {
-  outline: 2px solid #EB008C;
-  outline-offset: 3px;
-}
-body {
-  cursor: url('../Assets/cursor.webp') 8 8, 
-          url('../Assets/cursor.png') 8 8, 
-          auto;
-}
 
-a, button {
-  cursor: url('../Assets/pointer.webp') 8 8, 
-          url('../Assets/pointer.png') 8 8, 
-          auto;
-}
 /* Base */
 @font-face {
   font-family: 'Starbim';
@@ -57,9 +38,12 @@ html, body {
 
 body{
     position: relative;
-    font-family: 'Century Gothic', 'Montserrat', sans-serif;
+    font-family: 'Century Gothic', 'Montserrat','Poppins', sans-serif;
     color: #ffffff;
     overflow-x: hidden;
+    cursor: url('../Assets/cursor.webp') 8 8, 
+        url('../Assets/cursor.png') 8 8, 
+        auto;
 }
 
 h1{
@@ -92,6 +76,18 @@ button{
     background-color: transparent;
     border: none;
     font-family: inherit;
+}
+a, button {
+    outline: none;            /* remove default focus */
+    -moz-tap-highlight-color: transparent; /* experimental Firefox thing */
+    cursor: url('../Assets/pointer.webp') 8 8, 
+          url('../Assets/pointer.png') 8 8, 
+          auto;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #EB008C;
+  outline-offset: 3px;
 }
 picture{
     width: 100%;
