@@ -84,6 +84,18 @@
 #haufe .flex-item-graphic{
     flex: 0 0 auto;
 }
+#haufe .flex-item-graphic img{
+    transform-origin: center;
+    will-change: transform;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+#haufe .flex-item-graphic img:hover{
+    animation: spin 2s linear infinite;
+    will-change: transform;
+}
 #haufe .flex-item{
     flex: 1 1 auto; 
+}
+@media (prefers-reduced-motion: reduce) {
+  .rotor:hover { animation: none; }
 }
