@@ -1,6 +1,5 @@
 .casestudy-carousel {
   position: relative;
-  overflow: hidden;
   width: 100%;
   box-sizing: border-box;
   height: 420px; /* Set fixed height */
