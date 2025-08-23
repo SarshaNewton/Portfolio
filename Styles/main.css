@@ -410,6 +410,9 @@ picture{
     margin: 10px 0;
     gap: 10px;
 }
+.note picture{
+    width: auto;
+}
 .note-icon{
     width: 50px !important;
     transition: transform 0.3s ease;
@@ -424,6 +427,7 @@ picture{
     flex: 1 1 auto;    
     min-width: 0;
 }
+
 .font-25{
     font-size: 25px !important;
 }
