@@ -281,6 +281,7 @@ picture{
     z-index: 998;
     will-change: transform;
     overflow: hidden;
+    padding-bottom: 20px;
 }
 .flex-container{
     display: flex;
@@ -355,6 +356,7 @@ picture{
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    margin-top: 60px;
 }
 .underlined{
     text-decoration: underline;
@@ -403,7 +405,8 @@ picture{
 .note{
     display: flex;
     align-items: flex-start;
-    margin: 10px 0;
+    margin-top: 20px;
+    margin-bottom: 10px;
     gap: 10px;
 }
 .note picture{
@@ -592,23 +595,7 @@ picture{
 }
 .caption{
     font-size: 12px !important;
-}
-.right{
-    text-align: right;
-}
-.right-bullet{
-  list-style: none;         /* remove default marker */
-  padding: 0;
-  text-align: right;
-}
-.right-bullet li {
-  position: relative;
-  padding-right: 1.2em;     /* space for the custom bullet */
-}
-.right-bullet li::before {
-  content: "•";
-  position: absolute;
-  right: 0;                 /* bullet on the right edge */
+    margin-top: 15px;
 }
 .transform {
     transition: transform 1s ease;

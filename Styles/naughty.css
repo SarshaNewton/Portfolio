@@ -29,9 +29,8 @@
     justify-content: center;
 }
 }
-#naughty .role-item{
-    color: #111f4d;
-    background-color: #11b0e0;
+#naughty .role-snapshot{
+    color: #087596;
 }
 #naughty .intro-image{
     display: flex;

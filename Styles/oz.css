@@ -22,10 +22,13 @@
     background-color: #3563ce52;
 }
 #oz .role-item{
-    background-color: #FFCE5F;
+    color: #674801;
 }
 #oz #content-intro{
     background: linear-gradient(var(--angle), #FDB614, #C07E4C);
+}
+#oz .intro-content picture{
+    justify-content: flex-start;
 }
 #oz #content-intro h3{
   font-family: "Magical Neverland";
