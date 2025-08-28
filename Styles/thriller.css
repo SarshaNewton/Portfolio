@@ -29,12 +29,12 @@
     margin-bottom: 150px;
 }
 #goals .tile-list li{
-    color: #a76406;
-    background-color: #f3ba29d1;
+    color: #ffe9eb;
+    background-color: #d4313fd1;
 }
 #constraints .tile-list li {
-    color: #a76406;
-    background-color: #f3ba297a;
+    color: #ffe9eb;
+    background-color: #d4313f93;
 }
 #thriller .flex-container, #thriller .centered-container{
     margin-bottom: 150px;
