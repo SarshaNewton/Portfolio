@@ -1,12 +1,6 @@
 // ===== Cached refs =====
 const overlay   = document.getElementById('overlay');
-const darkFade  = document.getElementById('dark-fade');
-const aboutDesc = document.getElementById('about-first');
-const aboutEpic = document.getElementById('about-epic');
-const about     = document.getElementById('about-me-container');
 const stages    = Array.from(document.querySelectorAll('.stage'));
-const hyperWrap = document.getElementById('hyper-speed-container');
-const hyperVid  = document.getElementById('idk');
 const projectsContainer = document.getElementById('projects-container');
 const menuDiv = document.getElementById('menu');
 
@@ -57,10 +51,6 @@ function onScrollFrame(){
 
   const zoomMultiplier = calcZoomMultiplier(vw);
 
-  // Only compute expensive rects we actually need this frame
-  const hyperRect = hyperWrap.getBoundingClientRect();
-  const onHyperScreen = !(hyperRect.bottom <= 0 || hyperRect.top >= vh);
-
   // === WRITES (batch + only when changed)
 
   // Stage opacities (special-case index 2: show only when on screen)
@@ -93,66 +83,7 @@ function onScrollFrame(){
     menuDiv.style.opacity = 1;
   }
 
-  // About text stagger
-  if (currentIndex === 1) {
-    const desc = Math.min(localProgress / 0.5, 1);
-    if (last.aboutDescOpacity !== desc) {
-      aboutDesc.style.opacity = desc;
-      last.aboutDescOpacity = desc;
-    }
-    let epic = (localProgress - 0.3) / 0.5;
-    epic = clamp01(epic);
-    if (last.aboutEpicOpacity !== epic) {
-      aboutEpic.style.opacity = epic;
-      last.aboutEpicOpacity = epic;
-    }
-  }
 
-  // ===== PHASED BLACKOUT driven by HyperSpeed position =====
-  const enterSpan = 1.0 * vh; // 0→1 as top goes vh→0
-  const exitSpan  = 0.6 * vh; // 1→0 as bottom goes 0→vh
-
-  const rampUp   = (x, span) => clamp01(1 - x / span);  // 0→1 as x: span→0
-  const rampDown = (x, span) => clamp01(x / span);      // 1→0 as x: 0→span
-
-  let blackout = 0;
-
-  if (!onHyperScreen) {
-    blackout = 0;
-  } else if (hyperRect.top > 0 && hyperRect.top <= vh) {
-    // entering from below
-    blackout = rampUp(hyperRect.top, enterSpan);
-  } else if (hyperRect.top <= 0 && hyperRect.bottom >= vh) {
-    // fully covering
-    blackout = 1;
-  } else if (hyperRect.bottom > 0 && hyperRect.bottom < vh) {
-    // exiting upward
-    blackout = rampDown(hyperRect.bottom, exitSpan);
-  }
-
-  // Apply blackout to dark overlay
-  if (last.darkFadeOpacity !== blackout) {
-    darkFade.style.opacity = blackout;
-    last.darkFadeOpacity = blackout;
-  }
-
-  // Show/hide hyper video only when needed
-  if (window.innerWidth <= 768) {
-    hyperVid.style.display = 'none';
-    hyperWrap.style.display = 'none';
-  } else {
-    const wantDisplay = blackout > 0;
-    const targetDisplay = wantDisplay ? 'block' : 'none';
-    if (last.hyperDisplay !== targetDisplay) {
-      hyperVid.style.display = targetDisplay;
-      last.hyperDisplay = targetDisplay;
-    }
-    const vidOpacity = wantDisplay ? (blackout < 0.02 ? 0 : blackout) : 0;
-    if (last.hyperOpacity !== vidOpacity) {
-      hyperVid.style.opacity = vidOpacity;
-      last.hyperOpacity = vidOpacity;
-    }
-  }
 
   // (Projects fade handled by IntersectionObserver below)
 }

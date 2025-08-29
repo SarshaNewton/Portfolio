@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Sarsha Newton | UX Designer</title>
+        <meta name="description" content="Designing warm, out-of-this-world experiences. Portfolio of Sarsha Newton — UX/UI, prototypes, case studies.">
+        <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
+         <style>
+            body { margin: 0; font-family: 'Century Gothic', 'Montserrat', sans-serif; background: #000;}
+            #hero-content { position: sticky; top: 0; z-index: 2; height: 100dvh; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow-x: hidden;}
+            #hero-content h1 { font-family: 'Starbim', sans-serif; color: #EB008C; margin-bottom: 0;}
+            #hero-content h2 {font-family: 'Backso', sans-serif; color: #FF71C5; font-size: 5rem; margin: -20px 0 0 0;}
+            #hero-content p { color: #fff; margin-top: 0;}
+        </style>
+        <link rel="stylesheet" href="Styles/main.css">
+        <link rel="stylesheet" href="Styles/index.css">
+        <link rel="stylesheet" href="Styles/carousel.css">
+        <link rel="preload" href="Fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+    </head>
+
+    <body id="home">
+        <canvas id="starCanvas"
+            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
+        </canvas>
+
+        
+        <div id="page-prompt" class="lottie-wrapper">
+            <lottie-player class="scroll-prompt" src="Assets/scrollwitharrow.json" background="transparent" speed="1" loop autoplay alt="Scroll Prompt"></lottie-player>
+        </div>
+       
+        <div id="parent">
+            <!-- Fullscreen rocket video overlay -->
+            <video id="rocketVideo"
+                style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
+                playsinline
+                muted>
+                <!-- Main (transparent) -->
+                <source src="Assets/rocketlaunch.webm" type="video/webm">
+                <!-- Fallback (Safari, no alpha) -->
+                <source src="Assets/rocketlaunch.mp4" type="video/mp4">
+            </video>
+
+            <!-- Created a fixed video that just has 0 opacity and just spawns in when hyper should -->
+            <video id="idk" class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/HyperSpeed-poster.png">
+                    <source src="Assets/HyperSpeed.mp4" type="video/mp4" />
+            </video>
+
+            <!-- Overlay -->
+            <div id="overlay">
+                <picture>
+                    <source srcset="Assets/Nebula.webp" type="image/webp">
+                    <source srcset="Assets/Nebula.png" type="image/png">
+                    <img src="Assets/Nebula.png" alt="Nebula Overlay"/>
+                </picture>
+            </div>
+
+            <!-- Jump to Bottom -->
+            <div id="menu">
+                <button id="jump-button">Jump to Projects!</button>
+            </div>
+
+            <!-- Background -->
+            <div id="background">
+                <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.webp">
+                    <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                </video>
+                <div class="gradient"></div>
+            </div>
+            <link rel="preload" as="image" href="Assets/MovingStars-poster.webp">
+
+            <!-- Scroll container -->
+            <div id="scroll-container">
+                <!-- Dark overlay for fades -->
+                <div id="dark-fade"></div>
+
+                <!-- Hero -->
+                <div id="hero-content" class="stage">
+                    <h1>Sarsh<span class="a-font">a</span></h1>
+                    <h2>&lt;Newton&gt;</h2>
+                    <p>Designing warm, out of this world experiences</p>
+                    <div class="lottie-wrapper">
+                        <lottie-player class="scroll-prompt" src="Assets/scrollwitharrow.json" background="transparent" speed="1" loop autoplay alt="Scroll Prompt"></lottie-player>
+                    </div>
+                </div>
+
+                <!-- About -->
+                <div id="about-me-container" class="stage">
+                    <div id="about-me">
+                    <h2>Who Am I?</h2>
+                    <p id="about-first">A UX and brand focused designer passionate about creating warm, out of this world experiences that feel human and memorable</p>
+                    <p id="about-epic">Here, I'll show you</p>
+                    <div id="about-scroll-prompt" class="lottie-wrapper">
+                        <lottie-player class="scroll-prompt" src="Assets/scrollwitharrow.json" background="transparent" speed="1" loop autoplay alt="Scroll Prompt"></lottie-player>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Hyperspeed -->
+                <div id="hyper-speed-container">
+                    <div id="hyper-speed" class="stage">
+                    <!-- No hyperspeed video here. Too much work and I'm just a girl -->
+                    </div>
+                </div>
+
+                <!-- Projects -->
+                <div id="projects-container">
+                    <div id="nav-sentinel" aria-hidden="true"></div>
+                    <div class="carousel-container">
+                        <button class="carousel-btn prev">←</button>
+                        <div class="carousel-track-container">
+                            <div class="carousel-track">
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="oz.html" aria-label="Case Study about OZ, a flight accessibility app">
+                                        <picture>
+                                            <source srcset="Assets/Oz.webp" type="image/webp">
+                                            <source srcset="Assets/Oz.png" type="image/png">
+                                            <img src="Assets/Oz.png" alt="Oz Project">
+                                        </picture>
+                                    </a>
+                                </div></div>
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="thriller.html" aria-label="Case Study about Thriller, a website for an apartment complex">
+                                        <picture>
+                                            <source srcset="Assets/Thriller.webp" type="image/webp">
+                                            <source srcset="Assets/Thriller.png" type="image/png">
+                                            <img src="Assets/Thriller.png" alt="Thriller Project">
+                                        </picture>
+                                    </a>
+                                </div></div>
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="naughty.html" aria-label="Design Spotlight about Naught, the ESN Timisoara Mascot">
+                                        <picture>
+                                            <source srcset="Assets/Naughty.webp" type="image/webp">
+                                            <source srcset="Assets/Naughty.png" type="image/png">
+                                            <img src="Assets/Naughty.png" alt="Naughty Project">
+                                        </picture>
+                                    </a>
+                                </div></div>
+                                <div class="carousel-item"><div class="carousel-item-inner">
+                                    <a href="haufe.html" aria-label="Internship Breakdown about Haufe, the internal tools I crafted for the team">
+                                        <picture>
+                                            <source srcset="Assets/Haufe.webp" type="image/webp">
+                                            <source srcset="Assets/Haufe.png" type="image/png">
+                                            <img src="Assets/Haufe.png" alt="Haufe Project">
+                                        </picture>
+                                    </a>
+                                </div></div>
+                                <!-- more projects here -->
+                            </div>
+                            <div class="carousel-dots" id="carousel-dots"></div> 
+                        </div>
+                        <button class="carousel-btn next">→</button>
+                    </div>
+                </div>
+            </div>  
+        </div>
+
+        <div id="nav">
+                <a href="index.html#projects-container">
+                    <div class="nav-item-active">
+                        <div class="lottie-wrapper">
+                            <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                        </div>
+                        <p>Projects</p>
+                        <img class="chevron" src="Assets/chevron-up.svg" alt="Chevron Icon" />
+                    </div>
+                </a>
+
+                <a href="about.html">
+                    <div class="nav-item">
+                        <div class="lottie-wrapper hidden">
+                            <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
+                        </div>
+                        <p>About</p>
+                    </div>
+                </a>
+
+                <a href="resume.html">
+                    <div class="nav-item">
+                        <div class="lottie-wrapper hidden">
+                            <lottie-player src="Assets/briefcase.json" background="transparent" speed="1" style="width: 30px; height: 50px;" loop autoplay></lottie-player>
+                        </div>
+                        <p>Resume</p>
+                    </div>
+                </a>
+            </div>
+        
+        <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+        <script src="Scripts/jump-to-projects.js"></script>
+        <script src="Scripts/switch-prompt.js"></script>
+        <script src="Scripts/show-prompts.js"></script>
+        <script src="Scripts/cosmic.js"></script>
+        <script src="Scripts/hide-nav.js"></script>
+        <script src="Scripts/rocketlaunch.js"></script>
+        <script src="Scripts/nav.js"></script>
+        <script src="Scripts/main.js"></script>
+        <script src="Scripts/carousel.js"></script>
+    </body>
+</html>
