@@ -1,6 +1,7 @@
 (() => {
   const sentinel = document.getElementById('nav-sentinel');
   const nav = document.getElementById('nav');
+  const menuDiv = document.getElementById('menu');
   if (!sentinel || !nav) return;
 
   function toggleNav() {
@@ -8,8 +9,10 @@
     const inView = rect.top < window.innerHeight && rect.bottom >= 0;
     if (inView) {
       nav.classList.add('nav-visible');
+      menuDiv.classList.add('pop-out');
     } else {
       nav.classList.remove('nav-visible');
+      menuDiv.classList.remove('pop-out');
     }
   }
 

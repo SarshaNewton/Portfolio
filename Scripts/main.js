@@ -8,6 +8,7 @@ const stages    = Array.from(document.querySelectorAll('.stage'));
 const hyperWrap = document.getElementById('hyper-speed-container');
 const hyperVid  = document.getElementById('idk');
 const projectsContainer = document.getElementById('projects-container');
+const menuDiv = document.getElementById('menu');
 
 // ===== State =====
 let ticking = false;
@@ -80,6 +81,7 @@ function onScrollFrame(){
   if (last.overlayHidden !== shouldHideOverlay) {
     overlay.classList.toggle('is-hidden', shouldHideOverlay);
     last.overlayHidden = shouldHideOverlay;
+    menuDiv.style.opacity = 0.6;
   }
   if (!shouldHideOverlay) {
     const t = easeOutCubic(localProgress);
@@ -88,6 +90,7 @@ function onScrollFrame(){
       overlay.style.transform = `scale(${scale})`;
       last.overlayScale = scale;
     }
+    menuDiv.style.opacity = 1;
   }
 
   // About text stagger

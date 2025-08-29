@@ -94,22 +94,16 @@ requestAnimationFrame(updateSurface);
   }
 
   function closePopover(){
-  pop.classList.remove('open');
+    pop.classList.remove('open');
 
-  // if you added these anywhere on open, remove them here:
-  document.body.classList.remove('nav-open');
-  chevron.src = 'Assets/chevron-up.svg';
-  nav.classList.remove('compact-open');
-  div.classList.remove('compact-open');
+    document.body.classList.remove('nav-open');
+    chevron.src = 'Assets/chevron-up.svg';
+    nav.classList.remove('compact-open');
+    div.classList.remove('compact-open');
 
-  // if you created a backdrop/surface div, remove it:
-  const surface = document.querySelector('.nav-surface');
-  if (surface) surface.remove();
-
-  // if you temporarily set styles on the nav, clear them:
-  // nav.style.backdropFilter = '';
-  // nav.style.background = '';
-}
+    const surface = document.querySelector('.nav-surface');
+    if (surface) surface.remove();
+  }
 
 
   function handleNavigate(e, anchor){
