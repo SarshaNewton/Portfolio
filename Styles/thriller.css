@@ -30,11 +30,11 @@
 }
 #goals .tile-list li{
     color: #ffe9eb;
-    background-color: #d4313fd1;
+    background-color: #d11a2ad1;
 }
 #constraints .tile-list li {
     color: #ffe9eb;
-    background-color: #d4313f93;
+    background-color: #d11a29b7;
 }
 #thriller .flex-container, #thriller .centered-container{
     margin-bottom: 150px;
@@ -57,10 +57,6 @@
 
 #thriller .role-snapshot{
     color: #d4313f;
-}
-
-#thriller .role-snapshot{
-    justify-content: space-around;
 }
 
 #thriller #content-intro{

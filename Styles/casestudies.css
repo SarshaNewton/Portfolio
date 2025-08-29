@@ -256,6 +256,7 @@ body{
     .role-snapshot{
         gap: 15px;
         padding: 0px 10px;
+        justify-content: center;
     }
     .role-item{
         font-size: 12px;
