@@ -1,4 +1,4 @@
-#mini-studies #slide-container{
+#slide-container{
     background-color: #FFECF7;
 } 
 
@@ -31,7 +31,9 @@
 #ethical-cookie video{
     border-radius: 80px;
 }
-
+.just-video#slide-container{
+    align-content: center;
+}
 
 @media (max-width: 594px){
     h1{
