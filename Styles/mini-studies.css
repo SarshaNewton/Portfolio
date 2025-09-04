@@ -1,0 +1,40 @@
+#mini-studies #slide-container{
+    background-color: #FFECF7;
+} 
+
+#mini-studies-heading{
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+#mini-studies-heading h1{
+    color: white;
+}
+#nebula{
+    position: absolute;
+    z-index: -1;
+    top: 0;
+}
+#nebula img{
+    width: 100%;
+}
+#mini-studies-container{
+    background-color: #FFECF7;
+    height: 100%;
+}
+.mini-study{
+    padding: 30px 10px;
+}
+.tool-item p{
+    margin-top: -20px;
+}
+@media (max-width: 594px){
+    h1{
+        font-size: 4rem;
+    }
+}
+@media (max-width: 342px){
+    h1{
+        font-size: 3rem;
+    }
+}

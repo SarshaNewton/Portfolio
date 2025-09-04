@@ -282,6 +282,7 @@ picture{
     will-change: transform;
     overflow: hidden;
     padding-bottom: 20px;
+    min-height: 100dvh;
 }
 .flex-container{
     display: flex;
