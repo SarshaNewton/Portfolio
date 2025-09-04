@@ -28,13 +28,25 @@
 .tool-item p{
     margin-top: -20px;
 }
+#ethical-cookie video{
+    border-radius: 80px;
+}
+
+
 @media (max-width: 594px){
     h1{
         font-size: 4rem;
     }
+}
+@media (max-width: 400px){
+    #ethical-cookie video{
+    border-radius: 60px;
+}
 }
 @media (max-width: 342px){
     h1{
         font-size: 3rem;
     }
 }
+
+
