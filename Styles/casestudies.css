@@ -9,7 +9,13 @@ body{
     font-weight: bolder;
     margin-bottom: 10px;
 }
-
+section{
+    width: 100%;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
 #content-intro{
     --angle: 0deg;
     animation: spin-angle 20s linear infinite;
@@ -25,6 +31,7 @@ body{
 .content,
 .heading {
     position: relative;
+    align-self: center;
 }
 .intro{
     display: grid;
@@ -46,7 +53,12 @@ body{
     font-weight: bold;
     color: rgb(97, 97, 97);
 }
-
+.flex-container, .flex-containerd, .paragraph, .tools-container{
+    margin-bottom: 120px;
+}
+#prob-solution.flex-containerd{
+    margin-bottom: 0px;
+}
 .role-snapshot{
     display: flex;
     flex-wrap: wrap;
@@ -84,13 +96,12 @@ body{
 .content p{
     font-size: 18px;
 }
-.the-problem{
-    margin-bottom: 60px;
-    font-style: italic;
-    text-align: center;
+#prob-solution{
+    padding: 0px 50px;
 }
-.the-problem p{
-    font-size: 22px;
+
+#prob-solution p{
+    font-size: 18px;
 }
 .hero-statement{
     text-align: center;
@@ -221,10 +232,10 @@ body{
     justify-content: center;
     gap: 1rem;
     flex-wrap: nowrap;
+    margin-bottom: 40px;
 }
 .double-up img{
-    max-width: 100%; /* never exceed container */
-    width: clamp(150px, 45%, 500px); /* scale between 150px and 300px */
+    width: 100%; 
     height: auto;
 }
 .small-picture{
@@ -292,6 +303,9 @@ body{
     }
     .content{
         width: 100%;
+    }
+    #prob-solution{
+        padding: 0px 10px;
     }
     .flex-container, .flex-containerd, .centered-container, .wireframes, .paragraph{
          padding: 0px 10px;

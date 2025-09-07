@@ -1,0 +1,322 @@
+body{
+    color: #4f4f4f;
+}
+.case-study h3{
+    font-size: 2rem;
+}
+.case-study h4{
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+#content-intro{
+    --angle: 0deg;
+    animation: spin-angle 20s linear infinite;
+    display: flex;
+    flex-wrap: wrap;
+}
+#content-intro h3{
+    font-weight: 200;
+    font-size: 7rem;
+    margin: 0px;
+}
+.intro,
+.content,
+.heading {
+    position: relative;
+}
+.intro{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 10px 0px;
+    align-items: center;
+    padding-top: 30px;
+    width: 100%;
+}
+.intro-content{
+    padding: 0px 60px;
+}
+.intro-content img{
+    width: 35%;
+}
+ #intro-description{
+    font-size: 35px;
+    font-weight: bold;
+    color: rgb(97, 97, 97);
+}
+
+.role-snapshot{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    color: rgb(44, 44, 44);
+    gap: 20px;
+}
+
+.role-item{
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 16px;
+}
+.role-item svg{
+  width: 24px;
+  height: 24px;
+}
+
+.mockup{
+    object-fit: cover;
+    max-width: 100%;
+}
+.content-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.content{
+    width: 70%;
+}
+.content p{
+    font-size: 18px;
+}
+.the-problem{
+    margin-bottom: 60px;
+    font-style: italic;
+    text-align: center;
+}
+.the-problem p{
+    font-size: 22px;
+}
+.hero-statement{
+    text-align: center;
+    display: flex;
+    width: 100%;
+    height: 30vh;
+    align-items: center;
+    justify-content: center;
+}
+.hero-statement h3{
+     font-size: 6rem;
+}
+.explained{
+    text-align: center;
+    font-size: 20px !important;
+    font-style: italic;
+}
+
+.tools-container{  
+    text-align:center; 
+}
+.tools-used{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap:32px 24px;
+    align-items:start;        
+}
+
+.tool-item{
+  display:grid;
+  gap:10px;
+  justify-items:center;
+}
+.tool-icon{
+    width:140px;               
+    aspect-ratio:1 / 1;        
+    display:grid;
+    place-items:center;
+    border-radius:18px;       
+    /* background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.06); */
+    transition: transform .25s ease;
+}
+.tool-item:hover .tool-icon{ 
+    transform: translateY(-4px) scale(1.03); 
+    z-index: 0; 
+}
+.tool-icon img{
+    max-width:70%;
+    max-height:70%;
+    object-fit:contain;        
+}
+
+.tool-item p{
+  margin:0;
+  font-size:1rem;
+  line-height:1.2;
+  max-width:140px;
+}
+
+
+#explanation{
+    background-image: url('../Assets/question.svg');
+    background-repeat: repeat;
+}
+#process{
+    background-image: url('../Assets/plot.svg');
+    background-repeat: repeat;
+
+}
+#solution{
+    background-image: url('../Assets/grid.svg');
+    background-repeat: repeat;
+}
+#conclusion{
+    background-image: url('../Assets/starsmotif4.svg');
+    
+}
+#confidential{
+    background-image: url('../Assets/confidential.svg');
+    background-repeat: repeat;
+    background-size: 30px 50px;
+}
+.inspo-board{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.inspo-board img{
+    object-fit: contain;
+    width: 100%;
+}
+
+/* mobile tune */
+@media (max-width:600px){
+  .tools-used{ gap:20px 14px; }
+  .tool-icon{ width:120px; }
+  .tool-item p{ font-size:.95rem; }
+}
+
+
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    width: 100%;
+    background-repeat: repeat;
+    background-position: center;
+    background-size: 50px 50px;
+    min-height: 35vh;
+    margin: 80px 0px;
+    animation: bg-pan 5s linear infinite;
+}
+.heading h3{
+    font-family: 'Backso', sans-serif;
+    font-weight: 400;
+    font-size: 3rem;
+}
+.heading h3 span{
+    font-size: 2rem;
+}
+.blurb{
+    margin: 50px 0px;
+}
+.double-up{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: nowrap;
+}
+.double-up img{
+    max-width: 100%; /* never exceed container */
+    width: clamp(150px, 45%, 500px); /* scale between 150px and 300px */
+    height: auto;
+}
+.small-picture{
+    max-width: 80%; /* never exceed container */
+    width: clamp(150px, 45%, 500px); /* scale between 150px and 500px */
+    height: auto;
+}
+.center-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Media Queries*/
+@media (max-width: 1000px) {
+    .case-study p{
+        font-size: 16px;
+    }
+    .intro {
+        display: flex;    
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    .intro-content{
+        padding: 0px;
+    }
+    .role-snapshot{
+        gap: 15px;
+        padding: 0px 10px;
+        justify-content: center;
+    }
+    .role-item{
+        font-size: 12px;
+    }
+    .hero-statement h3{
+        font-size: 3rem;
+    }
+    .heading h3{
+        width: 100%;
+        font-size: 2.5rem;
+    }
+    #content-intro h3{
+        font-size: 4rem !important;
+    }
+    .explained{
+        font-size: 16px !important;
+    }
+    
+    .small-picture{
+        max-width: 150px; /* never exceed container */
+        width: clamp(150px, 45%, 500px); /* scale between 150px and 500px */
+        height: auto;
+    }
+}
+@media (max-width: 768px) {
+    .double-up{
+        flex-wrap: wrap;
+    }
+}
+@media (max-width: 400px) {
+    #content-intro h3{
+        font-size: 2.7rem !important;
+    }
+    .content{
+        width: 100%;
+    }
+    .flex-container, .flex-containerd, .centered-container, .wireframes, .paragraph{
+         padding: 0px 10px;
+    }
+    .rounded{
+        border-radius: 20px !important;
+    }
+
+}
+
+/* Animations */
+@property --angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes bg-pan {
+  0% {
+    background-position: 0 0; /* start position */
+  }
+  100% {
+    background-position: 50px 0; /* how far to slide horizontally */
+  }
+}
+@keyframes spin-angle {
+  to { --angle: 360deg; }
+}

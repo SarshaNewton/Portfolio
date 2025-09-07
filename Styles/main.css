@@ -293,7 +293,6 @@ picture{
 .flex-containerd{
     display: flex;
     gap: 2rem;
-    align-items: top;
     margin-bottom: 20px;
 }
 .flex-item {
@@ -405,7 +404,7 @@ picture{
 }
 .note{
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     margin-top: 20px;
     margin-bottom: 10px;
     gap: 10px;

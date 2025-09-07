@@ -5,7 +5,9 @@
 /* #oz{
     background-color: #FFFAED;
 } */
-
+#oz #prob-solution{
+    margin-top: -30px;
+}
 #oz #slide-container{
     background-color: #FFFAED;
 } 
@@ -37,6 +39,85 @@
 }
 #oz tool.container{
     margin:60px 0;
+}
+/* ---- Logo evolution grid ---- */
+.logo-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr; /* logo → arrow → logo → arrow → logo */
+  column-gap: clamp(16px, 4vw, 40px);
+  row-gap: 12px;
+  align-items: start;         /* tiles start at top */
+  justify-items: center;      /* center each column */
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: clamp(8px, 1.5vw, 16px) clamp(8px, 2vw, 24px);
+}
+
+/* Each logo tile */
+.logo-grid .tile {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  gap: 8px;
+  text-align: center;
+}
+
+/* Make sure logo images are big (your .note-icon likely makes icons tiny) */
+.logo-grid .tile img.logo-img {
+  width: clamp(96px, 12vw, 200px);
+  height: auto;
+  display: block;
+}
+
+/* Titles under each logo */
+.logo-grid .tile > p {
+  margin: 6px 0 0;
+  font-weight: 600;
+  align-self: center;
+}
+
+/* Bullets under middle/right tiles */
+.logo-grid .tile ul {
+  margin: 6px 0 0;
+  padding-left: 1.1rem;
+  text-align: left;
+  max-width: 36ch;                  /* keeps line length balanced */
+  line-height: 1.45;
+  /* optional subtle tone:
+  color: #5b5b5b;
+  */
+}
+
+/* Arrows centered between tiles */
+.logo-grid .arrow { 
+  align-self: flex-start; 
+  margin-top: 40px;
+}
+
+.logo-grid .arrow-img {
+  width: 70px;
+  height: auto;
+  display: block;
+  opacity: 0.9;
+}
+
+/* Responsive: stack to one column, rotate arrows downward */
+@media (max-width: 900px) {
+  .logo-grid {
+    grid-template-columns: 1fr;      /* single column */
+    justify-items: start;            /* left-align content */
+  }
+  .logo-grid .tile { align-items: flex-start; text-align: left; }
+  .logo-grid .tile .note-icon,
+  .logo-grid .tile img.logo-img { width: clamp(88px, 22vw, 120px); }
+
+  .logo-grid .arrow {
+    justify-self: center;
+    margin: 8px 0;
+    transform: rotate(90deg);        /* sideways arrow becomes down arrow */
+  }
+  .logo-grid .tile ul { max-width: 48ch; }
 }
 
 #oz #zoomed img{
