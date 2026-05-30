@@ -111,6 +111,8 @@ picture{
     align-items: center;
     justify-content: center;
 }
+
+/*Main Nav*/
 #nav{ 
     display: flex; 
     width: 100%; 
@@ -141,6 +143,37 @@ picture{
 #nav p{
     font-size: 15px !important;
 }
+.nav-item-active{
+    background-color: #fc91044d;    
+}
+.nav-item, .nav-item-active{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    will-change: transform;
+    border-radius: 40px;
+    padding:0px 30px;
+    -webkit-border-radius: 40px;
+    height: 90%;
+    transition: transform 0.3s ease;
+}
+.nav-item:hover, .nav-item-active:hover{
+    transform: scale(1.1);
+}
+.nav-item:hover, .nav-item-active:hover p{
+    background-color: #eb008d49;
+}
+.nav-item:hover .hidden{
+    display: block !important;
+}
+.nav-item-active .chevron, .nav-item .chevron{
+    display:none;
+    position: absolute;
+    right: 30px;
+    width: 30px;
+}
+
 .nav-popover {
   position: fixed;
   z-index: 99999;
@@ -176,7 +209,6 @@ picture{
     z-index: 9998;              
     transition: height .28s var(--ease-out, ease);
 }
-
 .compact-open {
   background-color: #fc91041d !important;
   backdrop-filter: none !important;
@@ -325,37 +357,7 @@ picture{
       transform: translateZ(0);
     backface-visibility: hidden;
     will-change: transform;
-}
-.nav-item-active{
-    background-color: #fc91044d;    
-}
-.nav-item, .nav-item-active{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    will-change: transform;
-    border-radius: 40px;
-    padding:0px 30px;
-    -webkit-border-radius: 40px;
-    height: 90%;
-    transition: transform 0.3s ease;
-}
-.nav-item:hover, .nav-item-active:hover{
-    transform: scale(1.1);
-}
-.nav-item:hover, .nav-item-active:hover p{
-    background-color: #eb008d49;
-}
-.nav-item:hover .hidden{
-    display: block !important;
-}
-.nav-item-active .chevron, .nav-item .chevron{
-    display:none;
-    position: absolute;
-    right: 30px;
-    width: 30px;
-}
+} 
 .bolded{
     font-weight: 800;
 }
