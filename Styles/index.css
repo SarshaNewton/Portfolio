@@ -19,7 +19,7 @@
 
     /* Scroll container */
     #scroll-container{ position: relative; display: block; z-index: 2; width: 100%; }
-    #scroll-container p{ color: white; font-size: 18px; }
+    #scroll-container p{ font-size: 18px; }
 
     /* Sticky stages */
     #intro { height: 160dvh; min-height: 160vh; position: relative; }
