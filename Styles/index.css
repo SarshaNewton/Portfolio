@@ -85,12 +85,12 @@
       height: 100dvh; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
     }
     #hero-content h1{ margin-bottom: 0; }
-    #hero-content h2{ font-size: 5.8rem; margin-top: -50px; margin-bottom: 0; }
-     #hero-content p{font-size: 20px; margin-top: -15px; font-weight: 200;}
+    #hero-content h2{ font-size: 7rem; margin-top: -30px; margin-bottom: 0; }
+     #hero-content p{font-size: 20px; margin-top: -20px; font-weight: 200;}
     @media (max-width: 768px) {
-      h1{font-size: 5rem;}
-      #hero-content h2{ font-size: 3.8rem; margin-top: -40px }
-      #hero-content p{font-size: 16px; margin-top: 0;}
+      h1{font-size: 6rem;}
+      #hero-content h2{ font-size: 5rem; margin-top: -20px; }
+      #hero-content p{font-size: 16px; margin-top: -10px;}
     }
 
     #spacer{
