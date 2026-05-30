@@ -2,6 +2,7 @@
 * {
   -webkit-tap-highlight-color: transparent; /* iOS Safari & Chrome */
 }
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
 /* Base */
 @font-face {
@@ -38,7 +39,8 @@ html, body {
 
 body{
     position: relative;
-    font-family: 'Century Gothic', 'Montserrat','Poppins', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
     color: #ffffff;
     overflow-x: hidden;
     cursor: url('../Assets/cursor.webp') 8 8, 
@@ -61,8 +63,8 @@ h2{
 } */
 
 h1, h2{
-    font-family: 'Century Gothic', 'Montserrat','Poppins', sans-serif;
-    font-weight: 800;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
 }
 
 h1{
@@ -236,7 +238,6 @@ picture{
   position: fixed;
   z-index: 99999;
   width: 100dvh;
-  color: #fff;
   border-radius: 16px;
   padding: 8px;
   display: none;
@@ -245,8 +246,10 @@ picture{
 
 .nav-popover a {
   display: flex; align-items: center; justify-content: center;
-  gap: 10px; text-decoration: none; color: #fff;
+  gap: 10px; text-decoration: none; color: #000;
+  font-weight: 500;
   padding: 10px 12px; border-radius: 10px;
+  font-size: 20px;
 }
 .nav-popover a:hover { background: rgba(255,255,255,.06); }
 
@@ -624,7 +627,7 @@ picture{
   }
 
   #nav p{
-    font-size: 17px !important;
+    font-size: 20px !important;
   }
   #nav.is-compact .nav-item-active .chevron {
     display: block;
