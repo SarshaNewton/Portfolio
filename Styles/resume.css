@@ -172,7 +172,7 @@
     gap: 0px;
     width: 300px;
     height: 400px;
-    background-color: rgba(0, 0, 0, 0.327);
+    background-color: rgba(0, 0, 0, 0.2);
 }
 .card:hover {
     transform: scale(1.05);

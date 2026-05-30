@@ -32,16 +32,18 @@
   width: 100%;
   display: block;
   border-radius: 40px;
+  transition: transform 0.3s ease;
 }
 
 /* Hover gradient ring */
 .carousel-item img:hover{
-  transform: rotate(5deg);
+  /* transform: rotate(5deg);
   border: 20px solid transparent;
   background:
     linear-gradient(white, white) padding-box,
     linear-gradient(var(--angle), #EB008C, #FF71C5) border-box;
-  animation: 8s rotate linear infinite;
+  animation: 8s rotate linear infinite; */
+  transform: scale(1.05);
 }
 @keyframes rotate { to { --angle: 360deg; } }
 @property --angle {
@@ -101,21 +103,22 @@
   border: 1px solid rgba(255,255,255,0.15);
 
   color: white;
-  font-size: 50px;
+  font-size: 30px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  padding-bottom: 10px;
   z-index: 3;
 
   background:
-    linear-gradient(
-      180deg,
-      rgba(255,255,255,0.22),
-      rgba(255,113,197,0.08)
-    );
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.35),
+            transparent 35%,
+            transparent 70%,
+            rgba(255,255,255,0.10)
+        );
 
   backdrop-filter: blur(44px) saturate(180%);
   -webkit-backdrop-filter: blur(44px) saturate(180%);
@@ -173,12 +176,20 @@
 
 .carousel-btn.prev {
   left: 10px;
-  text-shadow: 1px 2px 6px rgba(0,0,0,0.18);
+  padding-right: 10px;
 }
 
 .carousel-btn.next {
   right: 10px;
-  text-shadow: 2px 1px 6px rgba(0,0,0,0.18);
+  padding-left: 10px;
+}
+
+.carousel-btn.prev img {
+    transform: rotate(-90deg);
+}
+
+.carousel-btn.next img {
+    transform: rotate(90deg);
 }
 
 @media (max-width: 768px) {
@@ -256,12 +267,21 @@
 
   .carousel-btn.prev {
     left: 16px;
+    padding: 10px;
   }
 
   .carousel-btn.next {
     right: 16px;
+    padding: 10px;
   }
 
+  .carousel-btn.prev img {
+    transform: rotate(0deg);
+}
+
+.carousel-btn.next img {
+    transform: rotate(180deg);
+}
   .carousel-dots {
     position: absolute;
     left: 50%;

@@ -29,18 +29,6 @@ function onTransitionEnd(e) {
   if (e.propertyName !== 'transform') return;
   onTransitionComplete();
 }
-//Carousel Arrows
-function initArrows(){
-  if(isMobile()) {
-    prevBtn.innerHTML = '↑';
-    nextBtn.innerHTML = '↓';
-  }else{
-    prevBtn.innerHTML = '←';
-    nextBtn.innerHTML = '→';
-  }
-}
-
-initArrows();
 
 // Ensure dots container exists
 function ensureDotsWrap() {
@@ -307,7 +295,6 @@ setup();
 
 let rszTimer = null;
 window.addEventListener('resize', () => {
-  initArrows();
   clearTimeout(rszTimer);
   rszTimer = setTimeout(() => {
     const wantAxis = isMobile() ? 'y' : 'x';
