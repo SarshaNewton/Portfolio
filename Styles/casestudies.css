@@ -217,12 +217,12 @@ section{
     
 }
 .heading h3{
-    font-family: 'Century Gothic', 'Montserrat','Poppins', sans-serif;
-    font-weight: 100;
-    font-size: 3rem;
+    font-family: 'Fjalla One','Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 4rem;
 }
 .heading h3 span{
-    font-size: 2rem;
+    font-size: 3rem;
 }
 .blurb{
     margin: 50px 0px;
