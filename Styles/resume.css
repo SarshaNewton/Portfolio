@@ -109,7 +109,7 @@
 
 #resume-container{
     position: fixed;         
-    top: 50px;              
+    top: 0px;              
     right: 0;                
     bottom: 0vh;           
     width: 80%;
@@ -119,6 +119,9 @@
     height: auto;
     padding-bottom: 50px;
     padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
        
 }
 #resume-container::-webkit-scrollbar {
@@ -154,11 +157,8 @@
     flex-direction: column;
     justify-content: center;
 }
-#experience, #skills, #projects{
-    margin-top: 150px;
-}
 #projects{
-    padding-bottom: 20px;
+    padding-bottom: 40px;
 }
 .card {
     padding: 10px 20px;

@@ -4,6 +4,9 @@
  body::-webkit-scrollbar {
     display: none;
   }
+h2{
+    color: white;
+}
 #about h2{
     font-size: 3rem;
 }

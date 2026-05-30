@@ -87,7 +87,7 @@ requestAnimationFrame(updateSurface);
     updateSurface();
     nav.classList.add('compact-open');
     div.classList.add('compact-open');
-    chevron.src = 'Assets/chevron-down.svg';
+    chevron.classList.add('rotated');
 
     const first = pop.querySelector('a');
     if (first) first.focus();
@@ -97,7 +97,7 @@ requestAnimationFrame(updateSurface);
     pop.classList.remove('open');
 
     document.body.classList.remove('nav-open');
-    chevron.src = 'Assets/chevron-up.svg';
+    chevron.classList.remove('rotated');
     nav.classList.remove('compact-open');
     div.classList.remove('compact-open');
 
