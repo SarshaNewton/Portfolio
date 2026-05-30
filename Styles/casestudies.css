@@ -163,24 +163,24 @@ section{
 
 
 #explanation{
-    background-image: url('../Assets/question.svg');
+    background-image: url('../Assets/Backgrounds/question.svg');
     background-repeat: repeat;
 }
 #process{
-    background-image: url('../Assets/plot.svg');
+    background-image: url('../Assets/Backgrounds/plot.svg');
     background-repeat: repeat;
 
 }
 #solution{
-    background-image: url('../Assets/grid.svg');
+    background-image: url('../Assets/Backgrounds/grid.svg');
     background-repeat: repeat;
 }
 #conclusion{
-    background-image: url('../Assets/starsmotif4.svg');
+    background-image: url('../Assets/Backgrounds/starsmotif4.svg');
     
 }
 #confidential{
-    background-image: url('../Assets/confidential.svg');
+    background-image: url('../Assets/Backgrounds/confidential.svg');
     background-repeat: repeat;
     background-size: 30px 50px;
 }
@@ -201,7 +201,6 @@ section{
   .tool-item p{ font-size:.95rem; }
 }
 
-
 .heading{
     display: flex;
     align-items: center;
@@ -215,10 +214,11 @@ section{
     min-height: 35vh;
     margin: 80px 0px;
     animation: bg-pan 5s linear infinite;
+    
 }
 .heading h3{
-    font-family: 'Backso', sans-serif;
-    font-weight: 400;
+    font-family: 'Century Gothic', 'Montserrat','Poppins', sans-serif;
+    font-weight: 100;
     font-size: 3rem;
 }
 .heading h3 span{

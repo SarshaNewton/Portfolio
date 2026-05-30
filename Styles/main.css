@@ -62,7 +62,6 @@ h2{
 
 h1, h2{
     font-family: 'Century Gothic', 'Montserrat','Poppins', sans-serif;
-    color: #ffffff;
     font-weight: 800;
 }
 
@@ -72,6 +71,7 @@ h1{
 
 h2{
     font-size: 3rem;
+    color: #FF71C5;
 }
 
 @media (max-width: 768px) {
