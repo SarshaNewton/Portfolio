@@ -44,11 +44,21 @@
 
             <!-- Overlay -->
             <div id="overlay">
-                <picture>
+                <video
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="auto"
+                    aria-hidden="true"
+                >
+                    <source src="Assets/nebula.webm" type="video/webm">
+                </video>
+                <!-- <picture>
                     <source srcset="Assets/Nebula.webp" type="image/webp">
                     <source srcset="Assets/Nebula.png" type="image/png">
                     <img src="Assets/Nebula.png" alt="Nebula Overlay"/>
-                </picture>
+                </picture> -->
             </div>
 
             <!-- Jump to Bottom -->
