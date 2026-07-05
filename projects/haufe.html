@@ -5,12 +5,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Haufe Industry Experience</title>
         <meta name="description" content="Small insight into my internship at Haufe Group Romania where I designed two internal tools!">
-        <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
-        <link rel="stylesheet" href="Styles/main.css">
-        <link rel="stylesheet" href="Styles/casestudies.css">
-        <link rel="stylesheet" href="Styles/haufe.css">
-        <link rel="stylesheet" href="Styles/casestudy-carousel.css">
-        <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="icon" type="image/x-icon" href="../assets/icons/logo.ico">
+        <link rel="stylesheet" href="../styles/main.css">
+        <link rel="stylesheet" href="../styles/pages/casestudies.css">
+        <link rel="stylesheet" href="../styles/pages/case-studies/haufe.css">
+        <link rel="stylesheet" href="../styles/utilities/case-study-carousel.css">
+        <link rel="preload" href="../fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     </head>
     <body id="haufe" class="case-study">
@@ -24,15 +24,14 @@
             playsinline
             muted>
             <!-- Main (transparent) -->
-            <source src="Assets/rocketlaunch.webm" type="video/webm">
+            <source src="../assets/videos/backgrounds/rocketlaunch.webm" type="video/webm">
             <!-- Fallback (Safari, no alpha) -->
-            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
-        </video>
+                    </video>
 
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
-                <img src="Assets/Avatar.png" alt="Open menu"/>
+                <img src="../assets/images/avatars/avatar.webp" alt="Open menu"/>
             </button>
         </div>
 
@@ -47,14 +46,14 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
-                    <a class="side-nav-item" href="about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                    <a class="side-nav-item" href="../index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="../about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="../resume.html"><p>Resume</p></a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
-                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.png">
-                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="../assets/images/backgrounds/movingstars-poster.webp">
+                        <source src="../assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
                     </video>
                     <div class="gradient"></div>
                 </div>
@@ -64,10 +63,10 @@
         <div id="slide-container">
             <div class="click-collector" hidden></div>
             
-            <div class="intro" id="haufe-intro">
-                <img id="intro-design" src="Assets/Haufe/haufedesign.png" alt="Haufe design"/>
-                <div class="intro-content">
-                    <img id="logo" src="Assets/Haufe/haufelogo.png" alt="Haufe logo"/>
+            <div class="case-intro" id="haufe-intro">
+                <img id="intro-design" src="../assets/images/projects/haufe/design-haufe.webp" alt="Haufe design"/>
+                <div class="case-intro-content">
+                    <img id="logo" src="../assets/images/projects/haufe/logo-haufe.webp" alt="Haufe logo"/>
                     <p id="intro-description">Internal Productivity Tools</p>
                     <div class ="role-snapshot">
                         <div class = "role-item">
@@ -96,18 +95,18 @@
                         </div> 
                     </div>
                 </div>
-                <div id="intro-image">
-                    <img class="mockup" src="Assets/Haufe/haufemockup.png" alt="Haufe mockup"/>
+                <div class="case-intro-image">
+                    <img class="mockup" src="../assets/images/projects/haufe/mockup-haufe.webp" alt="Haufe mockup"/>
                 </div>
             </div>
 
-            <div class="content-container">
+            <div class="case-content-container">
                 <div class = "content the-problem">
                     <h3>The Problem</h3>
                     <p>At Haufe Group Romania, employees <span class="bolded">needed better tools to manage conferences and performance appraisals.</span> Existing processes were <span class="bolded">fragmented across different systems</span>, making it hard to track sessions, evaluations, and feedback in one place. This led to <span class="bolded">frustration, inefficiency, and limited visibility</span> for both managers and employees.</p>
                 </div>
                 
-                <div class="heading" id="content-intro">
+                <div class="case-heading" id="content-intro">
                     <h3>Enter ME</h3>
                 </div>
                 
@@ -124,23 +123,23 @@
                     <div class="tools-container">
                         <p>Tools Used</p>
                         <div class="tools-used">
-                            <div class="tool-item">
-                                <div class="tool-icon"><img src="Assets/Haufe/haufepennpaper.png" alt="Pen and Paper"></div>
+                            <div class="tool-card">
+                                <div class="tool-card__icon"><img src="../assets/images/projects/tools/pennpaper/pennpaper-lime-green.webp" alt="Pen and Paper"></div>
                                 <p>Pen and Paper</p>
                                 <span class="tooltip">Nothing beats good ole pen n'paper. Used for quick iteration on layouts.</span>
                             </div>
-                            <div class="tool-item">
-                                <div class="tool-icon"><img id="excalidraw" src="Assets/Haufe/haufeexcalidraw.png" alt="Excalidraw Icon"/></div>
+                            <div class="tool-card">
+                                <div class="tool-card__icon"><img id="excalidraw" src="../assets/images/projects/tools/excalidraw/excalidraw-lime-green.webp" alt="Excalidraw Icon"/></div>
                                 <p>Excalidraw</p>
                                 <span class="tooltip">Transformed paper sketches into digital wireframes for clear presentation.</span>
                             </div>
-                            <div id="figma" class="tool-item">
-                                <div class="tool-icon"><img src="Assets/Haufe/haufefigma.png" alt="Figma Icon"/></div>
+                            <div class="tool-card tool-card--figma">
+                                <div class="tool-card__icon"><img src="../assets/images/projects/tools/figma/figma-lime-green.webp" alt="Figma Icon"/></div>
                                 <p>Figma</p>
                                 <span class="tooltip">Used to create high fidelity mockups, to vectorize the existing logo and for custom designs</span>
                             </div>
-                            <div class="tool-item">
-                                <div class="tool-icon"><img id="laravel" src="Assets/Haufe/haufelaravel.png" alt="Laravel Icon"/></div>
+                            <div class="tool-card">
+                                <div class="tool-card__icon"><img id="laravel" src="../assets/images/projects/tools/laravel/laravel-lime-green.webp" alt="Laravel Icon"/></div>
                                 <p>Laravel</p>
                                 <span class="tooltip">Implemented backend and frontend flows in Laravel to create a functional prototype for internal use.</span>
                             </div>
@@ -151,27 +150,27 @@
                         <h4>I Did Fullstack!</h4>
                         <p>As a UX Intern at Haufe Group, I worked on two key internal tools: a <strong>Conference Module</strong> (UX-focused) and a <strong>Performance Appraisal Module</strong> (full-stack implementation). Here's what I did:</p>
                         <ul>
-                            <li><p><span class="bolded">Conference Module – UX Design:</span> I conducted discovery with stakeholders, sketched and iterated wireframes, and designed hi-fi screens to simplify how employees browse and register for sessions.</p></li>
-                            <li><p><span class="bolded">Performance Appraisal Module – Fullstack Development:</span> I implemented both the frontend and backend using Laravel and Filament, ensuring a smooth flow for evaluations and feedback while aligning with Haufe’s design system.</p></li>
+                            <li><p><span class="bolded">Conference Module ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ UX Design:</span> I conducted discovery with stakeholders, sketched and iterated wireframes, and designed hi-fi screens to simplify how employees browse and register for sessions.</p></li>
+                            <li><p><span class="bolded">Performance Appraisal Module ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ Fullstack Development:</span> I implemented both the frontend and backend using Laravel and Filament, ensuring a smooth flow for evaluations and feedback while aligning with HaufeÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s design system.</p></li>
                             <li><p><span class="bolded">Design Iteration and Feedback:</span>For both tools, I presented high-fidelity designs and user flows to stakeholders, gathered feedback, and refined the designs for usability and clarity.</p></li>
                         </ul>
                     </div>
                 </div>
 
-                <div class="heading" id="confidential">
-                    <h3>Unfortuantely... <br/><span>That’s All I Can Share</span></h3>
+                <div class="case-heading" id="confidential">
+                    <h3>Unfortuantely... <br/><span>ThatÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s All I Can Share</span></h3>
                 </div>
                 
-                <div class="content">
+                <div class="case-content">
                     <div class="paragraph blurb">
                         <p><em>Due to confidentiality, I cannot share screens or code, but my role spanned discovery, design, and development across these projects. Here's a brief overview:</em></p>
                     </div>
                     <div class="flex-container">
                         <div class="flex-item-graphic">
                             <picture>
-                                <source srcset="Assets/Haufe/research.webp" type="image/webp"/>
-                                <source srcset="Assets/Haufe/research.png" type="image/png"/>
-                                <img class="fifty-percent" src="Assets/Haufe/research.png" alt="Discovery & Research"/>
+                                <source srcset="../assets/images/projects/haufe/research.webp" type="image/webp"/>
+                                <source srcset="../assets/images/projects/haufe/research.png" type="image/png"/>
+                                <img class="fifty-percent" src="../assets/images/projects/haufe/research.png" alt="Discovery & Research"/>
                             </picture>
                         </div>
                         <div class="flex-item">
@@ -187,9 +186,9 @@
                     <div class="flex-container">
                         <div class="flex-item-graphic">
                             <picture>
-                                <source srcset="Assets/Haufe/ideation.webp" type="image/webp"/>
-                                <source srcset="Assets/Haufe/ideation.png" type="image/png"/>
-                                <img class="fifty-percent" src="Assets/Haufe/ideation.png" alt="Ideation & Information Architecture"/>
+                                <source srcset="../assets/images/projects/haufe/ideation.webp" type="image/webp"/>
+                                <source srcset="../assets/images/projects/haufe/ideation.png" type="image/png"/>
+                                <img class="fifty-percent" src="../assets/images/projects/haufe/ideation.png" alt="Ideation & Information Architecture"/>
                             </picture>
                         </div>
                         <div class="flex-item">
@@ -200,7 +199,7 @@
                                 <li>Collaborated with developers early, seeking advice on feasibility for the appraisal module.</li>
                             </ul>
                             <span class="note">
-                                <img class="note-icon" src="Assets/Haufe/haufeinfo.png" alt="Note"/>
+                                <img class="note-icon" src="../assets/images/projects/tools/info/info-lime-green.webp" alt="Note"/>
                                 <span class="note-text">This part was especially challenging as I had to design an intuitive interface within the overly restrictive constraints of Filament.</span>
                             </span>
                         </div>
@@ -209,9 +208,9 @@
                     <div class="flex-container">
                         <div class="flex-item-graphic">
                             <picture>
-                                <source srcset="Assets/Haufe/designing.webp" type="image/webp"/>
-                                <source srcset="Assets/Haufe/designing.png" type="image/png"/>
-                                <img class="fifty-percent" src="Assets/Haufe/designing.png" alt="Design & Prototyping"/>
+                                <source srcset="../assets/images/projects/haufe/designing.webp" type="image/webp"/>
+                                <source srcset="../assets/images/projects/haufe/designing.png" type="image/png"/>
+                                <img class="fifty-percent" src="../assets/images/projects/haufe/designing.png" alt="Design & Prototyping"/>
                             </picture>
                         </div>
                         <div class="flex-item">
@@ -222,7 +221,7 @@
                                 <li>Collaborated with the development team to ensure designs were feasible and aligned with requirements.</li>
                             </ul>
                             <span class="note">
-                                <img class="note-icon" src="Assets/Haufe/haufeinfo.png" alt="Note"/>
+                                <img class="note-icon" src="../assets/images/projects/tools/info/info-lime-green.webp" alt="Note"/>
                                 <span class="note-text">The design process was iterative and involved frequent feedback loops with stakeholders and developers.</span>
                             </span>
                         </div>
@@ -231,9 +230,9 @@
                     <div class="flex-container">
                         <div class="flex-item-graphic">
                             <picture>
-                                <source srcset="Assets/Haufe/testing.webp" type="image/webp"/>
-                                <source srcset="Assets/Haufe/testing.png" type="image/png"/>
-                                <img class="fifty-percent" src="Assets/Haufe/testing.png" alt="Testing & Iteration"/>
+                                <source srcset="../assets/images/projects/haufe/testing.webp" type="image/webp"/>
+                                <source srcset="../assets/images/projects/haufe/testing.png" type="image/png"/>
+                                <img class="fifty-percent" src="../assets/images/projects/haufe/testing.png" alt="Testing & Iteration"/>
                             </picture>
                         </div>
                         <div class="flex-item">
@@ -249,9 +248,9 @@
                     <div class="flex-container">
                         <div class="flex-item-graphic">
                             <picture>
-                                <source srcset="Assets/Haufe/sendoff.webp" type="image/webp"/>
-                                <source srcset="Assets/Haufe/sendoff.png" type="image/png"/>
-                                <img class="fifty-percent" src="Assets/Haufe/sendoff.png" alt="Sendoff"/>
+                                <source srcset="../assets/images/projects/haufe/sendoff.webp" type="image/webp"/>
+                                <source srcset="../assets/images/projects/haufe/sendoff.png" type="image/png"/>
+                                <img class="fifty-percent" src="../assets/images/projects/haufe/sendoff.png" alt="Sendoff"/>
                             </picture>
                         </div>
                         <div class="flex-item">
@@ -265,18 +264,18 @@
                     </div>
                 </div>
 
-                <div class="heading" id="conclusion">
+                <div class="case-heading" id="conclusion">
                     <h3>THE CONCLUSION: <br/><span>Outcomes, Reflections, Next Steps</span></h3>
                 </div>
-                <div class="content">
+                <div class="case-content">
                     <div class="flex-containerd">
                         <div class="flex-item">
                             <h3>Outcomes</h3>
-                            <p>The two tools I worked on at Haufe provided a more streamlined experience for both employees and managers. The conference module simplified how sessions were suggested and registered, while the performance appraisal module created a smoother and more transparent evaluation flow. Together, these solutions improved clarity, reduced fragmentation, and set the stage for more scalable internal tools within Haufe’s ecosystem.</p>
+                            <p>The two tools I worked on at Haufe provided a more streamlined experience for both employees and managers. The conference module simplified how sessions were suggested and registered, while the performance appraisal module created a smoother and more transparent evaluation flow. Together, these solutions improved clarity, reduced fragmentation, and set the stage for more scalable internal tools within HaufeÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s ecosystem.</p>
                         </div>
                         <div class="flex-item">
                             <h3>Reflections</h3>
-                            <p>This project taught me how to balance the responsibilities of UX design and full-stack development, often switching between big-picture design thinking and hands-on implementation. I learned the importance of scalability in enterprise environments, where tools must support hundreds of employees without breaking down. Working within Haufe’s design system pushed me to find the balance between consistency and creativity, and collaborating with stakeholders improved my ability to communicate design decisions clearly and effectively.</p>
+                            <p>This project taught me how to balance the responsibilities of UX design and full-stack development, often switching between big-picture design thinking and hands-on implementation. I learned the importance of scalability in enterprise environments, where tools must support hundreds of employees without breaking down. Working within HaufeÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s design system pushed me to find the balance between consistency and creativity, and collaborating with stakeholders improved my ability to communicate design decisions clearly and effectively.</p>
                         </div>
                     </div>
                     <div class="paragraph">
@@ -287,8 +286,8 @@
             </div>
         </div>
 
-        <script src="Scripts/cosmic.js"></script>
-        <script src="Scripts/rocketlaunch.js"></script>
-        <script src="Scripts/side-menu.js"></script>
+        <script src="../scripts/ui/sparkle-on-click.js"></script>
+        <script src="../scripts/ui/rocket-launch-redirect.js"></script>
+        <script src="../scripts/navigation/side-menu.js"></script>
     </body>
 </html>

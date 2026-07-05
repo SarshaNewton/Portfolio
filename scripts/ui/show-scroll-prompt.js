@@ -67,8 +67,8 @@
 
   // Core carousel area (not entire wrapper height)
   const projectsCore =
-    projectsWrap.querySelector('.carousel-track-container') ||
-    projectsWrap.querySelector('.carousel-container') ||
+    projectsWrap.querySelector('.home-carousel-track-container') ||
+    projectsWrap.querySelector('.home-carousel-container') ||
     projectsWrap.firstElementChild;
 
   if (!projectsCore) return;

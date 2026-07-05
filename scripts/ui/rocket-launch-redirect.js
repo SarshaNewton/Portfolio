@@ -3,6 +3,14 @@ document.addEventListener("DOMContentLoaded", () => {
 const aboutLinks = document.querySelectorAll('a[href="about.html"]'); // adjust selector if needed
   const KEY = "rocketPlayedThisSession"; // sessionStorage key
 
+  const ensureRocketSource = () => {
+    if (rocketVideo.querySelector('source')) return;
+    const source = document.createElement('source');
+    source.src = 'assets/videos/backgrounds/rocketlaunch.webm';
+    source.type = 'video/webm';
+    rocketVideo.appendChild(source);
+  };
+
   aboutLinks.forEach(link => {
     link.addEventListener("click", (e) => {
       // Only trigger once per session
@@ -11,6 +19,8 @@ const aboutLinks = document.querySelectorAll('a[href="about.html"]'); // adjust 
         sessionStorage.setItem(KEY, "1");
 
         // Show + play rocket
+        ensureRocketSource();
+        rocketVideo.load();
         rocketVideo.style.display = "block";
         rocketVideo.currentTime = 0;
         rocketVideo.play().catch(() => {

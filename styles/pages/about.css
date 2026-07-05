@@ -1,18 +1,16 @@
 #about{
     color: #ffffff;
 }
- body::-webkit-scrollbar {
+body::-webkit-scrollbar {
     display: none;
   }
-h2{
-    color: white;
-}
 #about h2{
     font-size: 3rem;
+    color: white;
 }
 #about #slide-container{
     background-color: #f3ba45;
-    background-image: url("../Assets/About/sand.webp");
+    background-image: url("../../assets/About/sand.webp");
     background-repeat: repeat;
     background-size: contain;
     display: flex;
@@ -33,13 +31,6 @@ h2{
     display: flex;
     justify-content: center;
     overflow: hidden;
-}
-#about-hero p{
-    position: absolute;
-    text-align: center;
-    top: 0;
-    margin-top: 20px;
-    color: #ffffff;
 }
 @media (max-width: 1000px) {
     #about-hero h2 {
@@ -77,10 +68,10 @@ h2{
     flex-direction: column;
     text-align: justify;
 }   
-.about-text, .about-text-right {
+.about-card {
     color: rgb(255, 255, 255);
     font-size: 25px;
-    font-family: 'happy monkey', sans-serif;
+    font-family: 'Happy Monkey', sans-serif;
     border-radius: 40px;
     padding: 20px;
     box-shadow: -10px 15px 20px rgba(0,0,0,0.3);
@@ -89,15 +80,15 @@ h2{
     align-items: center;
     text-align: center;
 }
-.about-text{padding-left: 60px;}
-.about-text-right { padding-right: 60px;}
+.about-card{padding-left: 60px;}
+.about-card--reverse { padding-right: 60px;}
 @media (max-width: 768px) {
-    .about-text, .about-text-right {
+    .about-card {
         padding: 20px;
     }
 }
 @media (max-width: 480px) {
-    .about-text, .about-text-right {
+    .about-card {
         font-size: 18px;
     }
 }
@@ -116,27 +107,6 @@ h2{
 @media (max-width: 1000px) {
     #towel-container {
         margin-top: 100px  !important;
-    }
-}
-#towel{
-    background-color: transparent;
-    box-shadow: none;
-    padding: 0px;
-}
-#towel img{
-    width: 90%;
-    height: auto !important;
-    max-width: 2000px;
-    max-height: 2000px;
-    position: absolute;
-    z-index: -1;
-}
-@media (max-width: 768px) {
-    #towel p {
-        padding: 0px 10px;
-    }
-    #towel img {
-        height: 60% !important;
     }
 }
 #towel-pair{
@@ -164,13 +134,13 @@ h2{
     height: 100px;
 }
 
-#starfish{
+.deco-starfish{
     width: 100px;
     position: absolute;
     z-index: -1;
 }
 @media (max-width: 768px) {
-    #starfish {
+    .deco-starfish {
         width: 80px;
         top: 0px;  
     }
@@ -215,12 +185,6 @@ h2{
     }
 }
 
-#starz{
-    width: 100px;
-    position: absolute;
-    z-index: -1;
-    left: 0;
-}
 #get-in-touch{
     text-align: center;
     width: 100%;
@@ -238,7 +202,7 @@ h2{
     background-color: transparent;
     transition: ease 0.3s transform;
     border-radius: 30px;
-    font-family: "happy monkey", sans-serif;
+    font-family: "Happy Monkey", sans-serif;
 }
 #social-links a:hover{
     transform: scale(1.1);

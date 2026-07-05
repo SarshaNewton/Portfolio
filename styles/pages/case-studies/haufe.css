@@ -19,7 +19,7 @@
     position:absolute;
     top: 0;
 }
-#intro-image{
+.case-intro-image{
     height: 70dvh;
     display: flex;
     align-items: flex-start;
@@ -27,18 +27,18 @@
     
 }
 @media (max-width: 1000px) {
-    #intro-image{
+    .case-intro-image{
         height: auto;
     }
 }
-#intro-image img{
+.case-intro-image img{
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
 }
 @media (max-width: 1000px) {
-    #intro-image img{
+    .case-intro-image img{
         height: 100%;
         width: auto;
         object-fit: contain;
@@ -50,12 +50,12 @@
 #haufe #slide-container{
     background: #edf3ff;
 }
-#haufe .intro-content{
+#haufe .case-intro-content{
     margin-top: 200px;
     z-index: 4;
 }
 @media (max-width: 1000px) {
-    #haufe .intro-content{
+    #haufe .case-intro-content{
         margin-top: 0px;
     }
 }

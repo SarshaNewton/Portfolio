@@ -1,12 +1,12 @@
 /* Viewport clips overflow so no awkward edges */
-.carousel-container {
+.home-carousel-container {
   margin-inline: auto;  
   position: relative;
   width: 100%; 
 }
 
 /* Track: pure flex row, no gaps/margins/padding */
-.carousel-track {
+.home-carousel-track {
   display: flex;
   will-change: transform;
   transition: transform 0.4s ease-in-out;
@@ -16,19 +16,19 @@
 }
 
 /* Each slide is an exact fraction of the viewport width */
-.carousel-item {
+.home-carousel-item {
   box-sizing: border-box;
   flex: 0 0 calc(100% / var(--items-per-view, 3)); /* JS sets --items-per-view */
 }
 
 /* Put your visual spacing here so edges still hug the viewport */
-.carousel-item-inner {
+.home-carousel-item-inner {
   margin: 0 10px;              /* replaces the old .carousel-item padding */
   height: 100%;
 }
 
 /* Images */
-.carousel-item img {
+.home-carousel-item img {
   width: 100%;
   display: block;
   border-radius: 40px;
@@ -36,7 +36,7 @@
 }
 
 /* Hover gradient ring */
-.carousel-item img:hover{
+.home-carousel-item img:hover{
   /* transform: rotate(5deg);
   border: 20px solid transparent;
   background:
@@ -53,17 +53,17 @@
 }
 
 /* Center item styling */
-.carousel-item.center {
+.home-carousel-item.center {
   transform: scale(1.15);
   opacity: 1;
   z-index: 2;
 }
-.carousel-item:not(.center) {
+.home-carousel-item:not(.center) {
   transform: scale(0.9);
   opacity: 0.8;
 }
 /* Dots (shared) */
-.carousel-dots {
+.home-carousel-dots {
   position: absolute;
   z-index: 3;
   display: flex;
@@ -72,25 +72,25 @@
   transform: translateX(-50%);
   bottom: -60px;
 }
-.carousel-dots button {
+.home-carousel-dots button {
   width: 9px;
   height: 12px;
   border-radius: 100px;
   border: 0;
   background: rgba(255,255,255,0.6);
 }
-.carousel-dots button[aria-selected="true"] {
+.home-carousel-dots button[aria-selected="true"] {
   background: rgba(255,255,255,1);
   outline: 2px solid rgba(255,255,255,0.9);
 }
-.carousel-hitbox {
+.home-carousel-hitbox {
   position: absolute;
   height: 100%;
   width: 70%;
 }
 /* ===== Buttons ===== */
-.carousel-btn {
-  cursor: url('../Assets/pointer.png') 8 8, auto;
+.home-carousel-btn {
+  cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
 
   position: absolute;
   top: 50%;
@@ -136,7 +136,7 @@
   overflow: hidden;
 }
 
-.carousel-btn::before {
+.home-carousel-btn::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -155,7 +155,7 @@
   pointer-events: none;
 }
 
-.carousel-btn:hover {
+.home-carousel-btn:hover {
   transform: translateY(-50%) scale(1.08);
 
   background:
@@ -170,25 +170,25 @@
     inset 0 1px 0 rgba(255,255,255,0.6);
 }
 
-.carousel-btn:active {
+.home-carousel-btn:active {
   transform: translateY(-50%) scale(0.95);
 }
 
-.carousel-btn.prev {
+.home-carousel-btn.prev {
   left: 10px;
   padding-right: 10px;
 }
 
-.carousel-btn.next {
+.home-carousel-btn.next {
   right: 10px;
   padding-left: 10px;
 }
 
-.carousel-btn.prev img {
+.home-carousel-btn.prev img {
     transform: rotate(-90deg);
 }
 
-.carousel-btn.next img {
+.home-carousel-btn.next img {
     transform: rotate(90deg);
 }
 
@@ -196,15 +196,15 @@
   /* Section layout */
 
   /* Carousel sizing */
-  .carousel-container {
+  .home-carousel-container {
     position: relative;
     height: 90dvh;         /* your chosen height */
     overflow: hidden;      /* JS controls movement */
   }
 
   /* Ensure the sizing chain resolves so 3 items = 90dvh / 3 */
-  .carousel-track-container { height: 100%; }
-  .carousel-track {
+  .home-carousel-track-container { height: 100%; }
+  .home-carousel-track {
     height: 100%;
     display: flex;
     flex-direction: column;       /* vertical stack */
@@ -217,29 +217,29 @@
   }
 
   /* Three items per screen (each 33.333% of container height) */
-  .carousel-item {
+  .home-carousel-item {
     box-sizing: border-box;
     min-height: 0;
     transform-origin: center;
     transition: transform .25s ease, opacity .25s ease;
   }
-  .carousel-item-inner { height: 100%; }
-  .carousel-item-inner picture,
-  .carousel-item-inner img {
+  .home-carousel-item-inner { height: 100%; }
+  .home-carousel-item-inner picture,
+  .home-carousel-item-inner img {
     width: 100%;
     height: 100%;
     display: block;
     object-fit: contain;
     border-radius: 0px;
   }
-  .carousel-item img:hover{
+  .home-carousel-item img:hover{
     transform: none;
     background: transparent;
     border: none;
   }
 
   /* Buttons at bottom */
-  .carousel-btn {
+  .home-carousel-btn {
     position: absolute;
     top: auto;
     bottom: 38px;
@@ -265,24 +265,24 @@
       inset 0 1px 0 rgba(255, 255, 255, 0.35);
   }
 
-  .carousel-btn.prev {
+  .home-carousel-btn.prev {
     left: 16px;
     padding: 10px;
   }
 
-  .carousel-btn.next {
+  .home-carousel-btn.next {
     right: 16px;
     padding: 10px;
   }
 
-  .carousel-btn.prev img {
+  .home-carousel-btn.prev img {
     transform: rotate(0deg);
 }
 
-.carousel-btn.next img {
+  .home-carousel-btn.next img {
     transform: rotate(180deg);
 }
-  .carousel-dots {
+  .home-carousel-dots {
     position: absolute;
     left: 50%;
     bottom: 38px;
@@ -290,7 +290,7 @@
     z-index: 6;
   }
 
-  .carousel-dots button {
+  .home-carousel-dots button {
     width: 12px;
     height: 12px;
     margin: 0 4px;
@@ -298,17 +298,17 @@
     background-color: rgba(255, 255, 255, 0.45);
   }
 
-  .carousel-dots button[aria-selected="true"] {
+  .home-carousel-dots button[aria-selected="true"] {
     width: 26px;
     background: rgba(255, 255, 255, 0.9);
   }
 }
 @media (max-width: 425px){
-  .carousel-container{
+  .home-carousel-container{
     width: 90%;
   }
-  .carousel-btn.prev { left: 5; }
-  .carousel-btn.next { right: 5; }
+  .home-carousel-btn.prev { left: 5px; }
+  .home-carousel-btn.next { right: 5px; }
     
 }
 

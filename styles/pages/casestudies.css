@@ -24,16 +24,16 @@ section{
 }
 #content-intro h3{
     font-weight: 200;
-    font-size: 7rem;
+    font-size: clamp(2.7rem, 6.5vw, 7rem);
     margin: 0px;
 }
-.intro,
-.content,
-.heading {
+.case-intro,
+.case-content,
+.case-heading {
     position: relative;
     align-self: center;
 }
-.intro{
+.case-intro{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
@@ -42,10 +42,10 @@ section{
     padding-top: 30px;
     width: 100%;
 }
-.intro-content{
+.case-intro-content{
     padding: 0px 60px;
 }
-.intro-content img{
+.case-intro-content img{
     width: 35%;
 }
  #intro-description{
@@ -83,17 +83,17 @@ section{
     object-fit: cover;
     max-width: 100%;
 }
-.content-container{
+.case-content-container{
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
 }
-.content{
+.case-content{
     width: 70%;
 }
-.content p{
+.case-content p{
     font-size: 18px;
 }
 #prob-solution{
@@ -130,12 +130,12 @@ section{
     align-items:start;        
 }
 
-.tool-item{
+.tool-card{
   display:grid;
   gap:10px;
   justify-items:center;
 }
-.tool-icon{
+.tool-card__icon{
     width:140px;               
     aspect-ratio:1 / 1;        
     display:grid;
@@ -144,17 +144,17 @@ section{
     /* background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.06); */
     transition: transform .25s ease;
 }
-.tool-item:hover .tool-icon{ 
+.tool-card:hover .tool-card__icon{ 
     transform: translateY(-4px) scale(1.03); 
     z-index: 0; 
 }
-.tool-icon img{
+.tool-card__icon img{
     max-width:70%;
     max-height:70%;
     object-fit:contain;        
 }
 
-.tool-item p{
+.tool-card p{
   margin:0;
   font-size:1rem;
   line-height:1.2;
@@ -163,24 +163,24 @@ section{
 
 
 #explanation{
-    background-image: url('../Assets/Backgrounds/question.svg');
+    background-image: url('../../../assets/images/projects/backgrounds/question.svg');
     background-repeat: repeat;
 }
 #process{
-    background-image: url('../Assets/Backgrounds/plot.svg');
+    background-image: url('../../../assets/images/projects/backgrounds/plot.svg');
     background-repeat: repeat;
 
 }
 #solution{
-    background-image: url('../Assets/Backgrounds/grid.svg');
+    background-image: url('../../../assets/images/projects/backgrounds/grid.svg');
     background-repeat: repeat;
 }
 #conclusion{
-    background-image: url('../Assets/Backgrounds/starsmotif4.svg');
+    background-image: url('../../../assets/images/projects/backgrounds/starsmotif4.svg');
     
 }
 #confidential{
-    background-image: url('../Assets/Backgrounds/confidential.svg');
+    background-image: url('../../../assets/images/projects/backgrounds/confidential.svg');
     background-repeat: repeat;
     background-size: 30px 50px;
 }
@@ -197,11 +197,11 @@ section{
 /* mobile tune */
 @media (max-width:600px){
   .tools-used{ gap:20px 14px; }
-  .tool-icon{ width:120px; }
-  .tool-item p{ font-size:.95rem; }
+    .tool-card__icon{ width:120px; }
+    .tool-card p{ font-size:.95rem; }
 }
 
-.heading{
+.case-heading{
     display: flex;
     align-items: center;
     justify-content: center;
@@ -216,12 +216,12 @@ section{
     animation: bg-pan 5s linear infinite;
     
 }
-.heading h3{
+.case-heading h3{
     font-family: 'Fjalla One','Poppins', sans-serif;
     font-weight: bold;
     font-size: 4rem;
 }
-.heading h3 span{
+.case-heading h3 span{
     font-size: 3rem;
 }
 .blurb{
@@ -254,14 +254,14 @@ section{
     .case-study p{
         font-size: 16px;
     }
-    .intro {
+    .case-intro {
         display: flex;    
         flex-direction: column-reverse;
         justify-content: center;
         text-align: center;
         gap: 0.5rem;
     }
-    .intro-content{
+    .case-intro-content{
         padding: 0px;
     }
     .role-snapshot{
@@ -275,12 +275,9 @@ section{
     .hero-statement h3{
         font-size: 3rem;
     }
-    .heading h3{
+    .case-heading h3{
         width: 100%;
         font-size: 2.5rem;
-    }
-    #content-intro h3{
-        font-size: 4rem !important;
     }
     .explained{
         font-size: 16px !important;
@@ -298,10 +295,7 @@ section{
     }
 }
 @media (max-width: 400px) {
-    #content-intro h3{
-        font-size: 2.7rem !important;
-    }
-    .content{
+    .case-content{
         width: 100%;
     }
     #prob-solution{

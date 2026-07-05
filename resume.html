@@ -5,11 +5,11 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Resume Sarsha</title>
         <meta name="description" content="Explore my professional journey, skills, and projects in this comprehensive resume!">
-        <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
-        <link rel="stylesheet" href="Styles/main.css">
-        <link rel="stylesheet" href="Styles/resume.css">
-        <link rel="preload" href="Fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="icon" type="image/x-icon" href="assets/Logo.ico">
+        <link rel="stylesheet" href="styles/main.css">
+        <link rel="stylesheet" href="styles/pages/resume.css">
+        <link rel="preload" href="fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
@@ -27,45 +27,44 @@
             playsinline
             muted>
             <!-- Main (transparent) -->
-            <source src="Assets/rocketlaunch.webm" type="video/webm">
+            <source src="assets/videos/backgrounds/rocketlaunch.webm" type="video/webm">
             <!-- Fallback (Safari, no alpha) -->
-            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
+            
         </video>
 
         <!-- Background -->
         <div id="background">
-            <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.png">
-                <source src="Assets/MovingStars.mp4" type="video/mp4" />
+            <video class="video-background" autoplay muted loop playsinline preload="auto" poster="assets/images/backgrounds/movingstars-poster.webp">
+                <source src="assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
             </video>
             <div class="gradient"></div>
         </div>
 
-        <div id="download">
+        <div class="resume-download">
             <div class="lottie-wrapper">
-                <lottie-player src="Assets/Resume/download.json" background="transparent" speed="1" style="width: 80px;" loop autoplay></lottie-player>
+                <lottie-player src="assets/lottie/utility/download.json" background="transparent" speed="1" style="width: 80px;" loop autoplay></lottie-player>
             </div>
             <span class="tooltip">Download my resume here!</span>
         </div>
-        </div>
-        <div id="spine">
-            <div id="nav-rocket" class="lottie-wrapper">
-                <lottie-player src="Assets/Resume/rotatingplanet3.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
+        <div class="resume-timeline">
+            <div class="resume-timeline-rocket lottie-wrapper">
+                <lottie-player src="assets/lottie/utility/rotating-planet.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
             </div>
-            <div class="star" data-target="education" style="top:0%;">
-                <img  src="Assets/starpink.png" alt="Star Icon"/>
-                <span class="star-label">Education & Certifications</span>
+            <div class="resume-timeline-marker" data-target="education" style="top:0%;">
+                <img  src="assets/icons/utilities/star-pink.webp" alt="Star Icon"/>
+                <span class="resume-timeline-label">Education & Certifications</span>
             </div>
-            <div class="star" data-target="experience" style="top:25%;">
-                <img  src="Assets/starwhite.png" alt="Star Icon"/>
-                <span class="star-label">Professional Experience</span>
+            <div class="resume-timeline-marker" data-target="experience" style="top:25%;">
+                <img  src="assets/icons/utilities/star-white.webp" alt="Star Icon"/>
+                <span class="resume-timeline-label">Professional Experience</span>
             </div>
-            <div class="star" data-target="skills" style="top:50%;">
-                <img src="Assets/starwhite.png" alt="Star Icon"/>
-                <span class="star-label">Skills</span>
+            <div class="resume-timeline-marker" data-target="skills" style="top:50%;">
+                <img src="assets/icons/utilities/star-white.webp" alt="Star Icon"/>
+                <span class="resume-timeline-label">Skills</span>
             </div>
-            <div class="star" data-target="projects" style="top:75%;">
-                <img src="Assets/starwhite.png" alt="Star Icon"/>
-                <span class="star-label">Projects</span>
+            <div class="resume-timeline-marker" data-target="projects" style="top:75%;">
+                <img src="assets/icons/utilities/star-white.webp" alt="Star Icon"/>
+                <span class="resume-timeline-label">Projects</span>
             </div>
         </div>
 
@@ -74,7 +73,7 @@
                 <h2><span class="backso weight-200">&lt;</span>Education & Certifications<span class="backso weight-200">&gt;</span></h2>
                 <div class="resume-items">
                     <div class="card top">
-                        <img src="Assets/Resume/uvt.png" alt="UVT Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-uvt.webp" alt="UVT Icon"/>
                         <h3>Bachelor's in Computer Science</h3>
                         <p>West University of Timisoara (UVT)</p>
                         <p>Romania</p>
@@ -82,7 +81,7 @@
                     </div>
                     
                     <div class="card top">
-                        <img src="Assets/Resume/tamcc.png" alt="TAMCC Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-tamcc.webp" alt="TAMCC Icon"/>
                         <h3>Associate in Information Technology</h3>
                         <p>T.A. Marryshow Community College (TAMCC)</p>
                         <p>Grenada</p>
@@ -91,7 +90,7 @@
 
                     <div class="card top">
                         <a href="https://coursera.org/share/5c6110a5057c93090cbc39ace96b33e5">
-                            <img src="Assets/Resume/google.png" alt="Google Icon"/>
+                            <img src="assets/images/projects/resume-page/logo-google.webp" alt="Google Icon"/>
                             <h3>Google UX Design Professional Certificate</h3>
                             <p>Google</p>
                             <p>Issued Jul 2025</p>
@@ -105,7 +104,7 @@
                 <h2><span class="backso weight-200">&lt;</span>Professional Experience<span class="backso weight-200">&gt;</span></h2>
                 <div class="resume-items">
                     <div class="card">
-                        <img src="Assets/Resume/esn.png" alt="ESN Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-esn-rounded.webp" alt="ESN Icon"/>
                         <h3>Volunteer - Events Coordinator + Interim Web Admin</h3>
                         <p>ESN Timisoara</p>
                         <p>Timisoara, Romania</p>
@@ -113,7 +112,7 @@
                     </div>
 
                     <div class="card">
-                        <img src="Assets/Resume/haufe.png" alt="Haufe Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-haufe.webp" alt="Haufe Icon"/>
                         <h3>Internship - UX/UI Designer</h3>
                         <p>Haufe Group</p>
                         <p>Timisoara, Romania</p>
@@ -121,7 +120,7 @@
                     </div>
 
                     <div class="card">
-                        <img src="Assets/Resume/creativefabrica.png" alt="Creative Fabrica Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-creativefabrica.webp" alt="Creative Fabrica Icon"/>
                         <h3>Market Place Coordinator</h3>
                         <p>Creative Fabrica</p>
                         <p>Remote</p>
@@ -129,7 +128,7 @@
                     </div>
 
                     <div class="card">
-                        <img src="Assets/Resume/cellnbeats.png" alt="Cell & Beats Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-cellnbeats.webp" alt="Cell & Beats Icon"/>
                         <h3>Part-time - Sales Representative</h3>
                         <p>Cell & Beats</p>
                         <p>St. George's, Grenada</p>
@@ -137,7 +136,7 @@
                     </div>
 
                     <div class="card">
-                        <img src="Assets/Resume/infinity.png" alt="Infinity Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-infinity.webp" alt="Infinity Icon"/>
                         <h3>Part-time - Database Administrator</h3>
                         <p>Infinity Grenada</p>
                         <p>St. George, Grenada</p>
@@ -150,7 +149,7 @@
                 <h2><span class="backso weight-200">&lt;</span>Skills<span class="backso weight-200">&gt;</span></h2>
                 <div class="resume-items">
                     <div class="card top auto">
-                        <h3>🎨 Design</h3>
+                        <h3>ðŸŽ¨ Design</h3>
                         <ul>
                             <li>Figma</li>
                             <li>Sketch</li>
@@ -163,7 +162,7 @@
                     </div>
 
                     <div class="card top auto">
-                        <h3>💻 Development</h3>
+                        <h3>ðŸ’» Development</h3>
                         <ul>
                             <li>Laravel</li>
                             <li>Filament</li>
@@ -180,7 +179,7 @@
                     </div>
 
                     <div class="card top auto">
-                        <h3>🛠️ Tools</h3>
+                        <h3>ðŸ› ï¸ Tools</h3>
                         <ul>
                             <li>Git</li>
                             <li>Power BI</li>
@@ -189,7 +188,7 @@
                     </div>
 
                     <div class="card top auto">
-                        <h3>🌍Languages</h3>
+                        <h3>ðŸŒLanguages</h3>
                         <ul>
                             <li>English - Native</li>
                             <li>Romanian - B2 Certification</li>
@@ -203,7 +202,7 @@
                 <h2><span class="backso weight-200">&lt;</span>Projects<span class="backso weight-200">&gt;</span></h2>
                 <div class="resume-items">
                     <div class="card top auto">
-                        <img src="Assets/Resume/fade.png" alt="Fade Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-fade.webp" alt="Fade Icon"/>
                         <h3><a href="#">AI Powered Email Summarization Client (Thesis)</a></h3>
                         <p>Creator and Developer</p>
                         <ul>
@@ -213,7 +212,7 @@
                     </div>
 
                     <div class="card top auto">
-                        <img src="Assets/Resume/oz.png" alt="Oz Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-oz.webp" alt="Oz Icon"/>
                         <h3><a href="oz.html">Airport accessibility Application</a></h3>
                         <p>Frontend and UX Developer</p>
                         <ul>
@@ -223,7 +222,7 @@
                     </div>
 
                     <div class="card top auto">
-                        <img src="Assets/Resume/haufe.png" alt="Haufe Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-haufe.webp" alt="Haufe Icon"/>
                         <h3><a href="#">Performance Appraisal Module (Haufe Work Project)</a></h3>
                         <p>Full Stack Developer</p>
                         <ul>
@@ -233,7 +232,7 @@
                     </div>
 
                     <div class="card top auto">
-                        <img src="Assets/Resume/teamp.png" alt="Language Converter Icon"/>
+                        <img src="assets/images/projects/resume-page/logo-teamp.webp" alt="Language Converter Icon"/>
                         <h3><a href="#">React Document Language Converter</a></h3>
                         <p>Frontend and UX Developer</p>
                         <ul>
@@ -247,7 +246,7 @@
             <a href="index.html#projects-container">
                 <div class="nav-item">
                     <div class="lottie-wrapper hidden">
-                        <lottie-player src="Assets/shiningstar.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
+                        <lottie-player src="assets/lottie/navigation/shiningstar.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
                     </div>
                     <p>Projects</p>
                 </div>
@@ -256,7 +255,7 @@
             <a href="about.html">
                 <div class="nav-item">
                     <div class="lottie-wrapper hidden">
-                        <lottie-player src="Assets/island.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
+                        <lottie-player src="assets/lottie/navigation/island.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
                     </div>
                     <p>About</p>
                 </div>
@@ -265,10 +264,10 @@
             <a href="resume.html">
                 <div class="nav-item-active">
                     <div class="lottie-wrapper">
-                        <lottie-player src="Assets/briefcase.json" background="transparent" speed="1" style="width: 30px;" loop autoplay></lottie-player>
+                        <lottie-player src="assets/lottie/navigation/briefcase.json" background="transparent" speed="1" style="width: 30px;" loop autoplay></lottie-player>
                     </div>
                     <p>Resume</p>
-                    <img class="chevron" src="Assets/chevron-up.svg" alt="Chevron Icon" />
+                    <img class="chevron" src="assets/chevron-up.svg" alt="Chevron Icon" />
 
                 </div>
             </a>
@@ -282,10 +281,10 @@
             </ul>
         </div>
 
-        <script src="Scripts/cosmic.js"></script>
-        <script src="Scripts/rocketlaunch.js"></script>
-        <script src="Scripts/rocket-nav.js"></script>
-        <script src="Scripts/resume.js"></script>
-        <script src="Scripts/nav.js"></script>
+        <script src="scripts/ui/sparkle-on-click.js"></script>
+        <script src="scripts/ui/rocket-launch-redirect.js"></script>
+        <script src="scripts/navigation/rocket-nav.js"></script>
+        <script src="scripts/projects/resume.js"></script>
+        <script src="scripts/navigation/main-nav.js"></script>
     </body>
 </html>    

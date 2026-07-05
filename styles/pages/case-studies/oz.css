@@ -14,7 +14,7 @@
 #oz-intro{
     background: linear-gradient(to top, #FFFAED, #FFFFFF);
     background-image: 
-        url('../Assets/Oz/ozdesign.png'),
+    url('../../../assets/images/projects/oz/utilities/design-oz.webp'),
         linear-gradient(to top, #FFFAED, #FFFFFF);
     background-repeat: no-repeat;
     background-position: top center;
@@ -30,15 +30,12 @@
 #oz #content-intro{
     background: linear-gradient(var(--angle), #FDB614, #C07E4C);
 }
-#oz .intro-content picture{
+#oz .case-intro-content picture{
     justify-content: flex-start;
 }
 #oz #content-intro h3{
   font-family: "Magical Neverland";
   color: white;
-}
-#oz tool.container{
-    margin:60px 0;
 }
 /* ---- Logo evolution grid ---- */
 .logo-grid {
@@ -128,19 +125,19 @@
     background-color: #3563ce92;
 }
 
-#device-container{
+.oz-device-preview{
     text-align: center;
     display: block;
 }
-#device-container .marvel-device {
+.oz-device-preview .marvel-device {
   height: 800px;
 }
 
-#oz #figma-link {
+.oz-figma-link {
     text-align: center;
     display: none;
 }
-#oz #figma-link button{
+.oz-figma-link button{
     font-size: 20px;
     padding: 20px;
     color: #03226b;
@@ -148,15 +145,15 @@
     border-radius: 20px;
 }
 @media (max-width: 1000px){
-    #oz .intro-content picture{
+    #oz .case-intro-content picture{
         justify-content: center;
     }
 }
 @media (max-width: 560px) {
-    #oz #figma-link {
+.oz-figma-link {
         display: block;
     }
-    #device-container {
+.oz-device-preview {
         display: none;
     }
 }

@@ -1,14 +1,18 @@
 // ===== Elements =====
-const container = document.querySelector('.carousel-container');
-let track       = document.querySelector('.carousel-track'); // NOTE: let (we may re-query)
-const prevBtn   = document.querySelector('.carousel-btn.prev'); // up on mobile
-const nextBtn   = document.querySelector('.carousel-btn.next'); // down on mobile
-let dotsWrap = document.getElementById('carousel-dots');
+const container = document.querySelector('.home-carousel-container') || document.querySelector('.carousel-container');
+let track       = document.querySelector('.home-carousel-track') || document.querySelector('.carousel-track'); // NOTE: let (we may re-query)
+const prevBtn   = document.querySelector('.home-carousel-btn.prev') || document.querySelector('.carousel-btn.prev'); // up on mobile
+const nextBtn   = document.querySelector('.home-carousel-btn.next') || document.querySelector('.carousel-btn.next'); // down on mobile
+let dotsWrap = document.getElementById('home-carousel-dots') || document.getElementById('carousel-dots');
 
 const TRANS_MS = 400;
 
 // ===== Mode detection =====
 const isMobile = () => window.innerWidth <= 768;
+
+if (!container || !track) {
+  console.warn('Carousel markup not found, skipping carousel init.');
+} else {
 
 // ===== Helpers =====
 const isClone = (el) => el && el.classList.contains('is-clone');
@@ -34,8 +38,8 @@ function onTransitionEnd(e) {
 function ensureDotsWrap() {
   if (dotsWrap) return dotsWrap;
   dotsWrap = document.createElement('div');
-  dotsWrap.className = 'carousel-dots';
-  dotsWrap.id = 'carousel-dots';
+  dotsWrap.className = 'home-carousel-dots';
+  dotsWrap.id = 'home-carousel-dots';
   // append inside the visible carousel area
   const trackContainer = container.querySelector('.carousel-track-container') || container;
   trackContainer.appendChild(dotsWrap);
@@ -313,3 +317,4 @@ window.addEventListener('resize', () => {
     }
   }, 120);
 });
+}

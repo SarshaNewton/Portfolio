@@ -1,4 +1,4 @@
-h2{
+.mini-study h2{
     color: #FF71C5;
 }
 
@@ -6,33 +6,33 @@ h2{
     background-color: #FFECF7;
 } 
 
-#mini-studies-heading{
+.mini-studies-hero{
     position: relative;
     text-align: center;
     overflow: hidden;
 }
-#mini-studies-heading h1{
+.mini-studies-hero h1{
     color: white;
 }
-#nebula{
+.mini-studies-hero-bg{
     position: absolute;
     z-index: -1;
     top: 0;
 }
-#nebula img{
+.mini-studies-hero-bg img{
     width: 100%;
 }
-#mini-studies-container{
+.mini-studies-container{
     background-color: #FFECF7;
     height: 100%;
 }
 .mini-study{
     padding: 30px 10px;
 }
-.tool-item p{
+.mini-study .tool-card p{
     margin-top: -20px;
 }
-#ethical-cookie video{
+.ethical-cookie-demo video{
     border-radius: 80px;
 }
 .just-video#slide-container{
@@ -40,17 +40,17 @@ h2{
 }
 
 @media (max-width: 594px){
-    h1{
+    .mini-studies-hero h1{
         font-size: 4rem;
     }
 }
 @media (max-width: 400px){
-    #ethical-cookie video{
-    border-radius: 60px;
-}
+    .ethical-cookie-demo video{
+        border-radius: 60px;
+    }
 }
 @media (max-width: 342px){
-    h1{
+    .mini-studies-hero h1{
         font-size: 3rem;
     }
 }

@@ -116,7 +116,7 @@ if ('requestIdleCallback' in window) {
 
 // ===== Projects fade (in/out every time) via IntersectionObserver =====
 (() => {
-  const proj = document.querySelector('.carousel-container');
+  const proj = document.querySelector('.home-carousel-container');
   if (!proj) return;
 
   const observer = new IntersectionObserver(

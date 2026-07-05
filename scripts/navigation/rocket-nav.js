@@ -1,7 +1,9 @@
 (() => {
-  const rocket = document.getElementById('nav-rocket');
+  const rocket = document.querySelector('.resume-timeline-rocket');
   const resumeContainer = document.getElementById('resume-container');
-  const spine = document.getElementById('spine');
+  const spine = document.querySelector('.resume-timeline');
+
+  if (!rocket || !resumeContainer || !spine) return;
 
   let isDragging = false;
   let pointerId = null;

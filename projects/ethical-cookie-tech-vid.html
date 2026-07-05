@@ -5,13 +5,13 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Mini Case Studies</title>
         <meta name="description" content="">
-        <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
-        <link rel="stylesheet" href="Styles/main.css">
-        <link rel="stylesheet" href="Styles/casestudies.css">
-        <link rel="stylesheet" href="Styles/mini-studies.css">
-        <link rel="stylesheet" href="Styles/casestudy-carousel.css">
-        <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="stylesheet" href="Styles/devices.min.css" type="text/css">
+        <link rel="icon" type="image/x-icon" href="../assets/icons/logo.ico">
+        <link rel="stylesheet" href="../styles/main.css">
+        <link rel="stylesheet" href="../styles/pages/casestudies.css">
+        <link rel="stylesheet" href="../styles/pages/case-studies/mini-studies.css">
+        <link rel="stylesheet" href="../styles/utilities/case-study-carousel.css">
+        <link rel="preload" href="../fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="stylesheet" href="../styles/utilities/devices.min.css" type="text/css">
         <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     </head>
     <body>
@@ -25,18 +25,17 @@
             playsinline
             muted>
             <!-- Main (transparent) -->
-            <source src="Assets/rocketlaunch.webm" type="video/webm">
+            <source src="../assets/videos/backgrounds/rocketlaunch.webm" type="video/webm">
             <!-- Fallback (Safari, no alpha) -->
-            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
-        </video>
+                    </video>
 
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
                 <picture>
-                    <source srcset="Assets/Avatar.webp" type="image/webp">
-                    <source srcset="Assets/Avatar.png" type="image/png">
-                    <img src="Assets/Avatar.png" alt="Open menu"/>
+                    <source srcset="../assets/images/avatars/avatar.webp" type="image/webp">
+                    <source srcset="../assets/images/avatars/avatar.webp" type="image/png">
+                    <img src="../assets/images/avatars/avatar.webp" alt="Open menu"/>
                 </picture>
             </button>
         </div>
@@ -52,14 +51,14 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
-                    <a class="side-nav-item" href="about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                    <a class="side-nav-item" href="../index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="../about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="../resume.html"><p>Resume</p></a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
-                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.png">
-                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="../assets/images/backgrounds/movingstars-poster.webp">
+                        <source src="../assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
                     </video>
                     <div class="gradient"></div>
                 </div>
@@ -67,13 +66,13 @@
         </aside>
 
         <div class="just-video" id="slide-container">
-            <video controls width="100%" poster="Assets/Mini-Studies/ethical-cookie.png" autoplay loop muted>
-                <source src="Assets/Mini-Studies/ethical-cookie-tech-demo.mp4" type="video/mp4">
+            <video controls width="100%" poster="../assets/images/projects/mini-projects/ethical-cookie.webp" autoplay loop muted>
+                <source src="../assets/images/projects/mini-projects/../assets/videos/projects/mini-projects/ethical-cookie-tech-demo.mp4" type="video/mp4">
             </video>
         </div>
 
-        <script src="Scripts/cosmic.js"></script>
-        <script src="Scripts/rocketlaunch.js"></script>
-        <script src="Scripts/side-menu.js"></script>
+        <script src="../scripts/ui/sparkle-on-click.js"></script>
+        <script src="../scripts/ui/rocket-launch-redirect.js"></script>
+        <script src="../scripts/navigation/side-menu.js"></script>
     </body>
 </html>

@@ -1,11 +1,11 @@
-.casestudy-carousel {
+.case-study-carousel {
   position: relative;
   width: 100%;
   box-sizing: border-box;
   height: 420px; /* Set fixed height */
 }
 
-.casestudy-carousel-track {
+.case-study-carousel-track {
   display: flex;
   gap: 1rem;
   transition: transform 0.5s ease;
@@ -13,7 +13,7 @@
 }
 
 /* stable width on desktop/tablet */
-.casestudy-carousel-slide {
+.case-study-carousel-slide {
   /* was: flex: 0 0 auto; width: calc(100% - 10vw); max-width: 360px; */
   flex: 0 0 clamp(260px, 60vw, 360px); /* pick your middle value */
   width: auto;              /* let flex-basis drive the width */
@@ -27,19 +27,19 @@
 
 /* keep this if you want full-width slides on mobile */
 @media (max-width: 768px) {
-  .casestudy-carousel-track { gap: 0; }
-  .casestudy-carousel-slide { flex-basis: 100%; }
+  .case-study-carousel-track { gap: 0; }
+  .case-study-carousel-slide { flex-basis: 100%; }
 }
 
 
-.casestudy-carousel-slide img {
+.case-study-carousel-slide img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   display: block;
 }
 
-.casestudy-carousel-btn {
+.case-study-carousel-btn {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -49,7 +49,7 @@
   padding: 0px 40px;
   border-radius: 50%;
   border: none;
-  cursor: url('../Assets/pointer.png') 8 8, auto;
+  cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
   font-size: 7rem;
   width: max-content;
   height: max-content;
@@ -60,22 +60,22 @@
   justify-content: center;
 }
 
-.casestudy-carousel-btn.prev { left: 10px; }
-.casestudy-carousel-btn.next { right: 10px; }
+.case-study-carousel-btn.prev { left: 10px; }
+.case-study-carousel-btn.next { right: 10px; }
 
 @media (max-width: 768px) {
-  .casestudy-carousel {
+  .case-study-carousel {
     padding: 0;
     height: 360px;
   }
-  .casestudy-carousel-track {
+  .case-study-carousel-track {
     gap: 0;
   }
-  .casestudy-carousel-slide {
+  .case-study-carousel-slide {
     width: 100%;
     max-width: 100%;
   }
-  .casestudy-carousel-btn{
+  .case-study-carousel-btn{
     background-color: transparent;
     color: #ff029a;
     text-shadow: 0 2px 8px #49002cb3;
@@ -84,15 +84,15 @@
 }
 
 @media (max-width: 480px) {
-  .casestudy-carousel-btn.prev { left: -10px; }
-.casestudy-carousel-btn.next { right: -10px; }
+  .case-study-carousel-btn.prev { left: -10px; }
+.case-study-carousel-btn.next { right: -10px; }
 }
-.sixty-percent img{
+.case-study-carousel-slide--narrow img{
   width: 60%;
   height: auto;
 }
 
-#casestudy-carousel-container{
+.case-study-carousel-container{
     margin-top: 20px;
-    width: 100%
+  width: 100%;
 }

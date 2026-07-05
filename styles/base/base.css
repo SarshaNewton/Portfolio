@@ -1,0 +1,141 @@
+:root { --ease-out: cubic-bezier(.22,1,.36,1); }
+
+* {
+  -webkit-tap-highlight-color: transparent; /* iOS Safari & Chrome */
+}
+
+/* ==========================================================================
+                                FONTS
+   ========================================================================== */
+@font-face {
+  font-family: 'Backso';
+  src: url('../../fonts/backso.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fjalla One';
+  src: url('../../fonts/fjallaone-regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Magical Neverland';
+  src: url('../../fonts/magicalneverland.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Starbim';
+  src: url('../../fonts/Starbim.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ==========================================================================
+                                BASE
+   ========================================================================== */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body{
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    color: #ffffff;
+    overflow-x: hidden;
+    cursor: url('../../assets/icons/cursor/cursor.webp') 8 8, auto;
+}
+
+h1, h2, .display{
+    font-family: 'Fjalla One', sans-serif;
+    font-weight: 600;
+}
+
+h1{
+    font-size: 9rem;
+}
+
+h2{
+    font-size: 3rem;
+}
+@media (max-width: 768px) {
+    h2{
+        font-size: 2rem;
+    }
+}
+
+img{ 
+    object-fit: cover; 
+}
+
+a{ 
+    text-decoration: none; 
+    color: inherit;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #EB008C;
+  outline-offset: 3px;
+}
+
+button{
+    text-decoration: none;
+    background-color: transparent;
+    border: none;
+    font-family: inherit;
+}
+
+a, button {
+    outline: none;            /* remove default focus */
+    -moz-tap-highlight-color: transparent; /* experimental Firefox thing */
+    cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
+}
+
+picture{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#nav{
+  backdrop-filter: blur(0px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+.nav-surface{
+  backdrop-filter: blur(10px);
+}
+
+.nav-visible{
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.gradient{
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #67006e;
+  opacity: 0.25;
+  box-shadow: inset 20px 0 32px -10px rgb(0, 0, 0, 0.5),
+              inset 0 -6px 16px -8px rgba(0,0,0,0.01);
+}
+
+@media (max-width: 1000px) {
+  .gradient{
+    box-shadow:
+      inset 0 20px 32px -10px rgb(0, 0, 0, 0.5),
+      inset 6px 0 12px -8px rgba(0,0,0,0.08),
+      inset -6px 0 12px -8px #00000014;
+  }
+}

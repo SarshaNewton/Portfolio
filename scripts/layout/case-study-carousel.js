@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const track   = document.querySelector(".casestudy-carousel-track");
-  const nextBtn = document.querySelector(".casestudy-carousel-btn.next");
-  const prevBtn = document.querySelector(".casestudy-carousel-btn.prev");
+  const track   = document.querySelector(".case-study-carousel-track");
+  const nextBtn = document.querySelector(".case-study-carousel-btn.next");
+  const prevBtn = document.querySelector(".case-study-carousel-btn.prev");
   if (!track || track.dataset.initialized === "1") return;
 
   const container = track.parentElement;
@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Wait for all images inside the ORIGINAL slides to load
   const waitImages = (scope) => {
-    const imgs = Array.from(scope.querySelectorAll(":scope > .casestudy-carousel-slide:not(.clone) img"));
+    const imgs = Array.from(scope.querySelectorAll(":scope > .case-study-carousel-slide:not(.clone) img"));
     if (imgs.length === 0) return Promise.resolve(); // no imgs to wait for
     const one = (img) => new Promise(r => {
       if (img.complete && img.naturalWidth > 0) return r();
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // clear any old clones (hot reload safety)
     track.querySelectorAll(":scope > .clone").forEach(n => n.remove());
 
-    const originals = Array.from(track.querySelectorAll(":scope > .casestudy-carousel-slide:not(.clone)"));
+    const originals = Array.from(track.querySelectorAll(":scope > .case-study-carousel-slide:not(.clone)"));
     const N = originals.length;
     if (!N) return;
 

@@ -10,7 +10,7 @@
     width: 100%;
 }
 
-#download{
+.resume-download{
     position: fixed;
     top: 40px;
     right: 80px;
@@ -19,19 +19,19 @@
     will-change: transform;
 }
 @media (max-width: 872px) {
-    #download {
+    .resume-download {
         top: 25px;
         right: 20px;
     }
 }
-#download img{
+.resume-download img{
     width: 40px;
 }
-#download:hover {
+.resume-download:hover {
     transform: scale(1.1);
-    cursor: url('../Assets/pointer.png') 8 8, auto;
+    cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
 }
-#download .tooltip{
+.resume-download .tooltip{
     bottom: -40%;
     background-color: #FF71C5;
     color: #8a015a;
@@ -43,12 +43,12 @@
     top: -30%;
     border-color: transparent transparent #FF71C5 transparent;
 }
-#download:hover .tooltip{
+.resume-download:hover .tooltip{
     visibility: visible;
     opacity: 1;
 }
 
-#spine{
+.resume-timeline{
     position: fixed;     
     top: 50px;
     bottom: 10vh;
@@ -58,30 +58,30 @@
     z-index: 0;    
 }
 @media (max-width: 768px) {
-    #spine {
+    .resume-timeline {
         left: 45px;
     }
 }
-#nav-rocket{
+.resume-timeline-rocket{
     touch-action: none;      
     -webkit-user-drag: none;
     position: absolute;
     display: flex;
     align-items: baseline;
     left: -65px;
-    cursor: url('../Assets/grab.webp') 8 8, 
-          url('../Assets/grab.png') 8 8, 
+        cursor: url('../../assets/icons/cursor/grab.webp') 8 8, 
+            url('../../assets/icons/cursor/grab.png') 8 8, 
           auto;
 }
 
 
 @media (max-width: 768px) {
-    #nav-rocket {
+.resume-timeline-rocket {
         left: -42px;
         width: 30px;
     }
 }
-.star{
+.resume-timeline-marker{
     position: absolute;
     left: -11px;
     opacity: 0.9;
@@ -89,20 +89,20 @@
     display: flex;
     gap: 10px;
 }
-.star:hover{
-    cursor: url('../Assets/pointer.png') 8 8, auto;
+.resume-timeline-marker:hover{
+    cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
 }
-.star img{
+.resume-timeline-marker img{
     width: 20px;
     object-fit: contain;
 }
-.star-label{
+.resume-timeline-label{
     text-align: center;
     font-size: 14px;
     visibility: visible;
 }
 @media (max-width: 768px) {
-    .star-label{
+    .resume-timeline-label{
         visibility: hidden;
     }
 }
@@ -273,7 +273,7 @@
     #resume-container{
         top: 20px;
     }
-    #spine {
+    .resume-timeline {
         top: 20px;
     }
     

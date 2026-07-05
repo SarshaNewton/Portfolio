@@ -5,16 +5,16 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>OZ Case Study </title>
         <meta name="description" content="A deep dive into the OZ, a flight accessibility app, showcasing the design and development process.">
-        <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
-        <link rel="stylesheet" href="Styles/main.css">
-        <link rel="stylesheet" href="Styles/casestudies.css">
-        <link rel="stylesheet" href="Styles/oz.css">
-        <link rel="stylesheet" href="Styles/casestudy-carousel.css">
-        <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="icon" type="image/x-icon" href="../assets/icons/logo.ico">
+        <link rel="stylesheet" href="../styles/main.css">
+        <link rel="stylesheet" href="../styles/pages/casestudies.css">
+        <link rel="stylesheet" href="../styles/pages/case-studies/oz.css">
+        <link rel="stylesheet" href="../styles/utilities/case-study-carousel.css">
+        <link rel="preload" href="../fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">       
-        <link rel="stylesheet" href="Styles/devices.min.css" type="text/css">
+        <link rel="stylesheet" href="../styles/utilities/devices.min.css" type="text/css">
     </head>
     <body id="oz" class="case-study">
         <canvas id="starCanvas"
@@ -27,18 +27,17 @@
             playsinline
             muted>
             <!-- Main (transparent) -->
-            <source src="Assets/rocketlaunch.webm" type="video/webm">
+            <source src="../assets/videos/backgrounds/rocketlaunch.webm" type="video/webm">
             <!-- Fallback (Safari, no alpha) -->
-            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
-        </video>
+                    </video>
 
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
                 <picture>
-                    <source srcset="Assets/Avatar.webp" type="image/webp">
-                    <source srcset="Assets/Avatar.png" type="image/png">
-                    <img src="Assets/Avatar.png" alt="Open menu"/>
+                    <source srcset="../assets/images/avatars/avatar.webp" type="image/webp">
+                    <source srcset="../assets/images/avatars/avatar.webp" type="image/png">
+                    <img src="../assets/images/avatars/avatar.webp" alt="Open menu"/>
                 </picture>
             </button>
         </div>
@@ -54,14 +53,14 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
-                    <a class="side-nav-item" href="about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                    <a class="side-nav-item" href="../index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="../about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="../resume.html"><p>Resume</p></a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
-                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.png">
-                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="../assets/images/backgrounds/movingstars-poster.webp">
+                        <source src="../assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
                     </video>
                     <div class="gradient"></div>
                 </div>
@@ -71,12 +70,12 @@
         <div id="slide-container">
             <div class="click-collector" hidden></div>
             
-            <div class="intro" id="oz-intro">
-                <div class="intro-content">
+            <div class="case-intro" id="oz-intro">
+                <div class="case-intro-content">
                     <picture>
-                        <source srcset="Assets/Oz/ozlogo.webp" type="image/webp">
-                        <source srcset="Assets/Oz/ozlogo.png" type="image/png">
-                        <img src="Assets/Oz/ozlogo.png" alt="Oz logo"/>
+                        <source srcset="../assets/images/projects/oz/ozlogo.webp" type="image/webp">
+                        <source srcset="../assets/images/projects/oz/utilities/logo-oz.webp" type="image/png">
+                        <img src="../assets/images/projects/oz/utilities/logo-oz.webp" alt="Oz logo"/>
                     </picture>
                     <p id="intro-description">A Flight Accessibility Application</p>
                     <div class ="role-snapshot">
@@ -108,14 +107,14 @@
                 </div>
                 <div>
                     <picture>
-                        <source srcset="Assets/Oz/ozmockup.webp" type="image/webp">
-                        <source srcset="Assets/Oz/ozmockup.png" type="image/png">
-                        <img class="mockup" src="Assets/Oz/ozmockup.png" alt="Redesigned Oz mockup"/>
+                        <source srcset="../assets/images/projects/oz/ozmockup.webp" type="image/webp">
+                        <source srcset="../assets/images/projects/oz/mockup-oz.webp" type="image/png">
+                        <img class="mockup" src="../assets/images/projects/oz/mockup-oz.webp" alt="Redesigned Oz mockup"/>
                     </picture>
                 </div>
             </div>
 
-            <div class="content-container">
+            <div class="case-content-container">
                 <div id="prob-solution" class = "flex-containerd">
                     <div class="flex-item">
                         <h3>The Problem</h3>
@@ -123,107 +122,107 @@
                     </div>
                     <div class="flex-item">
                         <h3>The Solution</h3>
-                        <p>OZ, an accessibility-first navigation app: scan a boarding pass or enter flight/gate to get an AR “Yellow Brick Road” or map route with oversized, high-contrast controls.</p>
+                        <p>OZ, an accessibility-first navigation app: scan a boarding pass or enter flight/gate to get an AR ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œYellow Brick RoadÃƒÂ¢Ã¢â€šÂ¬Ã‚Â or map route with oversized, high-contrast controls.</p>
                     </div>
                 </div>
 
                 <!--The Solution-->
                 <section id="the-solution">
-                    <div class="heading" id="content-intro">
+                    <div class="case-heading" id="content-intro">
                         <h3>INTRODUCING OZ</h3>
                     </div>
 
                     <!--The Original-->
-                    <div class="content">
+                    <div class="case-content">
                         <div class="paragraph">
                             <h3>The Original</h3>
                             <p>The original OZ was a fast hackathon MVP aimed at a seamless travel flow. After the event, I saw gaps in clarity and accessibility that the 2025 redesign addresses.</p>
                         </div>
                     </div>
                     <!--Carousel-->
-                    <div id="casestudy-carousel-container">
-                        <div class="casestudy-carousel">
-                            <button class="casestudy-carousel-btn prev" aria-label="Previous slide">&#10094;</button>
-                            <div class="casestudy-carousel-track">
-                                <div class="casestudy-carousel-slide">
+                    <div class="case-study-carousel-container">
+                        <div class="case-study-carousel">
+                            <button class="case-study-carousel-btn prev" aria-label="Previous slide">&#10094;</button>
+                            <div class="case-study-carousel-track">
+                                <div class="case-study-carousel-slide">
                                     <picture>
-                                        <source srcset="Assets/Oz/OldOz/oz-old-splash.webp">
-                                        <source srcset="Assets/Oz/OldOz/oz-old-splash.png">
-                                        <img class="casestudy-image zoomable" src="Assets/Oz/OldOz/oz-old-splash.png" alt="Hackathon Landing Page">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-splash.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-splash.webp">
+                                        <img class="casestudy-image zoomable" src="../assets/images/projects/oz/oz-old/oz-old-splash.webp" alt="Hackathon Landing Page">
                                     </picture>
                                 </div>
-                                <div class="casestudy-carousel-slide">
+                                <div class="case-study-carousel-slide">
                                     <picture>
-                                        <source srcset="Assets/Oz/OldOz/oz-old-gate.webp">
-                                        <source srcset="Assets/Oz/OldOz/oz-old-gate.png">
-                                        <img class="zoomable" src="Assets/Oz/OldOz/oz-old-gate.png" alt="Hackathon Gate Select Page">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-gate.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-gate.webp">
+                                        <img class="zoomable" src="../assets/images/projects/oz/oz-old/oz-old-gate.webp" alt="Hackathon Gate Select Page">
                                     </picture>
                                     
                                 </div>
-                                <div class="casestudy-carousel-slide">
+                                <div class="case-study-carousel-slide">
                                     <picture>
-                                        <source srcset="Assets/Oz/OldOz/oz-old-check.webp">
-                                        <source srcset="Assets/Oz/OldOz/oz-old-check.png">
-                                        <img class="zoomable" src="Assets/Oz/OldOz/oz-old-check.png" alt="Hackathon Checkin Page">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-check.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-check.webp">
+                                        <img class="zoomable" src="../assets/images/projects/oz/oz-old/oz-old-check.webp" alt="Hackathon Checkin Page">
                                     </picture>
                                 </div>
-                                <div class="casestudy-carousel-slide">
+                                <div class="case-study-carousel-slide">
                                     <picture>
-                                        <source srcset="Assets/Oz/OldOz/oz-old-barcode.webp">
-                                        <source srcset="Assets/Oz/OldOz/oz-old-barcode.png">
-                                        <img class="zoomable" src="Assets/Oz/OldOz/oz-old-barcode.png" alt="Hackathon Barcode Page">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-barcode.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-barcode.webp">
+                                        <img class="zoomable" src="../assets/images/projects/oz/oz-old/oz-old-barcode.webp" alt="Hackathon Barcode Page">
                                     </picture>
                                 </div>
-                                <div class="casestudy-carousel-slide">
+                                <div class="case-study-carousel-slide">
                                     <picture>
-                                        <source srcset="Assets/Oz/OldOz/oz-old-nav.webp">
-                                        <source srcset="Assets/Oz/OldOz/oz-old-nav.png">
-                                        <img class="zoomable" src="Assets/Oz/OldOz/oz-old-nav.png" alt="Hackathon Navigation Page">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-nav.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-nav.webp">
+                                        <img class="zoomable" src="../assets/images/projects/oz/oz-old/oz-old-nav.webp" alt="Hackathon Navigation Page">
                                     </picture>
                                 </div>
-                                <div class="casestudy-carousel-slide">
+                                <div class="case-study-carousel-slide">
                                     <picture>
-                                        <source srcset="Assets/Oz/OldOz/oz-old-arrived.webp">
-                                        <source srcset="Assets/Oz/OldOz/oz-old-arrived.png">
-                                        <img class="zoomable" src="Assets/Oz/OldOz/oz-old-arrived.png" alt="Hackathon Arrived Page">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-arrived.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-old/oz-old-arrived.webp">
+                                        <img class="zoomable" src="../assets/images/projects/oz/oz-old/oz-old-arrived.webp" alt="Hackathon Arrived Page">
                                     </picture>
                                 </div>
                             </div>
-                            <button class="casestudy-carousel-btn next" aria-label="Next slide">&#10095;</button>
+                            <button class="case-study-carousel-btn next" aria-label="Next slide">&#10095;</button>
                         </div>
                     </div>
 
-                    <div class="content blurb paragraph">
+                    <div class="case-content blurb paragraph">
                         <h3>ACCESSIBILITY! ACCESSIBILITY! ACCESSIBILITY! </h3>
                         <p>Accessibility led the redesign. Touch targets grew <strong>~75%</strong>, contrast meets <strong>WCAG 2.1 AA</strong>, and color-only cues were removed. In informal tests, users made fewer mis-taps and identified actions faster.</p>
                     </div>
 
                     <!--Redesigned-->
-                    <div class="content ">
+                    <div class="case-content ">
                         <div class="paragraph">
                             <h3>The Logo</h3>
                             <p>The <strong>Yellow Brick Road</strong> metaphor made color an easy choice. Yellow for guidance, paired with blue for high contrast and clarity in motion-heavy, low-attention contexts.</p>
                             <div id="logo-grid" class="logo-grid" role="group" aria-label="Logo evolution">
                                 <div class = "grid-item tile">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozoldlogo.webp" type="image/webp">
-                                        <source srcset="Assets/Oz/ozoldlogo.png" type="image/png">
-                                        <img class = "logo-img zoomable" src="Assets/Oz/ozoldlogo.png" alt="Old Oz Logo"/>
+                                        <source srcset="../assets/images/projects/oz/ozoldlogo.webp" type="image/webp">
+                                        <source srcset="../assets/images/projects/oz/oz-logo-old.webp" type="image/png">
+                                        <img class = "logo-img zoomable" src="../assets/images/projects/oz/oz-logo-old.webp" alt="Old Oz Logo"/>
                                     </picture>
                                     <p >Initial Logo</p>
                                 </div>
                                 <div class = "grid-item arrow">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozarrow1.webp" type="image/webp">
-                                        <source srcset="Assets/Oz/ozarrow1.png" type="image/png">
-                                        <img class="arrow-img" src="Assets/Oz/ozarrow1.png" alt="" aria-hidden="true"/>
+                                        <source srcset="../assets/images/projects/oz/ozarrow1.webp" type="image/webp">
+                                        <source srcset="../assets/images/projects/oz/arrow-light.webp" type="image/png">
+                                        <img class="arrow-img" src="../assets/images/projects/oz/arrow-light.webp" alt="" aria-hidden="true"/>
                                     </picture>
                                 </div>
                                 <div class = "grid-item tile">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozredesignedlogo.webp" type="image/webp">
-                                        <source srcset="Assets/Oz/ozredesignedlogo.png" type="image/png">
-                                        <img class = "logo-img zoomable" src="Assets/Oz/ozredesignedlogo.png" alt="Redesigned Oz Logo"/>
+                                        <source srcset="../assets/images/projects/oz/ozredesignedlogo.webp" type="image/webp">
+                                        <source srcset="../assets/images/projects/oz/logo-oz-prefinal.webp" type="image/png">
+                                        <img class = "logo-img zoomable" src="../assets/images/projects/oz/logo-oz-prefinal.webp" alt="Redesigned Oz Logo"/>
                                     </picture>
                                     <p>Redesigned Logo</p>
                                     <ul>
@@ -233,20 +232,20 @@
                                 </div>
                                 <div class = "grid-item arrow">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozarrow2.webp" type="image/webp">
-                                        <source srcset="Assets/Oz/ozarrow2.png" type="image/png">
-                                        <img class="arrow-img" src="Assets/Oz/ozarrow2.png" alt="" aria-hidden="true"/>
+                                        <source srcset="../assets/images/projects/oz/ozarrow2.webp" type="image/webp">
+                                        <source srcset="../assets/images/projects/oz/arrow-dark.webp" type="image/png">
+                                        <img class="arrow-img" src="../assets/images/projects/oz/arrow-dark.webp" alt="" aria-hidden="true"/>
                                     </picture>
                                 </div>
                                 <div class = "grid-item tile">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozfinallogo.webp" type="image/webp">
-                                        <source srcset="Assets/Oz/ozfinallogo.png" type="image/png">
-                                        <img class = "logo-img zoomable" src="Assets/Oz/ozfinallogo.png" alt="Final Oz Logo"/>
+                                        <source srcset="../assets/images/projects/oz/ozfinallogo.webp" type="image/webp">
+                                        <source srcset="../assets/images/projects/oz/logo-oz-new.webp" type="image/png">
+                                        <img class = "logo-img zoomable" src="../assets/images/projects/oz/logo-oz-new.webp" alt="Final Oz Logo"/>
                                     </picture>
                                     <p>Final Redesigned Logo</p>
                                     <ul>
-                                        <li>Plane replaced with “Oz” to future-proof and scale beyond airports.</li>
+                                        <li>Plane replaced with ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œOzÃƒÂ¢Ã¢â€šÂ¬Ã‚Â to future-proof and scale beyond airports.</li>
                                     </ul>
                                 </div>
                             </div>
@@ -256,13 +255,13 @@
                         <div class="flex-container">
                             <div class="flex-item">
                                 <h3>Hi, Welcome!</h3>
-                               <p>The redesigned landing clarifies the brand and reduces friction. It’s functional, future-proof, and accessible: multiple entry points let travelers start via scan, flight number, or gate and later support saved routes or assisted navigation.</p>
+                               <p>The redesigned landing clarifies the brand and reduces friction. ItÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s functional, future-proof, and accessible: multiple entry points let travelers start via scan, flight number, or gate and later support saved routes or assisted navigation.</p>
 
                                 <span class="note">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozinfo.webp" type="image/webp">
-                                        <source srcset="Assets/Oz/ozinfo.png" type="image/png">
-                                        <img class="note-icon" src="Assets/Oz/ozinfo.png" alt="User Feedback"/>
+                                        <source srcset="../assets/images/projects/oz/ozinfo.webp" type="image/webp">
+                                        <source srcset="../assets/images/projects/oz/note-oz.webp" type="image/png">
+                                        <img class="note-icon" src="../assets/images/projects/oz/note-oz.webp" alt="User Feedback"/>
                                     </picture>
                                     <span class="note-text">User feedback showed that a single crowded screen caused option-skipping; two-step flow improved clarity and reduced mis-taps</span>
                                 </span>
@@ -270,14 +269,14 @@
                             <div class="flex-item">
                                 <div class="double-up">
                                     <picture>
-                                        <source srcset="Assets/Oz/NewOz/oz-light-splash.webp">
-                                        <source srcset="Assets/Oz/NewOz/oz-light-splash.png">
-                                        <img class="zoomable" src="Assets/Oz/NewOz/oz-light-splash.png" alt="Redesigned Light Landing Page"/>
+                                        <source srcset="../assets/images/projects/oz/oz-new/oz-light-splash.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-new/oz-light-splash.webp">
+                                        <img class="zoomable" src="../assets/images/projects/oz/oz-new/oz-light-splash.webp" alt="Redesigned Light Landing Page"/>
                                     </picture>
                                     <picture>
-                                        <source srcset="Assets/Oz/NewOz/oz-dark-splash.webp">
-                                        <source srcset="Assets/Oz/NewOz/oz-dark-splash.png">
-                                        <img class="zoomable" src="Assets/Oz/NewOz/oz-dark-splash.png" alt="Redesigned Dark Landing Page"/>
+                                        <source srcset="../assets/images/projects/oz/oz-new/oz-dark-splash.webp">
+                                        <source srcset="../assets/images/projects/oz/oz-new/oz-dark-splash.webp">
+                                        <img class="zoomable" src="../assets/images/projects/oz/oz-new/oz-dark-splash.webp" alt="Redesigned Dark Landing Page"/>
                                     </picture>
                                 </div>
                             </div>
@@ -294,24 +293,24 @@
                                 <div>
                                     <div class="double-up">
                                         <picture>
-                                            <source srcset="Assets/Oz/NewOz/oz-light-task.webp">
-                                            <source srcset="Assets/Oz/NewOz/oz-light-task.png">
-                                            <img class="zoomable" src="Assets/Oz/NewOz/oz-light-task.png" alt="Redesigned Light Task Select"/>
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-light-task.webp">
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-light-task.webp">
+                                            <img class="zoomable" src="../assets/images/projects/oz/oz-new/oz-light-task.webp" alt="Redesigned Light Task Select"/>
                                         </picture>
                                         <picture>
-                                            <source srcset="Assets/Oz/NewOz/oz-dark-task.webp">
-                                            <source srcset="Assets/Oz/NewOz/oz-dark-task.png">
-                                            <img class="zoomable" src="Assets/Oz/NewOz/oz-dark-task.png" alt="Redesigned Dark Task Select"/>
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-dark-task.webp">
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-dark-task.webp">
+                                            <img class="zoomable" src="../assets/images/projects/oz/oz-new/oz-dark-task.webp" alt="Redesigned Dark Task Select"/>
                                         </picture>
                                     </div>
                                     <p class="bolded centered">Task Select</p>
-                                    <p>Oversized, high-contrast buttons make options instantly recognizable—even in a busy terminal.</p>
+                                    <p>Oversized, high-contrast buttons make options instantly recognizableÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âeven in a busy terminal.</p>
 
                                     <span class="note">
                                         <picture>
-                                            <source srcset="Assets/Oz/ozinfo.webp">
-                                            <source srcset="Assets/Oz/ozinfo.png">
-                                            <img class="note-icon" src="Assets/Oz/ozinfo.png" alt="Note"/>
+                                            <source srcset="../assets/images/projects/oz/ozinfo.webp">
+                                            <source srcset="../assets/images/projects/oz/note-oz.webp">
+                                            <img class="note-icon" src="../assets/images/projects/oz/note-oz.webp" alt="Note"/>
                                         </picture>
                                         <span class="note-text">  Hit area increased by 75% and contrast checked against WCAG 2.1 AA. Users reported easier navigation through informal testing.</span>
                                     </span>
@@ -323,23 +322,23 @@
                                 <div>
                                     <div class="double-up">
                                         <picture>
-                                            <source srcset="Assets/Oz/NewOz/oz-light-method.webp">
-                                            <source srcset="Assets/Oz/NewOz/oz-light-method.png">
-                                            <img class="zoomable" src="Assets/Oz/NewOz/oz-light-method.png" alt="Redesigned Light Method Select"/>
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-light-method.webp">
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-light-method.webp">
+                                            <img class="zoomable" src="../assets/images/projects/oz/oz-new/oz-light-method.webp" alt="Redesigned Light Method Select"/>
                                         </picture>
                                         <picture>
-                                            <source srcset="Assets/Oz/NewOz/oz-dark-method.webp">
-                                            <source srcset="Assets/Oz/NewOz/oz-dark-method.png">
-                                            <img class="zoomable" src="Assets/Oz/NewOz/oz-dark-method.png" alt="Redesigned Dark Method Select"/>
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-dark-method.webp">
+                                            <source srcset="../assets/images/projects/oz/oz-new/oz-dark-method.webp">
+                                            <img class="zoomable" src="../assets/images/projects/oz/oz-new/oz-dark-method.webp" alt="Redesigned Dark Method Select"/>
                                         </picture>
                                     </div>
                                     <p class="bolded centered">Method Select</p>
-                                    <p>Selection is more engaging and legible: a boarding-pass style “Scan” plus clearly labeled Flight and Gate buttons give multiple, redundant paths for different abilities and contexts.</p>
+                                    <p>Selection is more engaging and legible: a boarding-pass style ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œScanÃƒÂ¢Ã¢â€šÂ¬Ã‚Â plus clearly labeled Flight and Gate buttons give multiple, redundant paths for different abilities and contexts.</p>
                                     <span class="note">
                                         <picture>
-                                            <source srcset="Assets/Oz/ozinfo.webp">
-                                            <source srcset="Assets/Oz/ozinfo.png">
-                                            <img class="note-icon" src="Assets/Oz/ozinfo.png" alt="Note"/>
+                                            <source srcset="../assets/images/projects/oz/ozinfo.webp">
+                                            <source srcset="../assets/images/projects/oz/note-oz.webp">
+                                            <img class="note-icon" src="../assets/images/projects/oz/note-oz.webp" alt="Note"/>
                                         </picture>
                                         <span class="note-text">Multiple input paths reduce dependency on a single interaction method which is critical for accessibility and user autonomy.</span>
                                     </span>
@@ -350,20 +349,20 @@
                         <div class="flex-container">
                             <div class="flex-item">
                                 <picture>
-                                    <source srcset="Assets/Oz/NewOz/oz-ar-nav.webp">
-                                    <source srcset="Assets/Oz/NewOz/oz-ar-nav.png">
-                                    <img class="small-picture zoomable" src="Assets/Oz/NewOz/oz-ar-nav.png" alt="Redesigned AR Navigation"/>
+                                    <source srcset="../assets/images/projects/oz/oz-new/oz-ar-nav.webp">
+                                    <source srcset="../assets/images/projects/oz/oz-new/oz-ar-nav.png">
+                                    <img class="small-picture zoomable" src="../assets/images/projects/oz/oz-new/oz-ar-nav.png" alt="Redesigned AR Navigation"/>
                                 </picture>
                             </div>
                             <div class="flex-item">
                                 <h3>See In Real Life</h3>
-                               <p>AR becomes a true <strong>Yellow Brick Road</strong> with ETA and a quick toggle to switch AR ↔ map. A high-contrast close keeps control for low-vision users.</p>
+                               <p>AR becomes a true <strong>Yellow Brick Road</strong> with ETA and a quick toggle to switch AR ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬Â map. A high-contrast close keeps control for low-vision users.</p>
 
                                 <span class="note">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozinfo.webp">
-                                        <source srcset="Assets/Oz/ozinfo.png">
-                                        <img class="note-icon" src="Assets/Oz/ozinfo.png" alt="Note"/>
+                                        <source srcset="../assets/images/projects/oz/ozinfo.webp">
+                                        <source srcset="../assets/images/projects/oz/note-oz.webp">
+                                        <img class="note-icon" src="../assets/images/projects/oz/note-oz.webp" alt="Note"/>
                                     </picture>
                                     <span class="note-text">Toggle and ETA added to address user anxiety about timing and control.</span>
                                 </span>
@@ -377,18 +376,18 @@
                                 
                                 <span class="note">
                                     <picture>
-                                        <source srcset="Assets/Oz/ozinfo.webp">
-                                        <source srcset="Assets/Oz/ozinfo.png">
-                                        <img class="note-icon" src="Assets/Oz/ozinfo.png" alt="Note"/>
+                                        <source srcset="../assets/images/projects/oz/ozinfo.webp">
+                                        <source srcset="../assets/images/projects/oz/note-oz.webp">
+                                        <img class="note-icon" src="../assets/images/projects/oz/note-oz.webp" alt="Note"/>
                                     </picture>
                                     <span class="note-text">   Universal icons selected to reduce localization costs and improve recognition among international travelers.</span>
                                 </span>
                             </div>
                             <div class="flex-item" id="uncentered-pic">
                                 <picture>
-                                    <source srcset="Assets/Oz/NewOz/oz-map-nav.webp">
-                                    <source srcset="Assets/Oz/NewOz/oz-map-nav.png">
-                                    <img class="small-picture zoomable" src="Assets/Oz/NewOz/oz-map-nav.png" alt="Redesigned Map Navigation"/>
+                                    <source srcset="../assets/images/projects/oz/oz-new/oz-map-nav.webp">
+                                    <source srcset="../assets/images/projects/oz/oz-new/oz-map-nav.png">
+                                    <img class="small-picture zoomable" src="../assets/images/projects/oz/oz-new/oz-map-nav.png" alt="Redesigned Map Navigation"/>
                                 </picture>
                             </div>
                         </div>
@@ -398,7 +397,7 @@
                             <p><i>Click to explore!</i></p>
 
                             <!--Prototype-->
-                            <div id="device-container">
+                            <div class="oz-device-preview">
                                 <div class="marvel-device iphone-x">
                                     <div class="notch">
                                         <div class="camera"></div>
@@ -421,7 +420,7 @@
                                 </div>
                             </div>
 
-                            <div id="figma-link">
+                            <div class="oz-figma-link">
                                 <a href="https://www.figma.com/proto/SCK21lBBcdFT10zo2M6ZF3/Oz-Travel-App?node-id=122-308&p=f&t=HFQzKn91JF09R8q1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=122%3A308&show-proto-sidebar=1"><button>Open Prototype</button></a>
                             </div>
                         </div>
@@ -430,36 +429,36 @@
 
                 <!-- The Process -->
                 <section id="the-process">
-                    <div class="heading" id="process">
+                    <div class="case-heading" id="process">
                         <h3>THE PROCESS: <br/><span>Research, Definition, Ideation</span></h3>
                     </div>
 
-                    <div class="content">
+                    <div class="case-content">
                         <div class="tools-container">
                             <p>Tools Used</p>
                             <div class="tools-used">
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Oz/ozpennpaper.png" alt="Pen and Paper"></div>
+                                <div class="tool-card">
+                                    <div class="tool-card__icon"><img src="../assets/images/projects/tools/pennpaper/pennpaper-light-red.webp" alt="Pen and Paper"></div>
                                     <p>Pen and Paper</p>
                                     <span class="tooltip">Nothing beats good ole pen n'paper. Used in both the hackathon and redesign for quick iteration</span>
                                 </div>
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img id="excalidraw" src="Assets/Oz/ozexcalidraw.png" alt="Excalidraw Icon"/></div>
+                                <div class="tool-card">
+                                    <div class="tool-card__icon"><img id="excalidraw" src="../assets/images/projects/oz/ozexcalidraw.png" alt="Excalidraw Icon"/></div>
                                     <p>Excalidraw</p>
                                     <span class="tooltip">Used in the redesign to transform paper wireframes into clear, easy-to-read digital wireframes.</span>
                                 </div>
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Oz/ozfigma.png" alt="Figma Icon"/></div>
+                                <div class="tool-card">
+                                    <div class="tool-card__icon"><img src="../assets/images/projects/tools/figma/figma-pink-light.webp" alt="Figma Icon"/></div>
                                     <p>Figma</p>
                                     <span class="tooltip">Used in both design processes for creating high-fidelity prototypes and user testing</span>
                                 </div>
-                                <div id="illustrator" class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Oz/ozillustrator.png" alt="Illustrator Icon"/></div>
+                                <div class="tool-card tool-card--illustrator">
+                                    <div class="tool-card__icon"><img src="../assets/images/projects/tools/illustrator/illustrator-light-red.webp" alt="Illustrator Icon"/></div>
                                     <p>Illustrator</p>
                                     <span class="tooltip">Used in the redesign to create custom illustrations that fit the whimsical theme of Oz</span>
                                 </div>
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Oz/ozreact.png" alt="React Icon"/></div>
+                                <div class="tool-card">
+                                    <div class="tool-card__icon"><img src="../assets/images/projects/oz/ozreact.png" alt="React Icon"/></div>
                                     <p>React</p>
                                     <span class="tooltip">Used in hackathon to build a dynamic and responsive user interface</span>
                                 </div>
@@ -471,7 +470,7 @@
                             <p>Built at <strong>HackUPC (48h)</strong> by a 4-person team. I led Information Architecture, Interaction, Visual System, and the React UI. My teammates handled scanning, AR mapping, and backend. The 2025 pass adds deeper research and accessibility rigor.</p>
                             <ul>
                                 <li><p><strong>Research:</strong> Brainstormed needs, then did secondary research on accessibility standards and first-person accounts.</p></li>
-                                <li><p><strong>Personas & Wireframes:</strong> Created personas to focus decisions and iterated low-fi → high-fi.</p></li>
+                                <li><p><strong>Personas & Wireframes:</strong> Created personas to focus decisions and iterated low-fi ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ high-fi.</p></li>
                                 <li><p><strong>Prototyping:</strong> High-fidelity flows in Figma; iterated based on informal user feedback.</p></li>
                                 <li><p><strong>Implementation:</strong> Built the UI in React for responsiveness and speed.</p></li>
                             </ul>
@@ -485,7 +484,7 @@
                                 <h3>Accessibility Considerations</h3>        
                                 <p>Designing for visual and auditory impairments meant baking in accessibility from the start. Key decisions:</p>
                                 <ul>
-                                    <li><p><strong>Color & Contrast:</strong> All pairs meet AA (≥4.5:1). Avoided red/green; added icons + labels.</p></li>
+                                    <li><p><strong>Color & Contrast:</strong> All pairs meet AA (ÃƒÂ¢Ã¢â‚¬Â°Ã‚Â¥4.5:1). Avoided red/green; added icons + labels.</p></li>
                                     <li><p><strong>Text Alternatives:</strong> Alt text for non-text content; screen-reader friendly structure.</p></li>
                                     <li><p><strong>Typography:</strong> 16px+ body, bold headings, generous spacing for distance legibility.</p></li>
                                     <li><p><strong>Testing:</strong> Contrast checks and quick a11y audits throughout.</p></li>
@@ -494,9 +493,9 @@
                             </div>
                             <div class="flex-item rounded">
                                 <picture>
-                                    <source srcset="Assets/Oz/was.webp" type="image/webp">
-                                    <source srcset="Assets/Oz/was.png" type="image/png">
-                                    <img class="zoomable" style="width: 100%;" id="was" src="Assets/Oz/was.png" alt="Accessibility Considerations"/>
+                                    <source srcset="../assets/images/projects/oz/was.webp" type="image/webp">
+                                    <source srcset="../assets/images/projects/oz/was.png" type="image/png">
+                                    <img class="zoomable" style="width: 100%;" id="was" src="../assets/images/projects/oz/was.png" alt="Accessibility Considerations"/>
                                 </picture>
                                 <a href="https://venngage.com/blog/accessible-colors/"><p class="caption">Infographic adapted from Venngage showcasing commonly used high and low contrast pairings and how different disabilities view them</p></a>
                             </div>
@@ -505,9 +504,9 @@
                         <div class="flex-container right">
                             <div class="flex-item">
                                 <picture>
-                                    <source srcset="Assets/Oz/aura.webp" type="image/webp">
-                                    <source srcset="Assets/Oz/aura.png" type="image/png">
-                                    <img class="zoomable" src="Assets/Oz/aura.png" alt="Aura User Persona"/>
+                                    <source srcset="../assets/images/projects/oz/aura.webp" type="image/webp">
+                                    <source srcset="../assets/images/projects/oz/aura.png" type="image/png">
+                                    <img class="zoomable" src="../assets/images/projects/oz/aura.png" alt="Aura User Persona"/>
                                 </picture>
                                 <p class="caption left">Aura is a 28-year-old woman with a visual impairment. She relies on audio cues and tactile feedback to navigate her environment. Aura often travels alone and values clear, accessible information about her surroundings.</p>
                             </div> 
@@ -542,7 +541,7 @@
                                 <p>Limits of scope and context:</p>
                                 <ul class="tile-list">
                                     <li><p><strong>Limited User Testing:</strong> no comprehensive testing with the target audience during the hackathon.</p></li>
-                                    <li><p><strong>No In-Airport Tests:</strong> couldn’t validate flows in real environments.</p></li>
+                                    <li><p><strong>No In-Airport Tests:</strong> couldnÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢t validate flows in real environments.</p></li>
                                     <li><p><strong>48-Hour Window:</strong> only core features fit; broader polish came in the redesign.</p></li>
                                 </ul>
                             </div>
@@ -551,9 +550,9 @@
                         <div class="paragraph" style="margin-bottom: 0px;">
                             <h3>User Flow</h3>
                             <picture>
-                                <source srcset="Assets/Oz/ozwireframe.webp" type="image/webp">
-                                <source srcset="Assets/Oz/ozwireframe.png" type="image/png">
-                                <img class="img-contain zoomable" src="Assets/Oz/ozwireframe.png" alt="Oz Wireframe"/>
+                                <source srcset="../assets/images/projects/oz/ozwireframe.webp" type="image/webp">
+                                <source srcset="../assets/images/projects/oz/ozwireframe.png" type="image/png">
+                                <img class="img-contain zoomable" src="../assets/images/projects/oz/ozwireframe.png" alt="Oz Wireframe"/>
                             </picture>
                             <span class="caption">Wireframe showcasing the layout and key elements of the redesigned Oz app.</span>
                         </div>
@@ -562,11 +561,11 @@
                 
                 <!--The Conclusion-->
                 <section id="the-conclusion">
-                    <div class="heading" id="conclusion">
+                    <div class="case-heading" id="conclusion">
                         <h3>THE CONCLUSION: <br/><span>Outcomes, Reflections, Next Steps</span></h3>
                     </div>
 
-                    <div class="content">
+                    <div class="case-content">
                         <div class="flex-containerd" style="margin-bottom: 20px;">
                             <div class="flex-item">
                                 <h3>What Went Well</h3>
@@ -590,10 +589,10 @@
             <img id="zoomed-image" src="" alt=""/>
         </div>
 
-        <script src="Scripts/cosmic.js"></script>
-        <script src="Scripts/rocketlaunch.js"></script>
-        <script src="Scripts/zoom.js"></script>
-        <script src="Scripts/side-menu.js"></script>
-        <script src="Scripts/casestudy-carousel.js"></script>
+        <script src="../scripts/ui/sparkle-on-click.js"></script>
+        <script src="../scripts/ui/rocket-launch-redirect.js"></script>
+        <script src="../scripts/ui/image-zoom.js"></script>
+        <script src="../scripts/navigation/side-menu.js"></script>
+        <script src="../scripts/layout/case-study-carousel.js"></script>
     </body>
 </html>

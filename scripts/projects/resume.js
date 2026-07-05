@@ -1,11 +1,13 @@
 (() => {
-  const stars = document.querySelectorAll('.star');
+  const stars = document.querySelectorAll('.resume-timeline-marker');
   const resumeContainer = document.getElementById('resume-container');
-  const spine = document.getElementById('spine');
-  const download = document.getElementById('download');
+  const spine = document.querySelector('.resume-timeline');
+  const download = document.querySelector('.resume-download');
 
-  const defaultStar = "Assets/starwhite.png";
-  const activeStar  = "Assets/starpink.png";
+  if (!resumeContainer || !spine) return;
+
+  const defaultStar = "assets/icons/utilities/star-white.webp";
+  const activeStar  = "assets/icons/utilities/star-pink.webp";
 
   // --- helpers ---
   const clamp = (v, min, max) => Math.max(min, Math.min(v, max));
@@ -86,7 +88,7 @@
   // --- download (unchanged placeholder) ---
   if (download) {
     download.addEventListener('click', function() {
-      const fileUrl = 'Assets/SarshaNewtonResume.pdf';
+      const fileUrl = 'assets/pdfs/SarshaNewtonResume.pdf';
       const fileName = 'Sarsha Newton Resume.pdf';
       const a = document.createElement('a');
       a.href = fileUrl;

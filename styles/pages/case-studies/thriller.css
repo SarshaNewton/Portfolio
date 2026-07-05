@@ -1,7 +1,7 @@
 #thriller-intro{
     background: linear-gradient(to top, #FDEFEF, #FFFFFF);
     background-image: 
-        url('../Assets/Thriller/thrillerdesign.png'),
+        url('../../../assets/images/projects/thriller/design-thriller.webp'),
         linear-gradient(to top, #FDEFEF, #FFFFFF);
     background-repeat: no-repeat;
     background-position: top center;
@@ -53,7 +53,7 @@
 #logo{
     width: 80%;
 }
-#thriller .intro-content{
+#thriller .case-intro-content{
    padding-top: 100px;
 }
 
