@@ -5,15 +5,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Sarsha Newton | Designer</title>
         <meta name="description" content="Designing warm, out-of-this-world experiences. Portfolio of Sarsha Newton — UX/UI, prototypes, case studies.">
-        <link rel="icon" type="image/x-icon" href="assets/Logo.ico">
+        <link rel="icon" type="image/x-icon" href="assets/icons/logo.ico">
         <link rel="stylesheet" href="styles/main.css">
         <link rel="stylesheet" href="styles/pages/index.css">
         <link rel="stylesheet" href="styles/utilities/carousel.css">
-        <link rel="preload" href="fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-        <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="preload" href="styles/fonts/backso.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="styles/fonts/fjallaone-regular.woff2" as="font" type="font/woff2" crossorigin>
     </head>
 
     <body id="home">
@@ -39,8 +36,8 @@
 
             <!-- Overlay -->
             <div id="overlay">
-                <video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="assets/images/backgrounds/Nebula.webp" aria-hidden="true">
-                    <source src="assets/videos/backgrounds/nebula.webm" type="video/webm">
+                <video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="assets/images/backgrounds/nebula.webp" aria-hidden="true">
+                    <source src="assets/videos/backgrounds/nebula-2.webm" type="video/webm">
                 </video>
                 <link rel="preload" as="image" href="assets/images/backgrounds/nebula.webp">
             </div>
@@ -55,6 +52,7 @@
                 <video class="video-background" autoplay muted loop playsinline preload="auto" poster="assets/images/backgrounds/movingstars-poster.webp">
                     <source src="assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
                 </video>
+                <div class="nebula-texture"></div>/>
                 <div class="gradient"></div>
             </div>
             <link rel="preload" as="image" href="assets/images/backgrounds/movingstars-poster.webp">
@@ -75,60 +73,8 @@
                 </div>
 
                 <div id="spacer" class="stage"></div>
+                    
                 
-                <!-- Projects -->
-                <div id="projects-container">
-                    <div id="nav-sentinel" aria-hidden="true"></div>
-                    <div class="home-carousel-container">
-                        <button class="home-carousel-btn prev"><img src="assets/icons/utilities/chevron-up.svg" alt=""></button>
-                        <div class="home-carousel-track-container">
-                            <div class="home-carousel-track">
-                                <div class="home-carousel-item"><div class="home-carousel-item-inner">
-                                            <picture>
-                                                <source srcset="assets/images/projects/cover-images/oz-cover.webp" type="image/webp">
-                                                <img src="assets/images/projects/cover-images/oz-cover.webp" alt="Oz Project">
-                                            </picture>
-                                        </picture>
-                                    </a>
-                                </div></div>
-                                <div class="home-carousel-item"><div class="home-carousel-item-inner">
-                                            <picture>
-                                                <source srcset="assets/images/projects/cover-images/thriller-cover.webp" type="image/webp">
-                                                <img src="assets/images/projects/cover-images/thriller-cover.webp" alt="Thriller Project">
-                                            </picture>
-                                        </picture>
-                                    </a>
-                                </div></div>
-                                <div class="home-carousel-item"><div class="home-carousel-item-inner">
-                                            <picture>
-                                                <source srcset="assets/images/projects/cover-images/naughty-cover.webp" type="image/webp">
-                                                <img src="assets/images/projects/cover-images/naughty-cover.webp" alt="Naughty Project">
-                                            </picture>
-                                        </picture>
-                                    </a>
-                                </div></div>
-                                <div class="home-carousel-item"><div class="home-carousel-item-inner">
-                                            <picture>
-                                                <source srcset="assets/images/projects/cover-images/mini-studies-cover.webp" type="image/webp">
-                                                <img src="assets/images/projects/cover-images/mini-studies-cover.webp" alt="Mini Case Studies">
-                                            </picture>
-                                        </picture>
-                                    </a>
-                                </div></div>
-                                <div class="home-carousel-item"><div class="home-carousel-item-inner">
-                                            <picture>
-                                                <source srcset="assets/images/projects/cover-images/haufe-cover.webp" type="image/webp">
-                                                <img src="assets/images/projects/cover-images/haufe-cover.webp" alt="Haufe Project">
-                                            </picture>
-                                        </picture>
-                                    </a>
-                                </div></div>
-                                <!-- more projects here -->
-                            </div>
-                            <div class="home-carousel-dots" id="home-carousel-dots"></div> 
-                        </div>
-                        <button class="home-carousel-btn next"><img src="assets/icons/utilities/chevron-up.svg" alt=""></button>
-                    </div>
                 </div>
             </div>  
         </div>
@@ -172,6 +118,5 @@
         <script src="scripts/ui/rocket-launch-redirect.js"></script>
         <script src="scripts/navigation/main-nav.js"></script>
         <script src="scripts/projects/index.js"></script>
-        <script src="scripts/layout/carousel.js"></script>
     </body>
 </html>

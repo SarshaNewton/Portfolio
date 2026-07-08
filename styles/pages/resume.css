@@ -9,7 +9,10 @@
     margin-bottom: 0px;
     width: 100%;
 }
-
+#resume #nav{
+    opacity: 1;
+    pointer-events: auto;
+}
 .resume-download{
     position: fixed;
     top: 40px;
@@ -55,7 +58,7 @@
     left: 80px;         
     width: 0;
     border-left: 2px dashed rgba(255, 255, 255, 0.5);
-    z-index: 0;    
+    z-index: 3;    
 }
 @media (max-width: 768px) {
     .resume-timeline {
@@ -115,7 +118,7 @@
     width: 80%;
     overflow-y: auto;        
     padding-right: 50px;
-    z-index: 2;
+    z-index: 4;
     height: auto;
     padding-bottom: 50px;
     padding-left: 20px;

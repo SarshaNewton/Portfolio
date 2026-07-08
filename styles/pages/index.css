@@ -61,7 +61,7 @@
 }
 #hero-content h1{ margin-bottom: 0; }
 #hero-content h2{ font-size: 7rem; margin-top: -30px; margin-bottom: 0; }
-#hero-content p{font-size: 20px; margin-top: -20px; font-weight: 200;}
+#hero-content p{font-size: 20px; margin-top: -20px; font-weight: 300;}
 #spacer{ height: 90dvh; }
 
 #projects-container{ 
@@ -100,6 +100,14 @@
 #nav-sentinel{ height: 1px; position: absolute; top: 50%;}
 
 @media (max-width: 768px) {
+  #overlay video{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
   #projects-container { justify-content: flex-start; }
   #jump-button:hover {
     animation: none;
