@@ -59,12 +59,15 @@ section{
 #prob-solution.flex-containerd{
     margin-bottom: 0px;
 }
+#prob-solution h3{
+    margin-bottom: 10px;
+}
 .role-snapshot{
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-start;
     color: rgb(44, 44, 44);
-    gap: 20px;
+    column-gap: 20px;
 }
 
 .role-item{

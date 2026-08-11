@@ -32,6 +32,14 @@
   font-style: normal;
   font-display: swap;
 }
+
+@font-face {
+  font-family: 'Cubic';
+  src: url('../Fonts/Cubic.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 html, body {
   margin: 0;
   padding: 0;
@@ -84,6 +92,12 @@ h2{
 img{ 
     object-fit: cover; 
 }  
+.under-construction{
+    margin-top: 75px;
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+}
 a{ 
     text-decoration: none; 
     color: inherit;
@@ -773,4 +787,5 @@ picture{
     filter: blur(0px);
   }
 }
+
 
