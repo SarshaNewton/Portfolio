@@ -1,0 +1,100 @@
+.holo-card {
+  position: relative;
+  overflow: hidden;
+
+  padding: clamp(2rem, 4vw, 4rem);
+
+  color: #f8f4ff;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(72, 34, 105, 0.16),
+      rgba(17, 15, 38, 0.30) 55%,
+      rgba(24, 74, 88, 0.12)
+    );
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  border: 1px solid rgba(190, 165, 255, 0.24);
+
+  clip-path: polygon(
+    28px 0,
+    100% 0,
+    100% calc(100% - 34px),
+    calc(100% - 34px) 100%,
+    0 100%,
+    0 28px
+  );
+
+  box-shadow:
+    0 0 18px rgba(197, 111, 255, 0.10),
+    0 0 34px rgba(92, 220, 255, 0.06),
+    inset 0 0 28px rgba(180, 120, 255, 0.04);
+}
+
+.holo-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(103, 231, 255, 0.12) 0%,
+      transparent 18%,
+      transparent 78%,
+      rgba(218, 127, 255, 0.08) 100%
+    ),
+    radial-gradient(
+      circle at 0% 45%,
+      rgba(102, 230, 255, 0.12),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 100% 20%,
+      rgba(214, 116, 255, 0.08),
+      transparent 28%
+    );
+
+  pointer-events: none;
+}
+
+.holo-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 5px,
+      rgba(141, 229, 255, 0.018) 6px
+    );
+
+  pointer-events: none;
+}
+
+.holo-card-accent {
+  position: absolute;
+
+  top: 0;
+  left: 7%;
+
+  width: 30%;
+  height: 1px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(112, 235, 255, 0.95),
+    rgba(188, 172, 255, 0.65),
+    transparent
+  );
+
+  box-shadow:
+    0 0 5px rgba(115, 235, 255, 0.75),
+    0 0 12px rgba(115, 235, 255, 0.28);
+}

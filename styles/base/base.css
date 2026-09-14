@@ -27,7 +27,8 @@ h1, h2, .display{
 }
 
 h1{
-    font-size: 9rem;
+    font-size: 7rem;
+    color: var(--light-pink);
 }
 
 h2{

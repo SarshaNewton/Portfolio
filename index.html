@@ -35,16 +35,16 @@
             </video>
 
             <!-- Overlay -->
-            <div id="overlay">
+            <!-- <div id="overlay">
                 <video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="assets/images/backgrounds/nebula.webp" aria-hidden="true">
                     <source src="assets/videos/backgrounds/nebula-2.webm" type="video/webm">
                 </video>
                 <link rel="preload" as="image" href="assets/images/backgrounds/nebula.webp">
-            </div>
+            </div> -->
 
             <!-- Jump to Bottom -->
             <div id="menu">
-                <button id="jump-button">Jump to Projects!</button>
+                <button id="jump-button" class="glass-button">Jump to Projects!</button>
             </div>
 
             <!-- Background -->
@@ -64,11 +64,16 @@
 
                 <!-- Hero -->
                 <div id="hero-content" class="stage">
-                    <h1 class="light-pink">SARSHA</h1>
-                    <h2 class="pink"><span class="backso weight-200">&lt;</span>NEWTON<span class="backso weight-200">&gt;</span></h2>
-                    <p>Designing <i>out of this world</i> experiences</p>
-                    <div class="lottie-wrapper">
-                        <lottie-player class="scroll-prompt" src="assets/lottie/utility/scrollwitharrow.json" background="transparent" speed="1" loop autoplay alt="Scroll Prompt"></lottie-player>
+                    <div id="hero-text">
+                        <h1 class="light-pink">SARSHA NEWTON</h1>
+                        <p>Designing <i>out of this world</i> experiences</p>
+                    </div>
+                    
+                    <div id="hero-photo" class="absolute bottom">
+                        <div class="lottie-wrapper">
+                            <lottie-player class="scroll-prompt" src="assets/lottie/utility/scrollwitharrow.json" background="transparent" speed="1" loop autoplay alt="Scroll Prompt"></lottie-player>
+                        </div>
+                        <img src="assets/images/backgrounds/earth-purple-cropped.webp" alt="Chevron Icon" />
                     </div>
                 </div>
 
@@ -76,50 +81,63 @@
                     <div id="projects-container">
                         <div id="nav-sentinel" aria-hidden="true"></div>
                         <div id="featured-projects">
+                            <p>Featured Projects</p>
                             <div class="project-page" id="project-1">
                                 <div class="project-page-mockup">
                                     <img src="assets/images/projects/oz/utilities/mockup-oz.webp" alt="Project 1">
+                                    <div class="holo-target">
+                                        <div class="ring ring-1"></div>
+                                        <div class="ring ring-2"></div>
+                                        <div class="ring ring-3"></div>
+
+                                        <div class="crosshair crosshair-x"></div>
+                                        <div class="crosshair crosshair-y"></div>
+
+                                        <div class="target-core"></div>
+                                    </div>  
                                 </div>
-                                <div class="project-page-content">
-                                    <h3>Project 1</h3>
-                                    <p>Description of Project 1.</p>
+                                <div class="project-page-text holo-card ">
+                                    <div class="holo-card-accent"></div>
+                                        <h2>Oz</h2>
+                                        <p>OZ is an accessibility-first navigation app. Users can scan a boarding pass or enter a flight/gate to get an AR “Yellow Brick Road” or map route with oversized, high-contrast controls.</p>
+                                        <button class="glass-button" onclick="window.location.href='projects/oz.html'">Launch OZ</button> 
                                 </div>
+                            </div>
                         </div>
                     </div>
-                
                 </div>
             </div>  
         </div>
 
         <div id="nav">
-                <a href="index.html#projects-container">
-                    <div class="nav-item-active ">
-                        <div class="lottie-wrapper">
-                            <lottie-player src="assets/lottie/navigation/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                        </div>
-                        <p>Projects</p>
-                        <img class="chevron" src="assets/icons/utilities/chevron-up.svg" alt="Chevron Icon" />
+            <a href="index.html#projects-container">
+                <div class="nav-item-active ">
+                    <div class="lottie-wrapper">
+                        <lottie-player src="assets/lottie/navigation/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
                     </div>
-                </a>
+                    <p>Projects</p>
+                    <img class="chevron" src="assets/icons/utilities/chevron-up.svg" alt="Chevron Icon" />
+                </div>
+            </a>
 
-                <a href="about.html">
-                    <div class="nav-item">
-                        <div class="lottie-wrapper hidden">
-                            <lottie-player src="assets/lottie/navigation/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                        </div>
-                        <p>About</p>
+            <a href="about.html">
+                <div class="nav-item">
+                    <div class="lottie-wrapper hidden">
+                        <lottie-player src="assets/lottie/navigation/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
                     </div>
-                </a>
+                    <p>About</p>
+                </div>
+            </a>
 
-                <a href="resume.html">
-                    <div class="nav-item">
-                        <div class="lottie-wrapper hidden">
-                            <lottie-player src="assets/lottie/navigation/briefcase.json" background="transparent" speed="1" style="width: 30px; height: 50px;" loop autoplay></lottie-player>
-                        </div>
-                        <p>Resume</p>
+            <a href="resume.html">
+                <div class="nav-item">
+                    <div class="lottie-wrapper hidden">
+                        <lottie-player src="assets/lottie/navigation/briefcase.json" background="transparent" speed="1" style="width: 30px; height: 50px;" loop autoplay></lottie-player>
                     </div>
-                </a>
-            </div>
+                    <p>Resume</p>
+                </div>
+            </a>
+        </div>
         
         <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
         <script src="scripts/navigation/jump-to-projects.js"></script>

@@ -1,6 +1,8 @@
 /* ========================================================================== 
                                 GLOBAL UTILITIES
    ========================================================================== */    
+
+
 .nebula-texture{
   object-fit: cover;
   position: absolute;
@@ -65,6 +67,12 @@
     backface-visibility: hidden;
     will-change: transform;
 } 
+.absolute{
+    position: absolute;
+}
+.bottom{
+    bottom: 0;
+}
 .bolded{
     font-weight: 800;
 }
@@ -225,7 +233,7 @@
 .very-light-pink{color: #fff5fb;}
 .pink{color: #FF71C5;}
 .light-pink{color: #ffe9f6;}
-.lottie-wrapper{ display: flex; justify-content: center; }
+.lottie-wrapper{ display: flex; justify-content: center; position: relative;}
 
 /* Stages */
 .stage{ opacity: 1; position: relative; transition: opacity .5s var(--ease-out); will-change: opacity, transform; contain: layout paint; }

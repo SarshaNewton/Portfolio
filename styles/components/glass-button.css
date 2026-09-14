@@ -1,0 +1,87 @@
+.glass-button {
+    color: #ffffff;
+
+    padding: 15px 24px;
+
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.22);
+
+    box-shadow:
+    0 8px 24px rgba(0,0,0,0.15),
+    inset 0 1px 0 rgba(255,255,255,0.5),
+    inset 0 -1px 0 rgba(255,255,255,0.12);
+
+    opacity: 0.95;
+
+    transition:
+        transform .3s var(--ease-out),
+        box-shadow .3s var(--ease-out),
+        opacity .3s var(--ease-out);
+
+    animation: pulse 4s ease-in-out infinite both;
+
+        backdrop-filter: blur(1px) saturate(180%);
+  -webkit-backdrop-filter: blur(1px) saturate(180%);
+
+    transform-origin: center;
+    backface-visibility: hidden;
+    will-change: transform, box-shadow;
+    overflow: hidden;
+
+    position: relative;
+}
+.glass-button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    border-radius: inherit;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.35),
+            transparent 35%,
+            transparent 70%,
+            rgba(255,255,255,0.10)
+        );
+
+    animation: glassPulse 4s ease-in-out infinite;
+    pointer-events: none;
+}
+.glass-button:hover {
+    opacity: 1;
+    animation: jitter 0.22s linear infinite both;
+}
+
+/* --- Keyframes --- */
+/* Gentle breathe + soft glow */
+@keyframes pulse {
+  0%   { transform: scale(1);    /*box-shadow: 0 0 0 rgba(235,0,141,0)*/; }
+  50%  { transform: scale(1.08); /*box-shadow: 0 0 18px rgba(255, 255, 255, 0.099)*/; }
+  100% { transform: scale(1);    /*box-shadow: 0 0 0 rgba(235,0,141,0)*/; }
+}
+
+/* Quick micro-jitter (tiny translations) */
+@keyframes jitter {
+  0%   { transform: translate(0,0)        scale(1.02); }
+  25%  { transform: translate(0.6px,-0.6px) scale(1.02); }
+  50%  { transform: translate(-0.6px,0.6px) scale(1.02); }
+  75%  { transform: translate(0.6px,0.6px)  scale(1.02); }
+  100% { transform: translate(0,0)        scale(1.02); }
+}
+
+/* No hover animation on mobile */
+@media (max-width: 768px) {
+  .glass-button:hover {
+    animation: none;
+  }
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .glass-button {
+    animation: none;
+    transition: opacity .2s ease;
+  }
+}

@@ -46,6 +46,9 @@
     /* Sticky stages */
     #intro { height: 160dvh; min-height: 160vh; position: relative; }
 
+  /* ==========================================================================
+                              HERO CONTENT
+  ========================================================================== */
 #hero-content{
   overflow-x: hidden;
   position: sticky;
@@ -56,14 +59,24 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  /* justify-content: center; */
   text-align: center;
 }
+#hero-content{display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;}
 #hero-content h1{ margin-bottom: 0; }
 #hero-content h2{ font-size: 7rem; margin-top: -30px; margin-bottom: 0; }
-#hero-content p{font-size: 20px; margin-top: -20px; font-weight: 300;}
+#hero-content p{font-size: 18px; margin-top: -20px; font-weight: 300;}
+#hero-text{ margin-bottom: 270px; z-index: 2; }
+#hero-photo{ position: absolute; bottom: 0; width: 100%; height: auto; z-index: 1; padding-bottom: 0; }
+#hero-photo img{ width: 100%; object-fit: cover; object-position: 50% calc(100% + 100px); padding-bottom: 0; position:absolute; bottom:0; left:0; }
+.lottie-wrapper{ z-index: 2; }
+
+
 #spacer{ height: 90dvh; }
 
+/* ==========================================================================
+                                Projects
+   ========================================================================== */
 #projects-container{ 
 	position: relative; 
 	width: 100%; 
@@ -73,13 +86,39 @@
   justify-content: center; 
 	height: 100dvh;
   min-height: 100vh;
-	}
-.home-carousel-container {
-  opacity: 0.3;
-  transition: opacity 9s var(--ease-out);
 }
-.home-carousel-container.visible {
-  opacity: 1;
+
+.project-page{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.project-page-mockup{
+  width: 60%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-page-mockup img{
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.project-page-text{
+  width: 40%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 40px;
 }
 
 #page-prompt {
@@ -101,99 +140,16 @@
 
 @media (max-width: 768px) {
   #overlay video{
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-  #projects-container { justify-content: flex-start; }
-  #jump-button:hover {
-    animation: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
   }
+  #projects-container { justify-content: flex-start; }
   #hero-content h2{ font-size: 5rem; margin-top: -20px; }
   #hero-content p{font-size: 16px; margin-top: -10px;}
   h1{font-size: 6rem;}
 }
 
-#jump-button {
-    color: #ffffff;
-
-    padding: 15px 24px;
-
-    border-radius: 999px;
-    border: 1px solid rgba(255,255,255,0.22);
-
-    box-shadow:
-    0 8px 24px rgba(0,0,0,0.15),
-    inset 0 1px 0 rgba(255,255,255,0.5),
-    inset 0 -1px 0 rgba(255,255,255,0.12);
-
-    opacity: 0.95;
-
-    transition:
-        transform .3s var(--ease-out),
-        box-shadow .3s var(--ease-out),
-        opacity .3s var(--ease-out);
-
-    animation: pulse 4s ease-in-out infinite both;
-
-        backdrop-filter: blur(1px) saturate(180%);
-  -webkit-backdrop-filter: blur(1px) saturate(180%);
-
-    transform-origin: center;
-    backface-visibility: hidden;
-    will-change: transform, box-shadow;
-    overflow: hidden;
-
-    position: relative;
-}
-#jump-button::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    border-radius: inherit;
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(255,255,255,0.35),
-            transparent 35%,
-            transparent 70%,
-            rgba(255,255,255,0.10)
-        );
-
-    animation: glassPulse 4s ease-in-out infinite;
-    pointer-events: none;
-}
-    #jump-button:hover {
-    opacity: 1;
-    animation: jitter 0.22s linear infinite both;
-}
-
-/* --- Keyframes --- */
-/* Gentle breathe + soft glow */
-@keyframes pulse {
-  0%   { transform: scale(1);    /*box-shadow: 0 0 0 rgba(235,0,141,0)*/; }
-  50%  { transform: scale(1.08); /*box-shadow: 0 0 18px rgba(255, 255, 255, 0.099)*/; }
-  100% { transform: scale(1);    /*box-shadow: 0 0 0 rgba(235,0,141,0)*/; }
-}
-
-/* Quick micro-jitter (tiny translations) */
-@keyframes jitter {
-  0%   { transform: translate(0,0)        scale(1.02); }
-  25%  { transform: translate(0.6px,-0.6px) scale(1.02); }
-  50%  { transform: translate(-0.6px,0.6px) scale(1.02); }
-  75%  { transform: translate(0.6px,0.6px)  scale(1.02); }
-  100% { transform: translate(0,0)        scale(1.02); }
-}
-
-/* Accessibility: respect reduced motion */
-@media (prefers-reduced-motion: reduce) {
-  #jump-button {
-    animation: none;
-    transition: opacity .2s ease;
-  }
-}
