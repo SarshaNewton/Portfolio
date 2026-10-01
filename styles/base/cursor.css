@@ -1,0 +1,174 @@
+/* ==========================================================================
+   Custom Cursor
+   ========================================================================== */
+
+.custom-cursor {
+    --cursor-color: #fff;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 42px;
+    height: 42px;
+
+    pointer-events: none;
+    z-index: 99999;
+
+    color: var(--cursor-color);
+
+    transform: translate(-50%, -50%);
+}
+
+/* center circle */
+.custom-cursor::before {
+    content: "";
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    width: 12px;
+    height: 12px;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+    background: currentColor;
+
+    box-shadow:
+        0 0 0 5px color-mix(
+            in srgb,
+            currentColor 25%,
+            transparent
+        );
+
+    z-index: 2;
+}
+
+/* horizontal + vertical cross */
+.custom-cursor span,
+.custom-cursor span::before {
+    
+    content: "";
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    background: currentColor;
+
+    transform: translate(-50%, -50%);
+}
+
+/* horizontal line */
+.custom-cursor span {
+    background: color-mix(
+        in srgb,
+        currentColor 55%,
+        transparent
+    );
+    
+    width: 36px;
+    height: 1px;
+}
+
+/* vertical line */
+.custom-cursor span::before {
+    background: color-mix(
+        in srgb,
+        currentColor 55%,
+        transparent
+    );
+
+    width: 1px;
+    height: 36px;
+}
+
+/* rotate entire cross into X */
+.custom-cursor.select span {
+    transform:
+        translate(-50%, -50%)
+        rotate(45deg);
+
+    transition: transform 0.2s ease;
+}
+
+/* black cursor over light sections */
+.custom-cursor.dark {
+    --cursor-color: #111;
+}
+
+
+
+/* ==========================================================================
+   Select / Hover State
+   Turns the vertical line horizontal
+   ========================================================================== */
+
+.custom-cursor.select::after {
+    width: 42px;
+    height: 2px;
+}
+
+
+/* ==========================================================================
+   Light Background State
+   Makes the cursor black
+   ========================================================================== */
+
+.custom-cursor.dark {
+    --cursor-color: #111111;
+}
+
+
+/* ==========================================================================
+   Optional Press State
+   ========================================================================== */
+
+.custom-cursor.clicking::before {
+    width: 10px;
+    height: 10px;
+}
+
+.custom-cursor.clicking::after {
+    opacity: 0.7;
+}
+
+
+/* ==========================================================================
+   Hide Default Cursor
+   ========================================================================== */
+
+body,
+a,
+button,
+input,
+textarea,
+select,
+[role="button"],
+[data-select] {
+    cursor: none;
+}
+
+
+/* ==========================================================================
+   Disable Custom Cursor on Touch Devices
+   ========================================================================== */
+
+@media (hover: none), (pointer: coarse) {
+    .custom-cursor {
+        display: none;
+    }
+
+    body,
+    a,
+    button,
+    input,
+    textarea,
+    select,
+    [role="button"],
+    [data-select] {
+        cursor: auto;
+    }
+}

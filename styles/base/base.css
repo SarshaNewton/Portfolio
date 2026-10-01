@@ -14,15 +14,14 @@ html, body {
 
 body{
     position: relative;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-weight: 300;
     color: #ffffff;
     overflow-x: hidden;
-    cursor: url('../../assets/icons/cursor/cursor.webp') 8 8, auto;
 }
 
 h1, h2, .display{
-    font-family: 'Fjalla One', sans-serif;
+    font-family: 'Syne', sans-serif;
     font-weight: 600;
 }
 
@@ -32,7 +31,8 @@ h1{
 }
 
 h2{
-    font-size: 3rem;
+    font-size: 4rem;
+    margin: 10px 0;
 }
 @media (max-width: 768px) {
     h2{
@@ -58,7 +58,7 @@ button{
     text-decoration: none;
     background-color: transparent;
     border: none;
-    font-family: inherit;
+    font-family: 'Space Grotesk', sans-serif;
 }
 
 a, button {

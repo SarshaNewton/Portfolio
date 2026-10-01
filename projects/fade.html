@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>FADE Case Study </title>
+        <meta name="description" content="A deep dive into FADE, an AI enhanced email client focused on usability and accessibility.">
+        <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
+        <link rel="stylesheet" href="Styles/main.css">
+        <link rel="stylesheet" href="Styles/casestudies.css">
+        <link rel="stylesheet" href="Styles/fade.css">
+        <link rel="stylesheet" href="Styles/casestudy-carousel.css">
+        <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">       
+        <link rel="stylesheet" href="Styles/devices.min.css" type="text/css">
+    </head>
+    </head>
+    <body id="fade" class="case-study">
+        <canvas id="starCanvas"
+            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
+        </canvas>
+        
+        <!-- Fullscreen rocket video overlay -->
+        <video id="rocketVideo"
+            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
+            playsinline
+            muted>
+            <!-- Main (transparent) -->
+            <source src="Assets/rocketlaunch.webm" type="video/webm">
+            <!-- Fallback (Safari, no alpha) -->
+            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
+        </video>
+
+        <!-- Go Back -->
+        <div id="menu">
+            <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
+                <picture>
+                    <source srcset="Assets/Avatar.webp" type="image/webp">
+                    <source srcset="Assets/Avatar.png" type="image/png">
+                    <img src="Assets/Avatar.png" alt="Open menu"/>
+                </picture>
+            </button>
+        </div>
+
+         <aside id="side-nav" hidden role="dialog" aria-modal="true" aria-labelledby="menu-button">
+            <div class="click-collector" hidden></div>
+            <div id="side-nav-panel">
+                <div id="close-menu" hidden>
+                    <button id="close-button" aria-label="Close menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#ffffff" width="28" height="28" class="size-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+                <div id="panel-inner">
+                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                </div>
+                <!-- Background inside panel -->
+                <div >
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.png">
+                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    </video>
+                    <div class="gradient"></div>
+                </div>
+            </div>
+        </aside>
+
+        <div id="slide-container">
+            <div class="click-collector" hidden></div>
+            
+            <div class="intro" id="fade-intro">
+                <div class="intro-content">
+                    <div class="gradient fade-aura"></div>
+                    <picture>
+                        <source srcset="Assets/Fade/fade-logo.webp" type="image/webp">
+                        <source srcset="Assets/Fade/fade-logo.png" type="image/png">
+                        <img src="Assets/Fade/fade-logo.png" alt="Fade logo"/>
+                    </picture>
+                    <p id="intro-description">A Secure AI-Enhanced Email Client</p>
+                    <div class ="role-snapshot">
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0M12 12.75h.008v.008H12v-.008Z" />
+                            </svg>
+                            <p>UVT Bachelor Thesis</p>  
+                        </div>
+                        <!-- <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                            </svg>
+                            <p>2 Weeks</p>  
+                        </div> -->
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+                            </svg>
+                            <p>2025 - 2026</p>  
+                        </div>
+                        <div class = "role-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                            </svg>
+                            <p>UX | Developer</p>  
+                        </div> 
+                    </div>
+                </div>
+                <div>
+                    <picture>
+                        <source srcset="Assets/Fade/fade-mockup.webp" type="image/webp">
+                        <source srcset="Assets/Fade/fade-mockup.png" type="image/png">
+                        <img class="mockup" src="Assets/Fade/fade-mockup.png" alt="FADE mockup"/>
+                    </picture>
+                </div>
+            </div>
+
+            <div class="content-container">
+                <div id="prob-solution" class = "flex-containerd">
+                    <div class="flex-item">
+                        <h3>The Problem</h3>
+                        <p>Non-technical users struggle to identify increasingly dangerous security threats. The barrage of daily emails results in information overload.</p>
+                    </div>
+                    <div class="flex-item">
+                        <h3>The Solution</h3>
+                        <p>FADE combines AI-assisted email management with layered security analysis, surfacing clear, actionable insights without requiring users to understand the technical details behind them.</p>
+                    </div>
+                </div>
+
+                <div class="heading" id="content-intro">
+                    <h3>INTRODUCING <br/> FADE</h3>
+                </div>
+
+                <!-- The Solution-->
+                <section id="the-solution">
+                    <div class="content">     
+                        <div class="flex-container right">
+                            <div class="flex-item">
+                                <picture>
+                                    <source srcset="Assets/Thriller/thrillersign.webp">
+                                    <source srcset="Assets/Thriller/thrillersign.png">
+                                    <img class="rounded" src="Assets/Thriller/thrillersign.png" alt="Thriller's Sign"/>
+                                </picture>
+                            </div>
+                            <div class="flex-item">
+                                <h3>Let's Get Started</h3>
+                                <p>A streamlined onboarding flow gets users from sign-in to inbox with as little friction as possible.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex-container">
+                            <div class="flex-item">
+                                <h3>Classic when you want it. Fade when you need it.</h3>
+                                <p>Instead of forcing AI into every interaction, I separated the experience into two modes. Classic Mode retains the familiar email experience, while Fade Mode adds AI-generated context including summaries, intent, urgency and suggested actions.</p>
+                                    <span class="note">
+                                        <picture>
+                                            <source srcset="Assets/Thriller/thrillerinfo.webp">
+                                            <source srcset="Assets/Thriller/thrillerinfo.png">
+                                            <img class="note-icon" src="Assets/Thriller/thrillerinfo.png" alt="Note">
+                                        </picture>
+                                        <span class="note-text">Preliminary research revealed that users want AI, but want to be in control of when and how it's used.</span>
+                                    </span>
+                            </div>
+                            <div class="flex-item">
+                                <picture>
+                                    <source srcset="Assets/Thriller/herosection.webp">
+                                    <source srcset="Assets/Thriller/herosection.png">
+                                    <img class="zoomable" src="Assets/Thriller/herosection.png" alt="Hero Section"/>
+                                </picture>
+                            </div>
+                        </div>
+
+                        <div class="flex-container right">
+                            <div class="flex-item">
+                                <picture>
+                                    <source srcset="Assets/Thriller/thrillersign.webp">
+                                    <source srcset="Assets/Thriller/thrillersign.png">
+                                    <img class="rounded" src="Assets/Thriller/thrillersign.png" alt="Thriller's Sign"/>
+                                </picture>
+                            </div>
+                            <div class="flex-item">
+                                <h3>Quick! What's Important?</h3>
+                                <p>Fade Mode analyzes messages and surfaces key information including the email’s summary, intent, urgency, tone and suggested actions. This gives users a quick overview of what a message is about and what may require their attention before they spend time reading it in full.</p>
+                            </div>
+                        </div>
+
+                        <div class="paragraph">
+                            <h3>Security Made Easy</h3>
+                            <p>Simply identifying a risky email was not enough. The interface also needed to explain why the message was suspicious and what the user should do next. I focused the security experience on clear explanations, actionable guidance and clear iconography rather than relying only on technical terminology or generic warning states.</p>
+                            <div class="flex-container bottom-margin-20">
+                                <div class="flex-item">
+                                    <picture>
+                                        <source srcset="Assets/Thriller/apartmentselect.webp">
+                                        <source srcset="Assets/Thriller/apartmentselect.png">
+                                        <img class="zoomable" src="Assets/Thriller/apartmentselect.png" alt="Apartment Select Page"/>
+                                    </picture>
+                                </div>
+                                <div class="flex-item">
+                                    <picture>
+                                        <source srcset="Assets/Thriller/apartmentselecthover.webp">
+                                        <source srcset="Assets/Thriller/apartmentselecthover.png">
+                                        <img class="zoomable" src="Assets/Thriller/apartmentselecthover.png" alt="Apartment Select Hover"/>
+                                    </picture>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-container right">
+                            <div class="flex-item">
+                                <picture>
+                                    <source srcset="Assets/Thriller/contactus.webp">
+                                    <source srcset="Assets/Thriller/contactus.png">
+                                    <img class="zoomable" src="Assets/Thriller/contactus.png" alt="Contact Us Page"/>
+                                </picture> 
+                            </div>
+                            <div class="flex-item">
+                                <h3>More Emails, No Problems</h3>
+                                <p>Keep multiple email accounts organized with custom icons and colours that make each inbox easy to spot.</p>
+                                <span class="note">
+                                    <picture>
+                                        <source srcset="Assets/Thriller/thrillerinfo.webp">
+                                        <source srcset="Assets/Thriller/thrillerinfo.png">
+                                        <img class="note-icon" src="Assets/Thriller/thrillerinfo.png" alt="Note">
+                                    </picture>
+                                    <span class="note-text">Preliminary research indicated that all participants managed at least 2 email accounts, showcasing the need for a solution that can handle multiple inboxes.</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="flex-container">
+                            <div class="flex-item">
+                                <h3>Check Your Info</h3>
+                                <p>A simple tenant hub for updates today, designed to scale tomorrow.</p>
+                                <span class="note">
+                                    <picture>
+                                        <source srcset="Assets/Thriller/thrillerinfo.webp">
+                                        <source srcset="Assets/Thriller/thrillerinfo.png">
+                                        <img class="note-icon" src="Assets/Thriller/thrillerinfo.png" alt="Note">
+                                    </picture>
+                                    <span class="note-text">Designed with room to grow: lease docs, profile, and community features can fit naturally into the nav.</span>
+                                </span>
+                            </div>
+                            <div class="flex-item">
+                                 <picture>
+                                    <source srcset="Assets/Thriller/tenantdashboard.webp">
+                                    <source srcset="Assets/Thriller/tenantdashboard.png">
+                                    <img class="zoomable" src="Assets/Thriller/tenantdashboard.png" alt="Tenant Dashboard"/>
+                                </picture>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="the-process">
+                    <div class="heading" id="process">
+                        <h3>THE PROCESS: <br/><span>Research, Definition, Ideation</span></h3>
+                    </div>
+
+                    <div class="content">
+                        <div class="tools-container">
+                            <p>Tools Used</p>
+                            <div class="tools-used">
+                                <div class="tool-item">
+                                    <div class="tool-icon"><img src="Assets/Oz/ozpennpaper.png" alt="Pen and Paper"></div>
+                                    <p>Pen and Paper</p>
+                                    <span class="tooltip">Nothing beats good ole pen n'paper. Used in both the hackathon and redesign for quick iteration</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon"><img id="excalidraw" src="Assets/Oz/ozexcalidraw.png" alt="Excalidraw Icon"/></div>
+                                    <p>Excalidraw</p>
+                                    <span class="tooltip">Used in the redesign to transform paper wireframes into clear, easy-to-read digital wireframes.</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon"><img src="Assets/Oz/ozfigma.png" alt="Figma Icon"/></div>
+                                    <p>Figma</p>
+                                    <span class="tooltip">Used in both design processes for creating high-fidelity prototypes and user testing</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon"><img src="Assets/Oz/ozreact.png" alt="React Icon"/></div>
+                                    <p>Laravel</p>
+                                    <span class="tooltip">Used in hackathon to build a dynamic and responsive user interface</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="paragraph">
+                            <h4>I Built Everything!</h4>
+                            <p>Built at <strong>HackUPC (48h)</strong> by a 4-person team. I led Information Architecture, Interaction, Visual System, and the React UI. My teammates handled scanning, AR mapping, and backend. The 2025 pass adds deeper research and accessibility rigor.</p>
+                            <ul>
+                                <li><p><strong>Research:</strong> Brainstormed needs, then did secondary research on accessibility standards and first-person accounts.</p></li>
+                                <li><p><strong>Personas & Wireframes:</strong> Created personas to focus decisions and iterated low-fi → high-fi.</p></li>
+                                <li><p><strong>Prototyping:</strong> High-fidelity flows in Figma; iterated based on informal user feedback.</p></li>
+                                <li><p><strong>Implementation:</strong> Built the UI in React for responsiveness and speed.</p></li>
+                            </ul>
+                        </div>
+                </section>
+            </div>
+        </div> 
+
+        <div id="zoomed" class="zoom-overlay" role="dialog" aria-modal="true">
+            <img id="zoomed-image" src="" alt=""/>
+        </div>
+
+        <script src="Scripts/cosmic.js"></script>
+        <script src="Scripts/rocketlaunch.js"></script>
+        <script src="Scripts/zoom.js"></script>
+        <script src="Scripts/side-menu.js"></script>
+        <script src="Scripts/casestudy-carousel.js"></script>
+    </body>
+</html>

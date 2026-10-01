@@ -1,6 +1,6 @@
 .glass-button {
     color: #ffffff;
-
+    width: fit-content;
     padding: 15px 24px;
 
     border-radius: 999px;
