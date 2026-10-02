@@ -12,9 +12,11 @@
 
     z-index: 9999;
 
-    opacity: 0;
-    pointer-events: none;
     transition: opacity 0.3s ease;
+}
+#nav.is-hidden {
+    display: none;
+    pointer-events: none;
 }
 #nav-logo, #nav-menu {
     display: flex;
@@ -89,57 +91,6 @@
     position: absolute;
     right: 30px;
     width: 30px;
-}
-
-.nav-popover {
-  position: fixed;
-  z-index: 99999;
-  width: 100dvh;
-  border-radius: 16px;
-  padding: 8px;
-  display: none;
-}
-.nav-popover.open { display: grid; gap: 6px; }
-
-.nav-popover a {
-  display: flex; align-items: center; justify-content: center;
-  gap: 10px; text-decoration: none; color: #000;
-  font-weight: 500;
-  padding: 10px 12px; border-radius: 10px;
-  font-size: 20px;
-}
-.nav-popover a:hover { background: rgba(255,255,255,.06); }
-
-.nav-surface {
-    position: fixed;
-    left: 0;                
-    right: 0;
-    bottom: 0;
-    width: 100%;
-    height: 0; /* set via JS */
-
-    background: rgba(255, 255, 255, 0.045);
-
-    backdrop-filter: blur(46px) saturate(150%);
-    -webkit-backdrop-filter: blur(46px) saturate(150%);
-
-    border-top-left-radius: 18px;
-    border-top-right-radius: 18px;
-
-    border-top: 1px solid rgba(255, 255, 255, 0.10);
-
-    box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.15);
-
-    pointer-events: none;       
-    z-index: 9998;              
-    transition: height .28s var(--ease-out, ease);
-}
-.compact-open {
-    background: transparent !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-    box-shadow: none !important;
 }
 
 
@@ -229,7 +180,7 @@
 }   
 
 @media (max-width: 425px) {
-    .nav-popover.open .nav-item .hidden{
+    .nav-item .hidden{
         display: flex !important;
     }
     #nav.is-compact {

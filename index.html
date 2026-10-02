@@ -1,243 +1,631 @@
 <!DOCTYPE html>
+
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Sarsha Newton | Designer</title>
-        <meta name="description" content="Designing warm, out-of-this-world experiences. Portfolio of Sarsha Newton — UX/UI, prototypes, case studies.">
-        <link rel="icon" type="image/x-icon" href="assets/icons/logo.ico">
-        <link rel="stylesheet" href="styles/main.css">
-        <link rel="stylesheet" href="styles/pages/index.css">
-    </head>
 
-    <body id="home">
-        <canvas id="starCanvas"
-            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
-        </canvas>
+<head>
+    <meta charset="UTF-8">
 
-        
-        <div id="page-prompt" class="lottie-wrapper">
-              <lottie-player class="scroll-prompt" src="assets/lottie/utility/scrollwitharrow.json" background="transparent" speed="1" loop autoplay alt="Scroll Prompt"></lottie-player>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Sarsha Newton | Designer</title>
+
+    <meta
+        name="description"
+        content="Designing warm, out-of-this-world experiences. Portfolio of Sarsha Newton — UX/UI, prototypes, case studies."
+    >
+
+    <link
+        rel="icon"
+        type="image/x-icon"
+        href="assets/icons/logo.ico"
+    >
+
+    <link
+        rel="stylesheet"
+        href="styles/main.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="styles/pages/index.css"
+    >
+</head>
+
+
+<body id="home">
+
+    <!-- =========================================================
+         PAGE SCROLL PROMPT
+         ========================================================= -->
+
+    <div
+        id="page-prompt"
+        class="lottie-wrapper"
+    >
+        <lottie-player
+            class="scroll-prompt"
+            src="assets/lottie/utility/scrollwitharrow.json"
+            background="transparent"
+            speed="1"
+            loop
+            autoplay
+            alt="Scroll Prompt"
+        ></lottie-player>
+    </div>
+
+
+    <!-- =========================================================
+         PAGE WRAPPER
+         ========================================================= -->
+
+    <div id="parent">
+        <!-- =====================================================
+             ROCKET VIDEO
+             ===================================================== -->
+
+        <video
+            id="rocketVideo"
+            style="
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                z-index: 99999;
+                background: transparent;
+            "
+            playsinline
+            muted
+        >
+            <source
+                src="assets/videos/backgrounds/rocketlaunch.webm"
+                type="video/webm"
+            >
+        </video>
+
+
+        <!-- =====================================================
+             JUMP TO PROJECTS
+             ===================================================== -->
+
+        <div id="menu">
+            <button id="jump-button" class="glass-button">
+                Jump to All Projects!
+            </button>
         </div>
-       
-        <div id="parent">
-            <!-- Fullscreen rocket video overlay -->
-            <video id="rocketVideo"
-                style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
+
+
+        <!-- =====================================================
+             BACKGROUND
+             ===================================================== -->
+
+        <div id="background">
+
+            <video
+                class="video-background"
+                autoplay
+                muted
+                loop
                 playsinline
-                muted>
-                <!-- Main (transparent) -->
-                <source src="assets/videos/backgrounds/rocketlaunch.webm" type="video/webm">
-                <!-- Fallback (Safari, no alpha) -->
+                preload="auto"
+                poster="assets/images/backgrounds/movingstars-poster.webp"
+            >
+                <source
+                    src="assets/videos/backgrounds/movingstars.mp4"
+                    type="video/mp4"
+                >
             </video>
 
-            <!-- Jump to Bottom -->
-            <div id="menu">
-                <button id="jump-button" class="glass-button">Jump to All Projects!</button>
-            </div>
 
-            <!-- Background -->
-            <div id="background">
-                <video class="video-background" autoplay muted loop playsinline preload="auto" poster="assets/images/backgrounds/movingstars-poster.webp">
-                    <source src="assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
-                </video>
-                <div class="nebula-texture"></div>/>
-                <div class="gradient"></div>
-            </div>
-            <link rel="preload" as="image" href="assets/images/backgrounds/movingstars-poster.webp">
+            <div class="nebula-texture"></div>
 
-            <!-- Scroll container -->
-            <div id="scroll-container">
+            <div class="gradient"></div>
 
-                <!-- Hero -->
-                <div id="hero-scroll-zone">
-                    <div id="hero-content">
-                        <div id="hero-text">
-                            <h1 class="light-pink">SARSHA NEWTON</h1>
-                            <p>Crafting <i>out of this world</i> experiences</p>
-                        </div>
-                        
-                        <div id="hero-photo" class="absolute bottom">
-                            <img src="assets/images/backgrounds/earth-purple-cropped.webp" aria-hidden="true" />
-                        </div>
-                        <!-- <div class="lottie-wrapper">
-                                <lottie-player class="scroll-prompt" src="assets/lottie/utility/scrollwitharrow.json" background="transparent" speed="1" loop autoplay alt="Scroll Prompt"></lottie-player>
-                            </div> -->
+        </div>
+
+
+        <link
+            rel="preload"
+            as="image"
+            href="assets/images/backgrounds/movingstars-poster.webp"
+        >
+
+
+        <!-- =====================================================
+             SCROLL CONTENT
+             ===================================================== -->
+
+        <div id="scroll-container">
+
+
+            <!-- =================================================
+                 HERO
+                 ================================================= -->
+
+            <div id="hero-scroll-zone">
+
+                <div id="hero-content">
+
+                    <div id="hero-text">
+
+                        <h1 class="light-pink">
+                            SARSHA NEWTON
+                        </h1>
+
+                        <p>
+                            Crafting
+                            <i>out of this world</i>
+                            experiences
+                        </p>
+
                     </div>
+
+
+                    <div
+                        id="hero-photo"
+                        class="absolute bottom"
+                    >
+
+                        <img
+                            src="assets/images/backgrounds/earth-purple-cropped.webp"
+                            aria-hidden="true"
+                            alt=""
+                        >
+
+                    </div>
+
                 </div>
-                
-                
-                <div id="projects-container">
-                    <div id="nav-sentinel" aria-hidden="true"></div>
-                    
-                    <div id="featured-scroll-zone"> 
-                        <div id="featured-sticky">
-                            <div id="featured-projects">
-                                <div class="project-page" id="project-1">
-                                    <div class="project-page-mockup">
-                                        <img src="assets/images/projects/fade/utilities/mockup-fade.webp" alt="Project 1">
-                                        <div class="holo-target">
-                                            <div class="ring ring-1"></div>
-                                            <div class="ring ring-2"></div>
-                                            <div class="ring ring-3"></div>
 
-                                            <div class="crosshair crosshair-x"></div>
-                                            <div class="crosshair crosshair-y"></div>
+            </div>
 
-                                            <div class="target-core"></div>
-                                        </div>  
-                                    </div>
-                                    <div class="project-page-text">
-                                        <!-- <div class="holo-card-accent"></div> -->
-                                        <div class="project-page-header">
-                                            <p class="de-emphasised">Selected Missions</p>
-                                            <p>01 <span class="de-emphasised">/ 03</span></p>
-                                        </div>
-                                        <h2>FADE</h2>
-                                        <p>FADE is a secure, AI enhance email client designed to help users manage their email more efficiently whilst reducing overwhelm and clearly explaining security threats.</p>
-                                        <div class="project-page-descriptions-container">
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Role</p>
-                                                <p>Product Developer</p>
-                                            </div>
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Tags</p>
-                                                <p>Security, AI, Website</p>
-                                            </div>
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Year</p>
-                                                <p>2026</p>
-                                            </div>
-                                        </div>
-                                        <button class="glass-button" onclick="window.location.href='projects/fade.html'">View Mission Report</button> 
-                                        <!-- <a href='projects/oz.html'><p style="font-family: 'Space Grotesk';">View Mission Report <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link preview-icon"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></span></p></a>  -->
+
+            <!-- =================================================
+                 PROJECTS
+                 ================================================= -->
+
+            <div id="projects-container">
+                <div id="jump-button-sentinel" aria-hidden="true"></div>
+
+                <!-- =============================================
+                     HORIZONTAL PROJECT SCROLL
+                     ============================================= -->
+
+                <div id="featured-scroll-zone">
+
+                    <div id="featured-sticky">
+
+                        <div id="featured-projects">
+
+
+                            <!-- =================================
+                                 01 — FADE
+                                 ================================= -->
+
+                            <div class="project-page" id="project-1">
+                                <div class="project-page-mockup">
+                                    <img
+                                        src="assets/images/projects/fade/utilities/mockup-fade.webp"
+                                        alt="FADE project mockup"
+                                    >
+
+                                    <div class="holo-target">
+                                        <div class="ring ring-1"></div>
+                                        <div class="ring ring-2"></div>
+                                        <div class="ring ring-3"></div>
+                                        <div class="crosshair crosshair-x"></div>
+                                        <div class="crosshair crosshair-y"></div>
+                                        <div class="target-core"></div>
                                     </div>
                                 </div>
 
-                                <div class="project-page" id="project-2">
-                                    <div class="project-page-text">
-                                        <!-- <div class="holo-card-accent"></div> -->
-                                        <div class="project-page-header">
-                                            <p class="de-emphasised">Selected Missions</p>
-                                            <p>02 <span class="de-emphasised">/ 03</span></p>
-                                        </div>
-                                        <h2>Oz</h2>
-                                        <p>OZ is an accessibility-first navigation app. Users can scan a boarding pass or enter a flight/gate to get an AR “Yellow Brick Road” or map route with oversized, high-contrast controls.</p>
-                                        <div class="project-page-descriptions-container">
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Role</p>
-                                                <p>UX/UI Designer</p>
-                                            </div>
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Tags</p>
-                                                <p>Accessibility, AR, Mobile</p>
-                                            </div>
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Year</p>
-                                                <p>2024 / 2025</p>
-                                            </div>
-                                        </div>
-                                        <button class="glass-button" onclick="window.location.href='projects/oz.html'">View Mission Report</button> 
-                                        <!-- <a href='projects/oz.html'><p style="font-family: 'Space Grotesk';">View Mission Report <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link preview-icon"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></span></p></a>  -->
+                                <div class="project-page-text">
+                                    <div class="project-page-header">
+                                        <p class="de-emphasised">Selected Missions</p>
+                                        <p>01 <span class="de-emphasised">/ 03</span></p>
                                     </div>
 
-                                    <div class="project-page-mockup">
-                                        <img src="assets/images/projects/oz/utilities/mockup-oz.webp" alt="Project 1">
-                                        <div class="holo-target">
-                                            <div class="ring ring-1"></div>
-                                            <div class="ring ring-2"></div>
-                                            <div class="ring ring-3"></div>
+                                    <h2>FADE</h2>
 
-                                            <div class="crosshair crosshair-x"></div>
-                                            <div class="crosshair crosshair-y"></div>
+                                    <p>
+                                        FADE is a secure, AI enhanced email client designed to help users manage
+                                        their email more efficiently whilst reducing overwhelm and clearly explaining
+                                        security threats.
+                                    </p>
 
-                                            <div class="target-core"></div>
-                                        </div>  
+
+                                    <div class="project-page-descriptions-container">
+
+
+                                        <div class="project-page-description">
+
+                                            <p class="de-emphasised">
+                                                Role
+                                            </p>
+
+                                            <p>
+                                                Product Developer
+                                            </p>
+
+                                        </div>
+
+
+                                        <div class="project-page-description">
+
+                                            <p class="de-emphasised">
+                                                Tags
+                                            </p>
+
+                                            <p>
+                                                Security, AI, Website
+                                            </p>
+
+                                        </div>
+
+
+                                        <div class="project-page-description">
+
+                                            <p class="de-emphasised">
+                                                Year
+                                            </p>
+
+                                            <p>
+                                                2026
+                                            </p>
+
+                                        </div>
+
+
                                     </div>
+
+
+                                    <button
+                                        class="glass-button"
+                                        onclick="window.location.href='projects/fade.html'"
+                                    >View Mission Report</button>
+                                </div>
+                            </div>
+
+
+                            <!-- =================================
+                                 02 — OZ
+                                 ================================= -->
+
+                            <div
+                                class="project-page"
+                                id="project-2"
+                            >
+
+
+                                <div class="project-page-text">
+
+
+                                    <div class="project-page-header">
+
+                                        <p class="de-emphasised">
+                                            Selected Missions
+                                        </p>
+
+                                        <p>
+                                            02
+
+                                            <span class="de-emphasised">
+                                                / 03
+                                            </span>
+                                        </p>
+
+                                    </div>
+
+
+                                    <h2>
+                                        OZ
+                                    </h2>
+
+
+                                    <p>
+                                        OZ is an accessibility-first navigation
+                                        app. Users can scan a boarding pass or
+                                        enter a flight/gate to get an AR
+                                        “Yellow Brick Road” or map route with
+                                        oversized, high-contrast controls.
+                                    </p>
+
+
+                                    <div class="project-page-descriptions-container">
+
+
+                                        <div class="project-page-description">
+
+                                            <p class="de-emphasised">
+                                                Role
+                                            </p>
+
+                                            <p>
+                                                UX/UI Designer
+                                            </p>
+
+                                        </div>
+
+
+                                        <div class="project-page-description">
+
+                                            <p class="de-emphasised">
+                                                Tags
+                                            </p>
+
+                                            <p>
+                                                Accessibility, AR, Mobile
+                                            </p>
+
+                                        </div>
+
+
+                                        <div class="project-page-description">
+
+                                            <p class="de-emphasised">
+                                                Year
+                                            </p>
+
+                                            <p>
+                                                2024 / 2025
+                                            </p>
+
+                                        </div>
+
+
+                                    </div>
+
+
+                                    <button
+                                        class="glass-button"
+                                        onclick="window.location.href='projects/oz.html'"
+                                    >
+                                        View Mission Report
+                                    </button>
+
+
                                 </div>
 
-                                <div class="project-page" id="project-3">
-                                    <div class="project-page-mockup">
-                                        <img src="assets/images/projects/thriller/utilities/mockup-thriller-right.webp" alt="Project 3">
-                                        <div class="holo-target">
-                                            <div class="ring ring-1"></div>
-                                            <div class="ring ring-2"></div>
-                                            <div class="ring ring-3"></div>
 
-                                            <div class="crosshair crosshair-x"></div>
-                                            <div class="crosshair crosshair-y"></div>
+                                <div class="project-page-mockup">
 
-                                            <div class="target-core"></div>
-                                        </div>  
+                                    <img
+                                        src="assets/images/projects/oz/utilities/mockup-oz.webp"
+                                        alt="OZ project mockup"
+                                    >
+
+
+                                    <div class="holo-target">
+
+                                        <div class="ring ring-1"></div>
+                                        <div class="ring ring-2"></div>
+                                        <div class="ring ring-3"></div>
+
+                                        <div class="crosshair crosshair-x"></div>
+                                        <div class="crosshair crosshair-y"></div>
+
+                                        <div class="target-core"></div>
+
                                     </div>
-                                    <div class="project-page-text">
-                                        <!-- <div class="holo-card-accent"></div> -->
-                                        <div class="project-page-header">
-                                            <p class="de-emphasised">Selected Missions</p>
-                                            <p>03 <span class="de-emphasised">/ 03</span></p>
-                                        </div>
-                                        <h2>THRILLER'S APARTMENTS</h2>
-                                        <p>A modern website launch for a local rental property in Grenada.</p>
-                                        <div class="project-page-descriptions-container">
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Role</p>
-                                                <p>UX Designer</p>
-                                            </div>
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Tags</p>
-                                                <p>Property Management, Re-design, Website</p>
-                                            </div>
-                                            <div class="project-page-description">
-                                                <p class="de-emphasised">Year</p>
-                                                <p>2022</p>
-                                            </div>
-                                        </div>
-                                        <button class="glass-button" onclick="window.location.href='projects/fade.html'">View Mission Report</button> 
-                                        <!-- <a href='projects/oz.html'><p style="font-family: 'Space Grotesk';">View Mission Report <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link preview-icon"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></span></p></a>  -->
-                                    </div>
+
                                 </div>
 
-                                <section class="project-page archive-landing" id="archive-landing">
-                                    <div id="all-projects-header">
-                                        <div id="mission-archive">
-                                            <div class="mission-archive-header">
-                                                <p>04</p>
-                                            </div>
-                                            <h2>MISSIONS ARCHIVE</h2>
-                                            <p>The total collection of projects spanning across UX, Interaction Design and the occasional passion project</p>
+
+                            </div>
+
+
+                            <!-- =================================
+                                 03 — THRILLER'S APARTMENTS
+                                 ================================= -->
+
+                            <div
+                                class="project-page"
+                                id="project-3"
+                            >
+
+
+                                <div class="project-page-mockup">
+
+                                    <img
+                                        src="assets/images/projects/thriller/utilities/mockup-thriller-right.webp"
+                                        alt="Thriller's Apartments project mockup"
+                                    >
+
+
+                                    <div class="holo-target">
+
+                                        <div class="ring ring-1"></div>
+                                        <div class="ring ring-2"></div>
+                                        <div class="ring ring-3"></div>
+
+                                        <div class="crosshair crosshair-x"></div>
+                                        <div class="crosshair crosshair-y"></div>
+
+                                        <div class="target-core"></div>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="project-page-text">
+
+
+                                    <div class="project-page-header">
+
+                                        <p class="de-emphasised">
+                                            Selected Missions
+                                        </p>
+
+                                        <p>
+                                            03
+
+                                            <span class="de-emphasised">
+                                                / 03
+                                            </span>
+                                        </p>
+
+                                    </div>
+
+
+                                    <h2>
+                                        THRILLER'S APARTMENTS
+                                    </h2>
+
+
+                                    <p>
+                                        A modern website launch for a local
+                                        rental property in Grenada.
+                                    </p>
+
+
+                                    <div class="project-page-descriptions-container">
+
+
+                                        <div class="project-page-description">
+
+                                            <p class="de-emphasised">
+                                                Role
+                                            </p>
+
+                                            <p>
+                                                UX Designer
+                                            </p>
+
                                         </div>
 
-                                        <div class="mission-log" id="mission-log">
-                                            <div class="mission-log-header">
-                                                <span>MISSION LOG</span>
-                                                <span class="mission-log-status">LIVE</span>
-                                            </div>
 
-                                            <div class="mission-log-body">
-                                                <p id="mission-log-line-1"> &gt; Archive initialized.</p>
+                                        <div class="project-page-description">
 
-                                                <p id="mission-log-line-2">&gt; 04 missions indexed.</p>
+                                            <p class="de-emphasised">
+                                                Tags
+                                            </p>
 
-                                                <p id="mission-log-line-3">&gt; Awaiting operator input...</p>
-                                            </div>
+                                            <p>
+                                                Property Management,
+                                                Re-design, Website
+                                            </p>
+
+                                        </div>
+
+
+                                        <div class="project-page-description">
+                                            <p class="de-emphasised">Year</p>
+                                            <p>2022</p>
                                         </div>
                                     </div>
-                                </section>
+
+                                    <button class="glass-button" onclick="window.location.href='projects/fade.html'">
+                                        View Mission Report
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- =================================
+                                 04 — MISSION ARCHIVE WINDOW
+                                 ================================= -->
+                            <section class="project-page archive-window" id="archive-window" aria-hidden="true"></section>
+                        </div>
+                        <!-- END #featured-projects -->
+                    </div>
+                    <!-- END #featured-sticky -->
+                </div>
+                <!-- END #featured-scroll-zone -->
+
+
+                <!-- =============================================
+                     MISSION ARCHIVE + VERTICAL PROJECT GRID
+                     ============================================= -->
+
+                <section id="archive-landing">
+                    <!--
+                        The archive overlaps the final horizontal
+                        panel, so panel 04 becomes this exact section
+                        visually. The project grid is nested directly
+                        underneath and continues in normal page flow.
+                    -->
+                    <div id="archive-intro">
+                        <div id="archive-ui" class="archive-layout">
+                            <div class="mission-archive">
+                                <div class="mission-archive-header">
+                                    <p> 04</p>
+                                </div>
+                                <h2> MISSIONS ARCHIVE</h2>
+                                <p> The total collection of projects spanning across UX, Interaction Design and the occasional passion project </p>
+                                <div class="mission-filter-wrapper">
+                                    <button
+                                        id="mission-filter-toggle"
+                                        class="mission-filter-toggle"
+                                        type="button"
+                                        aria-expanded="false"
+                                        aria-controls="mission-archive-filters"
+                                    >
+                                        <span><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal preview-icon"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg></span> Filters
+                                    </button>
+
+                                    <div id="mission-archive-filters" class="is-collapsed">
+                                        <button class="glass-button mission-archive-filter-button active" data-filter="all">All</button>
+                                        <button class="glass-button mission-archive-filter-button" data-filter="ux-ui">UX/UI</button>
+                                        <button class="glass-button mission-archive-filter-button" data-filter="interaction">Interaction</button>
+                                        <button class="glass-button mission-archive-filter-button" data-filter="web">Web</button>
+                                        <button class="glass-button mission-archive-filter-button" data-filter="mobile">Mobile</button>
+                                        <button class="glass-button mission-archive-filter-button" data-filter="development">Development</button>
+                                        <button class="glass-button mission-archive-filter-button" data-filter="branding">Branding</button>
+                                        <button class="glass-button mission-archive-filter-button" data-filter="passion">Passion</button>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <div class="mission-log">
+                                <div class="mission-log-inner">
+                                    <div class="mission-log-header">
+                                    <span>MISSION LOG</span>
+                                    <span class="mission-log-status">LIVE</span>
+                                    </div>
+
+                                    <div class="mission-log-body">
+                                    <p class="mission-log-entry">&gt; Archive initialized.</p>
+                                    <p class="mission-log-entry">&gt; 05 missions indexed.</p>
+                                    <p class="mission-log-entry">&gt; Awaiting operator input...</p>
+                                    </div>
+
+                                    <div class="mission-log-graphs">
+                                    <div class="graph-wave">
+                                        <span></span><span></span><span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span><span></span>
+                                        <span></span><span></span><span></span>
+                                    </div>
+
+                                    <div class="graph-line"></div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    
+                    <!-- END #archive-intro -->
+
+
                     <div id="all-projects-container">
-                        
+                        <!-- =========================================
+                             PROJECT CARDS
+                             ========================================= -->
                         <div class="project-card-container">
-                            <div class="project-card"
+                            <!-- FADE CARD -->
+                            <div
+                                class="project-card"
                                 data-project-name="FADE"
                                 data-project-type="Security / AI / Website / UX"
                                 data-project-year="2026"
                                 data-project-note="Security fortifications enabled."
+                                data-tags="ux-ui interaction web development"
                             >
                                 <a href="projects/fade.html">
-                                    <img src="assets/images/projects/cover-images/oz-cover.webp" alt="Project 1">
+                                    <img src="assets/images/projects/cover-images/fade-cover.webp" alt="FADE project">
                                     <div class="project-card-text">
                                         <h3>FADE</h3>
                                         <p>description</p>
@@ -245,71 +633,146 @@
                                 </a>
                             </div>
 
-                            <div class="project-card"
+                            <!-- OZ CARD -->
+                            <div
+                                class="project-card"
                                 data-project-name="OZ"
                                 data-project-type="UX / AR / Mobile"
                                 data-project-year="2025"
                                 data-project-note="Accessibility protocol detected."
-                            >   
+                                data-tags="ux-ui interaction mobile development"
+                            >
                                 <a href="projects/oz.html">
-                                    <img src="assets/images/projects/cover-images/oz-cover.webp" alt="Project 1">
+                                    <img src="assets/images/projects/cover-images/oz-cover.webp" alt="OZ project">
                                     <div class="project-card-text">
                                         <h3>OZ</h3>
                                         <p>description</p>
                                     </div>
                                 </a>
                             </div>
+                        
+
+                            <!-- THRILLER CARD -->
+                            <div
+                                class="project-card"
+                                data-project-name="THRILLER'S APARTMENTS"
+                                data-project-type="Security / AI / Website / UX"
+                                data-project-year="2026"
+                                data-project-note="Painting over light switches and door handles."
+                                data-tags="ux-ui web"
+                            >
+                                <a href="projects/thriller.html">
+                                    <img src="assets/images/projects/cover-images/thriller-cover.webp" alt="Thriller's Apartments project">
+                                    <div class="project-card-text">
+                                        <h3>THRILLER'S APARTMENTS</h3>
+                                        <p>description</p>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- HAUFE CARD -->
+                            <div
+                                class="project-card"
+                                data-project-name="HAUFE"
+                                data-project-type="Security / AI / Website / UX"
+                                data-project-year="2026"
+                                data-project-note="Production tools onboarding initiated."
+                                data-tags="ux-ui interaction web development"
+                            >
+                                <a href="projects/haufe.html">
+                                    <img src="assets/images/projects/cover-images/haufe-cover.webp" alt="Haufe project">
+                                    <div class="project-card-text">
+                                        <h3>HAUFE</h3>
+                                        <p>description</p>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- NAUGHTY CARD -->
+                            <div
+                                class="project-card"
+                                data-project-name="NAUGHTY"
+                                data-project-type="Security / AI / Website / UX"
+                                data-project-year="2026"
+                                data-project-note="Beginning digitalization sequence."
+                                data-tags="ux-ui branding"
+                            >
+                                <a href="projects/naughty.html">
+                                    <img src="assets/images/projects/cover-images/naughty-cover.webp" alt="Naughty project">
+                                    <div class="project-card-text">
+                                        <h3>NAUGHTY</h3>
+                                        <p>description</p>
+                                    </div>
+                                </a>
+                            </div>
                         </div>
-                    </div>                      
-                </div>
-            </div>  
+                        <!-- END .project-card-container -->
+
+                    </div>
+                    <!-- END #all-projects-container -->
+
+                </section>
+                <!-- END #archive-landing -->
+
+            </div>
+            <!-- END #projects-container -->
+
+        </div>
+        <!-- END #scroll-container -->
+
+    </div>
+    <!-- END #parent -->
+
+
+    <!-- =========================================================
+         NAVIGATION
+         ========================================================= -->
+
+    <div id="nav">
+        <div id="nav-logo">
+            <a href="index.html">
+                <img src="assets/images/avatars/avatar.webp" alt="Logo Icon">
+            </a>
+            <p>Sarsha Newton / Product Designer</p>
         </div>
 
-        <div id="nav">
-            <div id="nav-logo">
-                <a href="index.html">
-                    <img src="assets/images/avatars/avatar.webp" alt="Logo Icon" />
-                </a>
-                <p>Sarsha Newton / Product Designer</p>
-            </div>
-            <div id="nav-menu">
-                <a href="index.html#projects-container">
-                <div class="nav-item-active ">
-                    <div class="lottie-wrapper">
-                        <lottie-player src="assets/lottie/navigation/shiningstar.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                    </div>
+        <div id="nav-menu">
+            <a href="index.html">
+                <div class="nav-item-active">
                     <p>Projects</p>
-                    <img class="chevron" src="assets/icons/utilities/chevron-up.svg" alt="Chevron Icon" />
                 </div>
             </a>
 
             <a href="about.html">
                 <div class="nav-item">
-                    <div class="lottie-wrapper hidden">
-                        <lottie-player src="assets/lottie/navigation/island.json" background="transparent" speed="1" style="width: 50px; height: 100px;" loop autoplay></lottie-player>
-                    </div>
                     <p>About</p>
                 </div>
             </a>
 
             <a href="resume.html">
                 <div class="nav-item">
-                    <div class="lottie-wrapper hidden">
-                        <lottie-player src="assets/lottie/navigation/briefcase.json" background="transparent" speed="1" style="width: 30px; height: 50px;" loop autoplay></lottie-player>
-                    </div>
                     <p>Resume</p>
                 </div>
             </a>
-            </div>
-        </div>
-        
-        <div class="custom-cursor"><span></span></div>
 
-        <!-- <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script> -->
-        <script type="module" src="scripts/base.js"></script>
-        <script src="scripts/navigation/jump-to-projects.js"></script>
-        <!-- <script src="scripts/ui/select-scroll-prompt.js"></script> -->
-        <script src="scripts/navigation/hide-nav.js"></script>
-        <script src="scripts/navigation/main-nav.js"></script>
-    </body>
+
+        </div>
+    </div>
+
+    <!-- =========================================================
+         CUSTOM CURSOR
+         ========================================================= -->
+    <div class="custom-cursor"><span></span></div>
+
+    <!-- =========================================================
+         SCRIPTS
+         ========================================================= -->
+    <!--<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    -->
+    <script type="module" src="scripts/base.js"></script>
+    <!--
+    <script src="scripts/ui/select-scroll-prompt.js"></script>
+    -->
+</body>
+
 </html>

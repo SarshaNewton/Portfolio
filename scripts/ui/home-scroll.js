@@ -1,5 +1,8 @@
 export function initHomeScroll() {
-    let activeProject = 0;
+
+    let activeProject = -1;
+
+
     /* ==============================================================
        Elements
        ============================================================== */
@@ -18,9 +21,13 @@ export function initHomeScroll() {
 
     const featuredTrack =
         document.querySelector('#featured-projects');
-    
+
     const featuredSticky =
         document.querySelector('#featured-sticky');
+
+    const archiveLanding =
+        document.querySelector('#archive-landing');
+
 
     if (
         !heroZone ||
@@ -28,7 +35,8 @@ export function initHomeScroll() {
         !heroPhoto ||
         !featuredZone ||
         !featuredTrack ||
-        !featuredSticky
+        !featuredSticky ||
+        !archiveLanding
     ) {
         return;
     }
@@ -81,32 +89,35 @@ export function initHomeScroll() {
         }
 
 
-        const progress = clamp(
-            -rect.top / scrollDistance
-        );
+        const progress =
+            clamp(
+                -rect.top / scrollDistance
+            );
 
-
-        /*
-         * Earth begins moving first.
-         */
 
         const earthProgress =
-            mapProgress(progress, 0.08, 0.96);
+            mapProgress(
+                progress,
+                0.08,
+                0.96
+            );
 
-
-        /*
-         * Hero copy waits slightly longer before fading.
-         */
 
         const textProgress =
-            mapProgress(progress, 0.25, 0.78);
+            mapProgress(
+                progress,
+                0.25,
+                0.78
+            );
 
 
-        /*
-         * Earth drops downward,
-         * creating the illusion that we're
-         * leaving Earth behind.
-         */
+        const handoffProgress =
+            mapProgress(
+                progress,
+                0.82,
+                1
+            );
+
 
         heroPhoto.style.transform =
             `translate3d(
@@ -116,12 +127,9 @@ export function initHomeScroll() {
             )`;
 
 
-        /*
-         * Hero text fades and drifts upward.
-         */
-
         heroText.style.opacity =
             `${1 - textProgress}`;
+
 
         heroText.style.transform =
             `translate3d(
@@ -129,18 +137,14 @@ export function initHomeScroll() {
                 ${textProgress * -35}px,
                 0
             )`;
-        const handoffProgress =
-            mapProgress(
-                progress,
-                0.82,
-                1
-            );
 
-        featuredSticky.style.opacity =
-            `${handoffProgress}`;
 
         heroPhoto.style.opacity =
             `${1 - handoffProgress}`;
+
+
+        featuredSticky.style.opacity =
+            `${handoffProgress}`;
     }
 
 
@@ -157,53 +161,90 @@ export function initHomeScroll() {
             featuredZone.offsetHeight -
             window.innerHeight;
 
+
         if (scrollDistance <= 0) {
             return;
         }
 
-        const progress = clamp(
-            -rect.top / scrollDistance
-        );
+
+        const progress =
+            clamp(
+                -rect.top / scrollDistance
+            );
+
 
         const panels =
-            featuredTrack.querySelectorAll('.project-page');
+            featuredTrack.querySelectorAll(
+                '.project-page'
+            );
 
-        const panelCount = panels.length;
 
-        // const rawIndex =
-        //     progress * (panelCount - 1);
+        if (!panels.length) {
+            return;
+        }
 
-        // const newIndex =
-        //     Math.floor(rawIndex + 0.65);
 
         let newIndex = 0;
 
+
         if (progress < 0.34) {
-            newIndex = 0; // FADE
+
+            newIndex = 0;
+
         } else if (progress < 0.56) {
-            newIndex = 1; // OZ
+
+            newIndex = 1;
+
         } else if (progress < 0.78) {
-            newIndex = 2; // THRILLER
+
+            newIndex = 2;
+
         } else {
-            newIndex = 3; // ARCHIVE
+
+            newIndex = 3;
         }
 
-        if (newIndex !== activeProject) {
 
-            activeProject = newIndex;
-
-            const targetPanel =
-                panels[activeProject];
-
-            const x =
-                targetPanel.offsetLeft;
-
-            featuredTrack.style.transform =
-                `translate3d(${-x}px, 0, 0)`;
+        if (newIndex === activeProject) {
+            return;
         }
+
+
+        activeProject =
+            newIndex;
+
+
+        const targetPanel =
+            panels[activeProject];
+
+
+        if (!targetPanel) {
+            return;
+        }
+
+
+        const x =
+            targetPanel.offsetLeft;
+
+
+        featuredTrack.style.transform =
+            `translate3d(
+                ${-x}px,
+                0,
+                0
+            )`;
     }
 
-
+    /* ==============================================================
+       Archive Landing
+       ============================================================== */
+    function unHideArchiveLanding() {
+       if (activeProject === 3) {
+            archiveLanding.classList.add('is-visible');
+        } else {
+            archiveLanding.classList.remove('is-visible');
+        }
+    }
     /* ==============================================================
        Main Update
        ============================================================== */
@@ -211,6 +252,7 @@ export function initHomeScroll() {
     function update() {
         updateHero();
         updateProjects();
+        unHideArchiveLanding();
     }
 
 
@@ -231,13 +273,14 @@ export function initHomeScroll() {
         ticking = true;
 
 
-        requestAnimationFrame(() => {
+        requestAnimationFrame(
+            () => {
 
-            update();
+                update();
 
-            ticking = false;
-
-        });
+                ticking = false;
+            }
+        );
     }
 
 
@@ -248,16 +291,27 @@ export function initHomeScroll() {
     window.addEventListener(
         'scroll',
         requestUpdate,
-        { passive: true }
+        {
+            passive: true
+        }
     );
+
 
     window.addEventListener(
         'resize',
-        requestUpdate
+        () => {
+
+            activeProject = -1;
+
+            requestUpdate();
+            
+        }
     );
 
 
-    /* Initial calculation */
+    /* ==============================================================
+       Initial Render
+       ============================================================== */
 
     update();
 }
