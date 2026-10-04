@@ -79,6 +79,6 @@
         max-width: 100%;
     }
 }
-#naughty .flex-container, #thriller .centered-container{
+#naughty .flex-container-row, #thriller .centered-container{
     margin-bottom: 150px;
 }

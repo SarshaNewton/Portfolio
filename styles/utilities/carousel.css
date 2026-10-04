@@ -90,7 +90,6 @@
 }
 /* ===== Buttons ===== */
 .home-carousel-btn {
-  cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
 
   position: absolute;
   top: 50%;

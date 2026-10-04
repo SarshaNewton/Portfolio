@@ -38,7 +38,7 @@
     color: #ffe9eb;
     background-color: #d11a29b7;
 }
-#thriller .flex-container, #thriller .centered-container{
+#thriller .flex-container-row, #thriller .centered-container{
     margin-bottom: 150px;
 }
 

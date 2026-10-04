@@ -49,7 +49,7 @@ if (cursor) {
            ============================================================== */
 
         const selectable = hoveredElement.closest(
-            'a, button, [data-select], .project-card'
+            'a, button, [data-select], .project-card, .zoomable, .click-collector'
         );
 
         cursor.classList.toggle('select', Boolean(selectable));

@@ -1,129 +1,20 @@
 /* ==========================================================================
-   Layout
-   ========================================================================== */
-
-#parent {
-    position: relative;
-    top: 0;
-
-    width: 100%;
-
-    overflow-x: clip;
-    z-index: 1;
-}
-
-
-html,
-body {
-    background: #0b0012;
-}
-
-
-body::-webkit-scrollbar {
-    display: none;
-}
-
-
-/* ==========================================================================
-   Overlay
-   ========================================================================== */
-
-#overlay {
-    z-index: 4;
-
-    position: fixed;
-
-    top: 0;
-    left: 0;
-
-    width: 100%;
-    height: 100dvh;
-    min-height: 100vh;
-
-    pointer-events: none;
-
-    transform-origin: center;
-
-    will-change: transform;
-
-    transform: translateZ(0);
-
-    opacity: 1;
-    visibility: visible;
-
-    transition:
-        opacity .3s var(--ease-out),
-        visibility 0s linear .3s;
-}
-
-
-#overlay.is-hidden {
-    opacity: 0;
-    visibility: hidden;
-}
-
-
-#overlay video,
-#overlay img {
-    position: absolute;
-
-    inset: 0;
-
-    width: 100%;
-    height: 100%;
-
-    object-fit: cover;
-    object-position: center;
-}
-
-
-#overlay img {
-    z-index: -1;
-}
-
-
-/* ==========================================================================
-   Background
-   ========================================================================== */
-
-#background {
-    position: fixed;
-
-    inset: 0;
-
-    width: 100%;
-    height: 100dvh;
-    min-height: 100vh;
-
-    overflow: hidden;
-
-    z-index: 0;
-}
-
-
-/* ==========================================================================
    Main Scroll Container
    ========================================================================== */
 
 #scroll-container {
     position: relative;
-
     display: block;
-
     z-index: 2;
-
     width: 100%;
 }
-
 
 #scroll-container p {
     font-size: 14px;
 }
 
-
 #intro {
     position: relative;
-
     height: 160dvh;
     min-height: 160vh;
 }
@@ -354,6 +245,9 @@ body::-webkit-scrollbar {
     gap: 10px;
 }
 
+#featured-projects .project-page-header p {
+    font-size: 14px;
+}
 
 .project-page-mockup,
 .project-page-text {
@@ -461,6 +355,19 @@ body::-webkit-scrollbar {
     text-align: left;
 }
 
+.projects-page-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    line-height: 1;
+    color: var(--pink-accent-2);
+    transition: scale 0.2s ease, text-decoration 0.2s ease;
+}
+.projects-page-link:hover{
+    color: var(--pink-accent);
+    text-decoration: underline;
+    scale: 1.02;
+}
 
 /* ==========================================================================
    Featured Project Decorative Header
@@ -603,7 +510,6 @@ body::-webkit-scrollbar {
     gap: 10px;
 
     margin-top: 12px;
-
     max-height: 200px;
 
     opacity: 1;
@@ -634,6 +540,7 @@ body::-webkit-scrollbar {
 
     gap: 6px;
     padding: 8px 12px;
+    margin-top: 10px;
     border-radius: 6px;
     background-color: rgba(255, 255, 255, 0.178);
     animation: none;
@@ -692,15 +599,18 @@ body::-webkit-scrollbar {
 
 .mission-archive-header p {
     margin: 0;
-
-    font-size: 13px !important;
-
     color:
         rgba(255, 255, 255, 0.75);
 
     white-space: nowrap;
 }
+#archive-intro .mission-archive-header p {
+    font-size: 13px;
+}
 
+.mission-log{
+    height: 235px;
+}
 
 /* ==========================================================================
    Vertical Archive
@@ -810,8 +720,6 @@ body::-webkit-scrollbar {
 
     transition:
         opacity 0.3s ease;
-
-    font-size: 16px !important;
 }
 
 #jump-button-sentinel {
@@ -820,69 +728,126 @@ body::-webkit-scrollbar {
     height: 1px;
 }
 
+/* ==========================================================================
+   Tablet
+   ========================================================================== */
+@media (max-width: 1000px) {
+    p{
+        font-size: 16px;
+    }
+    #featured-projects .project-page-header p, #featured-projects .project-page-header p span, .mission-archive-header p, .mission-archive-header p span{
+        font-size: 12px;
+    }
+    #featured-projects .project-page-text-content-heading p, #featured-projects .project-page-description p{
+        font-size: 16px;
+    }
 
+    #project-1, #project-2, #project-3 {
+        box-sizing: border-box;
+        padding-top: calc(var(--nav-height));
+        padding-bottom: 30px;
+    }
+
+    #project-1, #project-3 {
+        flex-direction: column;
+    }
+    #project-2{
+        flex-direction: column-reverse;
+    }
+    /* Fade Mockup Specifications */
+    #project-1 .project-page-mockup img{
+        width: 80%;
+        height: auto;
+    }
+    .project-page-mockup, .project-page-text {
+        width: 100%;
+    }
+    .project-page-descriptions-container{
+        flex-direction: column;
+        gap: 12px;
+    }
+    .project-page-text{
+        margin-top: -80px;
+    }
+    .project-page-text-content {
+        display: flex;
+        flex-direction: row;
+    }
+    .project-page-text-content-heading {
+        width: 70%;
+    }
+    .project-page-descriptions-container{
+        border-top:none;
+        border-left: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 0px 0px 0px 10px;
+        margin: 0;
+    }
+    .project-page-description {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 20px 0;
+    }
+    .project-page-description:last-child {
+        border-bottom: none;
+    }
+
+    .project-card {
+        flex: 0 0 260px;
+    }
+}
 /* ==========================================================================
    Mobile
    ========================================================================== */
 
 @media (max-width: 768px) {
 
-    #overlay video {
-        position: absolute;
-
-        inset: 0;
-
-        width: 100%;
-        height: 100%;
-
-        object-fit: cover;
-        object-position: center;
-    }
-
-
     #projects-container {
         justify-content: flex-start;
     }
 
-
     #hero-content h2 {
         font-size: 5rem;
-
         margin-top: -20px;
     }
 
-
     #hero-content p {
         font-size: 16px;
-
         margin-top: -10px;
     }
 
-
     h1 {
-        font-size: 6rem;
+        font-size: 4.2rem;
     }
-
 
     #archive-intro {
-        padding:
-            12vh
-            24px
-            8vh;
+        padding: 12vh 24px 8vh;
     }
-
 
     .archive-layout {
         flex-direction: column;
-
         gap: 24px;
     }
 
-
     #all-projects-container {
-        padding:
-            0
-            24px
-            80px;
+        padding:0 24px 80px;
+    }
+    .project-page-text-content-heading {
+        width: 100%;
+     }
+    .project-page-descriptions-container{
+       display: none;
+    }
+
+    .mission-log{
+        display: none;
+    }
+
+    .project-card-container{
+        justify-content: center;
+        align-items: center;
+    }
+
+    .project-card {
+        flex: 0 0 300px;
     }
 }

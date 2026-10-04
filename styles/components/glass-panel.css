@@ -1,0 +1,22 @@
+.glass-panel {
+    position: relative;
+
+    padding: 10px;
+
+    background:
+        rgba(12, 7, 20, 0.50);
+
+    backdrop-filter:
+        blur(18px)
+        saturate(110%);
+
+    -webkit-backdrop-filter:
+        blur(18px)
+        saturate(110%);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.16),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+
+    overflow: hidden;
+}

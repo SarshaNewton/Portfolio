@@ -1,0 +1,648 @@
+/* ==========================================================================
+   Skills Dashboard
+   ========================================================================== */
+
+/* keeps content above scan lines */
+
+.skills-log-inner {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 2;
+}
+
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+
+.skills-log .tech-record-header {
+    flex-shrink: 0;
+}
+
+
+.skills-log-status {
+    position: relative;
+
+    padding-right: 14px;
+
+    color: #d84b9b;
+
+    font-size: 10px;
+    letter-spacing: 0.12em;
+
+    text-shadow: 0 0 8px rgba(216, 75, 155, 0.25);
+}
+
+
+.skills-log-status::after {
+    content: "";
+
+    position: absolute;
+
+    top: 30%;
+    right: 0;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: #d84b9b;
+
+    transform: translateY(-50%);
+
+    box-shadow: 0 0 5px rgba(216, 75, 155, 0.6);
+
+    animation: statusPulse 2s ease-in-out infinite;
+}
+
+
+/* ==========================================================================
+   Main Dashboard
+   ========================================================================== */
+
+.skills-dashboard {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.95fr)
+        minmax(0, 1fr);
+
+    flex: 1;
+
+    min-height: 0;
+}
+
+
+/* ==========================================================================
+   Skill Map
+   ========================================================================== */
+
+.skills-map {
+    position: relative;
+
+    min-width: 0;
+    height: 100%;
+
+    overflow: hidden;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* subtle HUD grid */
+
+.skills-map::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 18px 18px;
+
+    mask-image:
+        radial-gradient(
+            circle at center,
+            black,
+            transparent 80%
+        );
+
+    -webkit-mask-image:
+        radial-gradient(
+            circle at center,
+            black,
+            transparent 80%
+        );
+}
+
+
+/* constellation lines */
+
+.skills-map-lines {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+}
+
+
+.skills-s-path {
+    fill: none;
+
+    stroke: rgba(255, 255, 255, 0.16);
+
+    stroke-width: 1;
+
+    stroke-dasharray: 5 7;
+
+    vector-effect: non-scaling-stroke;
+
+    transition:
+        stroke 0.25s ease,
+        opacity 0.25s ease;
+}
+
+.skills-map-node-left span:last-child,
+.skills-map-node-bottom-left span:last-child {
+    transform: translateX(-6px);
+}
+
+.skills-map-node-right span:last-child,
+.skills-map-node-bottom-right span:last-child {
+    transform: translateX(6px);
+}
+
+/* ==========================================================================
+   Nodes
+   ========================================================================== */
+
+.skills-map-node {
+    position: absolute;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 4px;
+
+    border: none;
+    background: transparent;
+
+    color: rgba(255, 255, 255, 0.48);
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 8px;
+    letter-spacing: 0.08em;
+    line-height: 1;
+
+    pointer-events: auto;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.skills-map-node:hover {
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.skills-node-dot {
+    position: relative;
+
+    display: block;
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.72);
+
+    transition:
+        background 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.skills-node-dot::before {
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.12);
+
+    transform:
+        translate(-50%, -50%);
+
+    transition:
+        width 0.25s ease,
+        height 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.skills-map-node.active .skills-node-dot::before {
+    width: 28px;
+    height: 28px;
+
+    border-color:
+        rgba(216, 75, 155, 0.55);
+}
+
+.skills-map-node:hover .skills-node-dot {
+    transform: scale(1.12);
+}
+
+.skills-map-node.active {
+    color: rgba(255, 255, 255, 0.96);
+}
+
+.skills-map-node.active .skills-node-dot {
+    background: #d84b9b;
+
+    box-shadow:
+        0 0 8px rgba(216, 75, 155, 0.95),
+        0 0 18px rgba(216, 75, 155, 0.4);
+}
+
+
+.skills-map-node.active .skills-node-dot {
+    animation: activeNodePulse 2s ease-in-out infinite;
+}
+
+@keyframes activeNodePulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+}
+
+/* ==========================================================================
+   Node Positions
+   ========================================================================== */
+/* PRODUCT — top right tip */
+.skills-map-node-center {
+    top: 7%;
+    left: 76%;
+    transform: translate(-50%, -50%);
+}
+
+/* RESEARCH — aligned, upper center */
+.skills-map-node-top {
+    top: 23%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+}
+
+/* DEV — left mid */
+.skills-map-node-left {
+    top: 37%;
+    left: 78%;
+    transform: translate(-50%, -50%);
+}
+
+/* VISUAL — central lower crossing */
+.skills-map-node-right {
+    top: 55%;
+    left: 28%;
+    right: auto;
+    transform: translate(-50%, -50%);
+}
+
+/* HCI/XR — lower right */
+.skills-map-node-bottom-right {
+    top: 72%;
+    left: 77%;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+}
+
+/* MAKING — bottom left tip */
+.skills-map-node-bottom-left {
+    top: 90%;
+    left: 24%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+}
+
+/* ==========================================================================
+   Readout Panel
+   ========================================================================== */
+
+.skills-readout {
+    min-width: 0;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    padding:
+        20px
+        0
+        14px
+        28px;
+
+    box-sizing: border-box;
+}
+
+
+.skills-readout-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+
+.skills-readout-heading p {
+    margin: 0;
+}
+
+
+.skills-readout-heading h3 {
+    margin:
+        4px
+        0
+        0;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    line-height: 1;
+}
+
+
+#skill-number {
+    color: rgba(255, 255, 255, 0.25);
+
+    font-family: monospace;
+    font-size: 8px;
+}
+
+
+/* ==========================================================================
+   Skill Tags
+   ========================================================================== */
+
+.skills-readout-list {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-top: 18px;
+}
+
+
+.skills-readout-list span {
+    padding:
+        5px
+        7px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.12);
+
+    background:
+        rgba(255, 255, 255, 0.025);
+
+    color:
+        rgba(255, 255, 255, 0.68);
+
+    font-size: 9px;
+
+    line-height: 1.1;
+}
+
+
+/* ==========================================================================
+   Projects
+   ========================================================================== */
+
+.skills-readout-projects {
+    margin-top: auto;
+
+    padding-bottom: 14px;
+}
+
+
+.skills-readout-projects p {
+    margin:
+        0
+        0
+        7px;
+}
+
+
+#skill-projects {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+}
+
+
+#skill-projects span {
+    color: #d84b9b;
+
+    font-size: 9px;
+    letter-spacing: 0.08em;
+}
+
+
+/* ==========================================================================
+   Bottom System Log
+   ========================================================================== */
+
+.skills-system-log {
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 4px;
+
+    min-height: 24px;
+
+    padding-top: 8px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+
+    color: rgba(255, 255, 255, 0.25);
+
+    font-family: monospace;
+    font-size: 8px;
+    letter-spacing: 0.08em;
+}
+
+
+.skills-system-arrow {
+    color: #d84b9b;
+}
+
+
+.skills-system-cursor {
+    width: 4px;
+    height: 7px;
+
+    background: rgba(216, 75, 155, 0.7);
+
+    animation:
+        skillsCursorBlink
+        0.9s
+        steps(1)
+        infinite;
+}
+
+
+@keyframes skillsCursorBlink {
+
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    51%,
+    100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* ==========================================================================
+   Module Transition
+   ========================================================================== */
+
+.skills-readout.skill-switching {
+    animation:
+        skillModuleSwitch
+        0.22s
+        ease;
+}
+
+
+@keyframes skillModuleSwitch {
+
+    0% {
+        opacity: 0.15;
+
+        transform:
+            translateY(2px);
+    }
+
+    100% {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+/* ==========================================================================
+   Mission-log layering safety
+   ========================================================================== */
+
+.skills-log::before,
+.skills-log::after {
+    pointer-events: none;
+}
+
+
+.skills-log-inner {
+    z-index: 5;
+}
+
+
+/* ==========================================================================
+   Mobile
+   ========================================================================== */
+
+@media (max-width: 900px) {
+    #hero-image-container {
+        align-self: center !important;
+    }
+    .skills-log {
+        height: 300px;
+        min-height: 300px;
+    }
+
+    .skills-dashboard {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .skills-log {
+        height: auto;
+        min-height: 430px;
+    }
+
+
+    .skills-log-inner {
+        min-height: 430px;
+    }
+
+
+    .skills-dashboard {
+        grid-template-columns: 1fr;
+    }
+
+
+    .skills-map {
+        min-height: 320px;
+
+        padding-top: 25px;
+
+        border-right: none;
+        border-bottom:
+            1px solid
+            rgba(255, 255, 255, 0.08);
+    }
+
+
+    .skills-readout {
+        padding:
+            16px
+            0
+            14px;
+    }
+
+
+    .skills-readout-projects {
+        margin-top: 18px;
+    }
+
+}

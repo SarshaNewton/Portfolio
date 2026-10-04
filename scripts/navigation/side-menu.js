@@ -45,7 +45,6 @@ document.addEventListener("DOMContentLoaded", () => {
 		nav.hidden = false;
 		Array.from(clickCollectors).forEach(el => {
 			el.hidden = false;
-			el.style.cursor = 'pointer';
 		});
     
 		requestAnimationFrame(() => {

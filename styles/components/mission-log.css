@@ -7,7 +7,6 @@
 
     width: 35%;
     min-width: 300px;
-    height: 235px;
 
     box-sizing: border-box;
     overflow: hidden;
@@ -17,8 +16,6 @@
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
 
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 12px;
 }
 
 
@@ -62,44 +59,44 @@
 
     background:
         linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) top left / 42px 1px no-repeat,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) top left / 42px 1.5px no-repeat,
 
     linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) top left / 1px 32px no-repeat,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) top left / 1.5px 32px no-repeat,
 
     linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) top right / 55px 1px no-repeat,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) top right / 55px 1.5px no-repeat,
 
     linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) top right / 1px 30px no-repeat,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) top right / 1.5px 30px no-repeat,
 
     linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) bottom left / 54px 1px no-repeat,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) bottom left / 54px 1.5px no-repeat,
 
     linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) bottom left / 1px 26px no-repeat,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) bottom left / 1.5px 26px no-repeat,
 
     linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) bottom right / 46px 1px no-repeat,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) bottom right / 46px 1.5px no-repeat,
 
     linear-gradient(
-        rgba(255, 255, 255, 0.2),
-        rgba(255, 255, 255, 0.2)
-    ) bottom right / 1px 26px no-repeat;
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.4)
+    ) bottom right / 1.5px 26px no-repeat;
 
     z-index: 1;
 }
@@ -161,21 +158,26 @@
     letter-spacing: 0.12em;
 
     text-shadow: 0 0 8px rgba(216, 75, 155, 0.25);
+
+    margin-right: 18px;
 }
 
 
-.mission-log-status::before {
+.mission-log-status::after {
     content: "";
 
     position: absolute;
 
-    top: 5px;
-    right: calc(100% + 8px);
+    top: 50%;
+    left: calc(100% + 6px);
 
-    width: 32px;
-    height: 1px;
+    width: 5px;
+    height: 5px;
 
-    background: rgba(133, 223, 255, 0.18);
+    background: #d84b9b;
+    border-radius: 50%;
+
+    transform: translateY(-50%);
 }
 
 
@@ -261,6 +263,25 @@
         rgba(255, 255, 255, 0.01),
         transparent
     );
+}
+
+
+/* ==========================================================================
+   Animated Dot
+   ========================================================================== */
+@keyframes statusPulse {
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 5px rgba(216, 75, 155, 0.6);
+    }
+
+    50% {
+        opacity: 0.55;
+        transform: scale(1.35);
+        box-shadow: 0 0 10px rgba(216, 75, 155, 0.95);
+    }
 }
 
 

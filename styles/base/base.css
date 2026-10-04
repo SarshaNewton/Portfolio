@@ -1,4 +1,12 @@
-:root { --ease-out: cubic-bezier(.22,1,.36,1); }
+:root { 
+    --pink: #EB008C;
+    --pink-light: #ffe9f6;
+    --pink-accent-2:#FF9AD7;
+    --pink-accent: #FF71C5;
+    --pink-very-light: #fff5fb;
+    --orange: rgb(255, 176, 30);
+    --ease-out: cubic-bezier(.22,1,.36,1); 
+}
 
 * {
   -webkit-tap-highlight-color: transparent; /* iOS Safari & Chrome */
@@ -27,7 +35,7 @@ h1, h2, .display{
 
 h1{
     font-size: 7rem;
-    color: var(--light-pink);
+    color: var(--pink-light);
 }
 
 h2{
@@ -41,7 +49,9 @@ h2{
 }
 
 img{ 
-    object-fit: cover; 
+    object-fit: cover;
+    width: 100%;
+    height: auto;
 }
 
 a{ 
@@ -61,16 +71,14 @@ button{
     font-family: 'Space Grotesk', sans-serif;
 }
 
-a, button {
-    outline: none;            /* remove default focus */
-    -moz-tap-highlight-color: transparent; /* experimental Firefox thing */
-    cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
-}
-
 picture{
     width: 100%;
     height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+ul{
+    margin: 0;
 }

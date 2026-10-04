@@ -8,11 +8,6 @@
         <link rel="icon" type="image/x-icon" href="assets/icons/logo.ico">
         <link rel="stylesheet" href="styles/main.css">
         <link rel="stylesheet" href="styles/pages/resume.css">
-        <link rel="preload" href="fonts/Starbim.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preload" href="fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
         <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
     </head>
 
@@ -244,34 +239,32 @@
             </div>
         </div>
         <div id="nav">
-            <a href="index.html#projects-container">
-                <div class="nav-item">
-                    <div class="lottie-wrapper hidden">
-                        <lottie-player src="assets/lottie/navigation/shiningstar.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
-                    </div>
-                    <p>Projects</p>
-                </div>
-            </a>
+            <div id="nav-logo">
+                <a href="index.html">
+                    <img src="assets/images/avatars/avatar.webp" alt="Logo Icon">
+                </a>
+                <p>Sarsha Newton / Product Designer</p>
+            </div>
 
-            <a href="about.html">
-                <div class="nav-item">
-                    <div class="lottie-wrapper hidden">
-                        <lottie-player src="assets/lottie/navigation/island.json" background="transparent" speed="1" style="width: 50px;" loop autoplay></lottie-player>
+            <div id="nav-menu">
+                <a href="index.html">
+                    <div class="nav-item">
+                        <p>Projects</p>
                     </div>
-                    <p>About</p>
-                </div>
-            </a>
+                </a>
 
-            <a href="resume.html">
-                <div class="nav-item-active">
-                    <div class="lottie-wrapper">
-                        <lottie-player src="assets/lottie/navigation/briefcase.json" background="transparent" speed="1" style="width: 30px;" loop autoplay></lottie-player>
+                <a href="about.html">
+                    <div class="nav-item">
+                        <p>About</p>
                     </div>
-                    <p>Resume</p>
-                    <img class="chevron" src="assets/icons/utilities/chevron-up.svg" alt="Chevron Icon" />
+                </a>
 
-                </div>
-            </a>
+                <a href="resume.html">
+                    <div class="nav-item-active">
+                        <p>Resume</p>
+                    </div>
+                </a>
+            </div>
         </div>
 
         <!-- Overlay menu (mobile) -->
@@ -281,11 +274,15 @@
                 <!-- JS will populate other links here -->
             </ul>
         </div>
+        <!-- =========================================================
+         CUSTOM CURSOR
+         ========================================================= -->
+        <div class="custom-cursor"><span></span></div>
 
-        <script src="scripts/ui/sparkle-on-click.js"></script>
-        <script src="scripts/ui/rocket-launch-redirect.js"></script>
-        <script src="scripts/navigation/rocket-nav.js"></script>
+        <!-- =========================================================
+            SCRIPTS
+            ========================================================= -->
+        <script type="module" src="scripts/base.js"></script>
         <script src="scripts/projects/resume.js"></script>
-        <script src="scripts/navigation/main-nav.js"></script>
     </body>
 </html>    

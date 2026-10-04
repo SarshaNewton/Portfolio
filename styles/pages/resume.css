@@ -12,6 +12,7 @@
 #resume #nav{
     opacity: 1;
     pointer-events: auto;
+    backdrop-filter: blur(2px) saturate(80%);
 }
 .resume-download{
     position: fixed;
@@ -92,9 +93,7 @@
     display: flex;
     gap: 10px;
 }
-.resume-timeline-marker:hover{
-    cursor: url('../../assets/icons/cursor/pointer.webp') 8 8, auto;
-}
+
 .resume-timeline-marker img{
     width: 20px;
     object-fit: contain;

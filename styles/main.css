@@ -3,9 +3,17 @@
 @import url("./base/global.css");
 @import url("./base/cursor.css");
 
-@import url("./components/navigation.css");
+@import url("./components/navigation/main-navigation.css");
+@import url("./components/navigation/side-navigation.css");
+
 @import url("./components/holo-card.css");
 @import url("./components/holo-target.css");
 @import url("./components/modern-card.css");
 @import url("./components/glass-button.css");
 @import url("./components/mission-log.css");
+@import url("./components/tech-record.css");
+@import url("./components/skills-dashboard.css");
+@import url("./components/corner-borders.css");
+@import url("./components/glass-panel.css");
+@import url("./components/section-lock.css");
+@import url("./components/expandable-records.css");

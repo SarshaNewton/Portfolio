@@ -1,0 +1,116 @@
+/* =========================================================
+   EXPANDABLE RECORDS
+========================================================= */
+
+.expandable-record {
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+
+    flex-wrap: nowrap;
+}
+
+.expandable-record > .tech-record-logo-container {
+    flex-shrink: 0;
+}
+
+.expandable-record > .flex-item {
+    min-width: 0;
+}
+.expandable-record:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.record-expand-button {
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+
+    padding: 0;
+    border: none;
+    color: rgba(255, 255, 255, 0.7);
+    background: transparent;
+}
+
+
+.record-expand-button svg {
+    width: 16px;
+    height: 16px;
+
+    transition: transform 0.35s ease;
+}
+
+
+/* rotate chevron */
+.expandable-record.expanded .record-expand-button svg {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   HIDDEN CONTENT
+========================================================= */
+.record-extra-inner {
+    overflow: hidden;
+}
+
+.expandable-record.expanded .tech-record-extra-info {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+.expandable-record.expanded .record-extra-inner {
+    padding-top: 16px;
+}
+
+/* =========================================================
+   EXTRA INFORMATION STYLING
+========================================================= */
+.record-label {
+    color: #d84b9b;
+}
+.record-details {
+    padding-left: 16px;
+    font-size: 11px;
+    line-height: 1.7;
+    opacity: 0.75;
+}
+
+.record-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.record-tags span {
+    padding: 4px 8px;
+    font-size: 9px;
+    letter-spacing: 0.05em;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 3px;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+    .record-expand-button {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .record-expand-button {
+        display: none;
+    }
+}

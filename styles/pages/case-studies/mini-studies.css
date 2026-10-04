@@ -1,5 +1,5 @@
 .mini-study h2{
-    color: #FF71C5;
+    color: var(--pink-accent);;
 }
 
 #slide-container{

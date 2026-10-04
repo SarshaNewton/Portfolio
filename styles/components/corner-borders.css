@@ -1,0 +1,234 @@
+.border-corner, .border-angular, .border-crosshair, .border-broken, .border-nodes {
+    position: relative;
+}
+
+
+/* ==========================================================================
+   Corner Border
+   ========================================================================== */
+.border-corner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top left / 30px 2px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top left / 2px 30px no-repeat,
+
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top right / 30px 2px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top right / 2px 30px no-repeat,
+
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom left / 30px 2px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom left / 2px 30px no-repeat,
+
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom right / 30px 2px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom right / 2px 30px no-repeat;
+}
+
+.border-corner.twenty-border::after {
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top left / 20px 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top left / 1px 20px no-repeat,
+
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top right / 20px 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) top right / 1px 20px no-repeat,
+
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom left / 20px 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom left / 1px 20px no-repeat,
+
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom right / 20px 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, 0.531), rgba(255, 255, 255, 0.531)) bottom right / 1px 20px no-repeat;
+}
+
+
+/* ==========================================================================
+   Angular Border
+   ========================================================================== */
+.border-angular {
+    clip-path: polygon(
+        16px 0,
+        100% 0,
+        100% calc(100% - 16px),
+        calc(100% - 16px) 100%,
+        0 100%,
+        0 16px
+    );
+    }
+
+.border-angular::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    clip-path: polygon(
+        12px 0,
+        calc(100% - 12px) 0,
+        100% 12px,
+        100% calc(100% - 12px),
+        calc(100% - 12px) 100%,
+        12px 100%,
+        0 calc(100% - 12px),
+        0 12px
+    );
+
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+/* ==========================================================================
+   Angular Border - Flipped
+   ========================================================================== */
+
+.border-angular.flipped {
+    clip-path: polygon(
+        0 0,
+        calc(100% - 16px) 0,
+        100% 16px,
+        100% 100%,
+        16px 100%,
+        0 calc(100% - 16px)
+    );
+}
+
+.border-angular.flipped::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    clip-path: polygon(
+        0 0,
+        calc(100% - 12px) 0,
+        100% 12px,
+        100% calc(100% - 12px),
+        calc(100% - 12px) 100%,
+        12px 100%,
+        0 calc(100% - 12px),
+        0 12px
+    );
+
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+/* ==========================================================================
+   Border Crosshair
+   ========================================================================== */
+.border-crosshair::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background:
+        /* top left */
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        top 8px left / 22px 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        top left 8px / 1px 22px no-repeat,
+
+        /* top right */
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        top 8px right / 22px 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        top right 8px / 1px 22px no-repeat,
+
+        /* bottom left */
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        bottom 8px left / 22px 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        bottom left 8px / 1px 22px no-repeat,
+
+        /* bottom right */
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        bottom 8px right / 22px 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45))
+        bottom right 8px / 1px 22px no-repeat;
+}
+
+
+/* ==========================================================================
+   Border Broken
+   ========================================================================== */
+.border-broken::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35))
+        top left / 38% 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35))
+        top right / 16% 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35))
+        bottom left / 15% 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35))
+        bottom right / 42% 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35))
+        top left / 1px 25% no-repeat,
+
+        linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35))
+        bottom right / 1px 35% no-repeat;
+}
+
+
+/* ==========================================================================
+   Border Nodes
+   ========================================================================== */
+.border-nodes::before,
+.border-nodes::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+}
+
+.border-nodes::after {
+    inset: 0;
+
+    background:
+        linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
+        top left / 30px 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
+        top right / 30px 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
+        bottom left / 30px 1px no-repeat,
+
+        linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
+        bottom right / 30px 1px no-repeat;
+}
+
+.border-nodes::before {
+    inset: -2px;
+
+    background:
+        radial-gradient(circle, #d84b9b 0 2px, transparent 3px)
+        top left / 6px 6px no-repeat,
+
+        radial-gradient(circle, rgba(255,255,255,.8) 0 2px, transparent 3px)
+        top right / 6px 6px no-repeat,
+
+        radial-gradient(circle, rgba(255,255,255,.8) 0 2px, transparent 3px)
+        bottom left / 6px 6px no-repeat,
+
+        radial-gradient(circle, #d84b9b 0 2px, transparent 3px)
+        bottom right / 6px 6px no-repeat;
+}

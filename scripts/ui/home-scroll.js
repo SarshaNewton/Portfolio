@@ -95,13 +95,24 @@ export function initHomeScroll() {
             );
 
 
-        const earthProgress =
-            mapProgress(
-                progress,
-                0.08,
-                0.96
-            );
+        /* ----------------------------------------------------------
+           EARTH
+           Continuous movement with smooth acceleration/deceleration
+           ---------------------------------------------------------- */
 
+        const rawEarthProgress =
+            progress;
+
+        const earthProgress =
+            rawEarthProgress *
+            rawEarthProgress *
+            (3 - 2 * rawEarthProgress);
+
+
+        /* ----------------------------------------------------------
+           TEXT
+           Still gets its own timing window
+           ---------------------------------------------------------- */
 
         const textProgress =
             mapProgress(
@@ -110,6 +121,11 @@ export function initHomeScroll() {
                 0.78
             );
 
+
+        /* ----------------------------------------------------------
+           HANDOFF
+           Fade into featured projects near the end
+           ---------------------------------------------------------- */
 
         const handoffProgress =
             mapProgress(
@@ -235,21 +251,34 @@ export function initHomeScroll() {
             )`;
     }
 
+
     /* ==============================================================
        Archive Landing
        ============================================================== */
+
     function unHideArchiveLanding() {
-       if (activeProject === 3) {
-            archiveLanding.classList.add('is-visible');
+
+        if (activeProject === 3) {
+
+            archiveLanding.classList.add(
+                'is-visible'
+            );
+
         } else {
-            archiveLanding.classList.remove('is-visible');
+
+            archiveLanding.classList.remove(
+                'is-visible'
+            );
         }
     }
+
+
     /* ==============================================================
        Main Update
        ============================================================== */
 
     function update() {
+
         updateHero();
         updateProjects();
         unHideArchiveLanding();
@@ -304,7 +333,6 @@ export function initHomeScroll() {
             activeProject = -1;
 
             requestUpdate();
-            
         }
     );
 

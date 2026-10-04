@@ -1,0 +1,448 @@
+/* ==========================================================================
+   GlobalOver-writes
+   ========================================================================== */
+#nav{
+    position: sticky;
+    top: 0;
+    background: linear-gradient(to bottom, 
+            rgba(11, 0, 18, 0.96) 0%, 
+            rgba(11, 0, 18, 0.661) 72%, 
+            rgba(11, 0, 18, 0.25) 88%, 
+            rgba(11, 0, 18, 0) 100%
+    );
+}
+
+.flex-container-column{
+    gap: 20px;
+}
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+#hero-container {
+    margin: 0px;
+}
+#hero-image-container {
+    position: relative;
+    overflow: hidden;
+
+    width: fit-content;
+    height: fit-content;
+
+    max-width: 300px;
+
+    align-self: start;
+    justify-self: start;
+
+    line-height: 0;
+}
+
+#hero-image {
+    width: 300px;
+    min-width: 300px;
+    height: auto;
+
+    display: block;
+    transition:
+        transform 0.5s ease,
+        filter 0.5s ease;
+}
+
+#hero-text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+#hero-text-container h2{
+    margin: 0;
+    line-height: 1;
+}
+
+#hero-text-container p{
+    margin: 0;
+}
+
+#hero-location{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+#contact-info-container .meta-title, #current-mission-container .meta-title{
+    color: var(--orange);
+}
+#contact-info-logo-container{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+#contact-info-logo-container .tech-record-logo-container{
+    width: 40px;
+    height: auto;
+}
+#contact-info-logo-container .tech-record-logo-container .tech-record-logo{
+    width: 40px;
+    height: auto;
+}
+
+#current-mission-container, #contact-info-container{
+    gap: 5px;
+}
+
+#current-mission p, #contact-info p{
+    margin: 0;
+}
+#current-mission{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+#current-mission span{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.align-items-stretch > .tech-record {
+    height: auto;
+}
+
+.align-items-stretch > .mission-log {
+    height: auto;
+}
+
+.align-items-stretch > .skills-log {
+    height: auto;
+    min-height: 0;
+}
+/* ==========================================================================
+   Hero Image Glitch
+   ========================================================================== */
+
+#hero-image-container {
+    position: relative;
+}
+
+
+/* Keeps the glitch contained to the actual image */
+.hero-glitch {
+    position: relative;
+
+    width: 300px;
+
+    overflow: hidden;
+    line-height: 0;
+}
+
+
+#hero-image {
+    position: relative;
+
+    width: 100%;
+    height: auto;
+
+    display: block;
+
+    z-index: 1;
+}
+
+
+/* Duplicate colour channels */
+.hero-glitch-layer {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    z-index: 2;
+}
+
+
+/* Cyan channel */
+.glitch-cyan {
+    filter:
+        sepia(1)
+        saturate(8)
+        hue-rotate(125deg)
+        brightness(1.15);
+
+    mix-blend-mode: screen;
+}
+
+
+/* Red / magenta channel */
+.glitch-red {
+    filter:
+        sepia(1)
+        saturate(10)
+        hue-rotate(300deg)
+        brightness(1.05);
+
+    mix-blend-mode: screen;
+}
+
+
+/* ==========================================================================
+   Hover
+   ========================================================================== */
+
+.hero-glitch:hover #hero-image {
+    animation: glitch-base 0.75s steps(1, end);
+}
+
+
+.hero-glitch:hover .glitch-cyan {
+    opacity: 0.65;
+
+    animation:
+        glitch-cyan 0.75s steps(1, end);
+}
+
+
+.hero-glitch:hover .glitch-red {
+    opacity: 0.55;
+
+    animation:
+        glitch-red 0.75s steps(1, end);
+}
+
+
+/* ==========================================================================
+   Main image displacement
+   ========================================================================== */
+
+@keyframes glitch-base {
+
+    0%,
+    100% {
+        transform: translate(0);
+        clip-path: inset(0 0 0 0);
+    }
+
+    15% {
+        transform: translate(-2px, 0);
+        clip-path: inset(8% 0 65% 0);
+    }
+
+    30% {
+        transform: translate(3px, 0);
+        clip-path: inset(48% 0 30% 0);
+    }
+
+    45% {
+        transform: translate(-3px, 0);
+        clip-path: inset(70% 0 12% 0);
+    }
+
+    60% {
+        transform: translate(2px, 0);
+        clip-path: inset(28% 0 52% 0);
+    }
+
+    75% {
+        transform: translate(-1px, 0);
+        clip-path: inset(58% 0 22% 0);
+    }
+
+    90% {
+        transform: translate(2px, 0);
+        clip-path: inset(16% 0 62% 0);
+    }
+}
+
+
+/* ==========================================================================
+   Cyan slices
+   ========================================================================== */
+
+@keyframes glitch-cyan {
+
+    0%,
+    100% {
+        transform: translate(0);
+        clip-path: inset(0 0 100% 0);
+    }
+
+    12% {
+        transform: translate(-8px, 0);
+        clip-path: inset(10% 0 72% 0);
+    }
+
+    27% {
+        transform: translate(6px, 0);
+        clip-path: inset(44% 0 38% 0);
+    }
+
+    43% {
+        transform: translate(-10px, 0);
+        clip-path: inset(66% 0 16% 0);
+    }
+
+    61% {
+        transform: translate(7px, 0);
+        clip-path: inset(30% 0 52% 0);
+    }
+
+    79% {
+        transform: translate(-5px, 0);
+        clip-path: inset(78% 0 8% 0);
+    }
+
+    92% {
+        transform: translate(4px, 0);
+        clip-path: inset(18% 0 68% 0);
+    }
+}
+
+
+/* ==========================================================================
+   Red slices
+   ========================================================================== */
+
+@keyframes glitch-red {
+
+    0%,
+    100% {
+        transform: translate(0);
+        clip-path: inset(100% 0 0 0);
+    }
+
+    8% {
+        transform: translate(7px, 0);
+        clip-path: inset(22% 0 62% 0);
+    }
+
+    24% {
+        transform: translate(-6px, 0);
+        clip-path: inset(55% 0 26% 0);
+    }
+
+    39% {
+        transform: translate(10px, 0);
+        clip-path: inset(8% 0 76% 0);
+    }
+
+    55% {
+        transform: translate(-8px, 0);
+        clip-path: inset(72% 0 12% 0);
+    }
+
+    72% {
+        transform: translate(5px, 0);
+        clip-path: inset(38% 0 44% 0);
+    }
+
+    88% {
+        transform: translate(-4px, 0);
+        clip-path: inset(62% 0 20% 0);
+    }
+}
+/* ==========================================================================
+   Experience Section
+   ========================================================================== */
+#experience-container .flex-container-row{
+    margin: 0;
+}
+
+#experience-container p {
+    margin: 0;
+    height: auto;
+}
+
+#experience-container .record-label:not(:first-child) {
+    margin-top: 16px;
+}
+
+/* ==========================================================================
+   Education Section
+   ========================================================================== */
+#education-container .flex-container-row{
+    margin: 0;
+}
+
+#education-container p {
+    margin: 0;
+    height: auto;
+}
+
+#education-container .record-label:not(:first-child) {
+    margin-top: 16px;
+}
+
+/* =========================================================
+   TABLET / SMALL DESKTOP
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    #hero-info {
+        flex-wrap: nowrap;
+    }
+
+    #hero-additional-info {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    #contact-info-container {
+        width: auto;
+        flex: 0 0 165px;
+        min-width: 165px;
+    }
+
+    #current-mission-container {
+        width: auto;
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    #contact-info-logo-container {
+        flex-wrap: nowrap;
+    }
+}
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    #hero-info, #hero-additional-info {
+        flex-wrap: wrap;
+    }
+
+    #contact-info-container,
+    #current-mission-container {
+        width: 100%;
+        flex: 0 0 100%;
+        min-width: 0;
+    }
+    #contact-info-container{
+        width: 100%;
+    }
+    #contact-info-logo-container{
+        justify-content:space-between;
+    }
+    #contact-info-logo-container .tech-record-logo-container{
+        width: 50px;
+        height: auto;
+    }
+
+    #experience-container, #education-container{
+        gap: 30px;
+    }
+    #experience-container .glass-panel, #education-container .glass-panel{
+        align-items: center;
+    }
+}

@@ -3,59 +3,796 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>About Sarsha</title>
-        <meta name="description" content="Learn more about Sarsha, a passionate developer from Grenada.">
+        <title>Sarsha Newton | Product Designer</title>
+        <meta name="description" content="Sarsha Newton is a product designer and creative technologist. Explore her portfolio showcasing innovative designs, prototypes, and case studies.">
         <link rel="icon" type="image/x-icon" href="assets/icons/logo.ico">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles/main.css">
         <link rel="stylesheet" href="styles/pages/about.css">
-        <link rel="preload" href="fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     </head>
+
     <body id="about" class="about">
-        <canvas id="starCanvas"
-            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
-        </canvas>
+        <section id="main">
+            <!-- =====================================================
+             BACKGROUND
+             ===================================================== -->
+            <div id="background">
+                <video
+                    class="video-background"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="auto"
+                    poster="assets/images/backgrounds/movingstars-poster.webp"
+                >
+                    <source
+                        src="assets/videos/backgrounds/movingstars.mp4"
+                        type="video/mp4"
+                    >
+                </video>
+                <div class="nebula-texture"></div>
+                <div class="gradient"></div>
+            </div>
 
-        <!-- Go Back -->
-        <div id="menu">
-            <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
-                <img src="assets/Avatar.png" alt="Open menu"/>
-            </button>
-        </div>
+            <link
+                rel="preload"
+                as="image"
+                href="assets/images/backgrounds/movingstars-poster.webp"
+            >
 
-        <aside id="side-nav" hidden role="dialog" aria-modal="true" aria-labelledby="menu-button">
-            <div class="click-collector" hidden></div>
-            <div id="side-nav-panel">
-                <div id="close-menu" hidden>
-                    <button id="close-button" aria-label="Close menu">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#ffffff" width="28" height="28" class="size-4">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
-                        </svg>
-                    </button>
+            <div id="nav">
+                <div id="nav-logo">
+                    <a href="index.html">
+                        <img src="assets/images/avatars/avatar.webp" alt="Logo Icon">
+                    </a>
+                    <p>Sarsha Newton • Product Designer</p>
                 </div>
-                <div id="panel-inner">
-                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
-                    <a class="side-nav-item" href="about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+
+                <div id="nav-menu">
+                    <a href="index.html">
+                        <div class="nav-item">
+                            <p>Projects</p>
+                        </div>
+                    </a>
+
+                    <a href="about.html">
+                        <div class="nav-item-active">
+                            <p>About</p>
+                        </div>
+                    </a>
                 </div>
-                <!-- Background inside panel -->
-                <div >
-                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="assets/MovingStars-poster.png">
-                        <source src="assets/MovingStars.mp4" type="video/mp4" />
-                    </video>
-                    <div class="gradient"></div>
+                <button id="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                    <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+                </button>
+                <div id="mobile-nav-panel">
+                    <a href="index.html">
+                        <div class="mobile-nav-item">
+                            <span>Projects</span>
+                        </div>
+                    </a>
+
+                    <a href="about.html">
+                        <div class="mobile-nav-item">
+                            <span>About</span>
+                        </div>
+                    </a>
+
                 </div>
             </div>
-        </aside>        
 
-        <div id="slide-container">
-           
-        </div>
+            <div class="tech-record-container">
+                <!-- Hero Section -->
+                <div id="hero-container" class="flex-container-row align-items-stretch">
+                    <div class="tech-record eighty-width mission-log">
+                        <div class="tech-record-header">
+                            <p class="meta-title">Personnel Record // 001</p>
+                            <p class="meta-title">File Status: Declassified</p>
+                        </div>
 
-        <script src="scripts/ui/sparkle-on-click.js"></script>
-        <script src="scripts/navigation/side-menu.js" type="module"></script>
+                        <div id="hero-info" class="flex-container-row">
+                            <div id="hero-image-container" class="border-crosshair">
+                                <div class="hero-glitch">
+                                    <img id="hero-image" src="assets/images/projects/about-page/sarsha-shades-bw.webp" alt="Picture of Sarsha">
+                                    <img class="hero-glitch-layer glitch-cyan" src="assets/images/projects/about-page/sarsha-shades-bw.webp" aria-hidden="true" alt="">
+                                    <img class="hero-glitch-layer glitch-red" src="assets/images/projects/about-page/sarsha-shades-bw.webp" aria-hidden="true" alt="">
+                                </div>
+                            </div>
+                            
+                            <div class="flex-container-column flex-item">
+                                <div id="hero-text-container">
+                                    <h2>Sarsha Newton</h2>
+                                    <p>Product Designer bridging HCI, emerging interaction and development by crafting out of this world experiences.</p>
+                                    <p id="hero-location">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin preview-icon"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> 
+                                        Stockholm, Sweden  
+                                    </p>                     
+                                </div>
+                                
+                                <div id="hero-additional-info" class="flex-container-row align-items-start">
+                                    <div id="contact-info-container" class="flex-container-column twenty-width">
+                                        <p class="meta-title">CONTACT INFO</p>
+                                        <div id="contact-info-logo-container">
+                                            <a href="https://www.linkedin.com/in/sarsha" target="_blank" rel="noopener noreferrer" class="tech-record-logo-container border-broken">
+                                                <img src="assets/images/logos/linkedin-logo.webp" alt="LinkedIn" class="tech-record-logo">
+                                            </a>
+
+                                            <a href="https://github.com/SarshaNewton" target="_blank" rel="noopener noreferrer" class="tech-record-logo-container border-broken">
+                                                <img src="assets/images/logos/github-logo.webp" alt="GitHub" class="tech-record-logo">
+                                            </a>
+
+                                            <a href="mailto:hey.sarsha@gmail.com" class="tech-record-logo-container border-broken">
+                                                <img src="assets/images/logos/gmail-logo.webp" alt="Email" class="tech-record-logo">
+                                            </a>
+                                        </div>
+                                    </div>
+
+                                    <div id="current-mission-container" class="flex-container-column flex-item">
+                                        <p class="meta-title">CURRENT MISSION</p>
+                                        <div id="current-mission">
+                                            <p>MSc in Human-Computer Interaction and Design with XR</p>
+                                            <span>
+                                                <p class="font-12">KTH, Stockholm -> Twente, Enschede</p>
+                                                <p class="font-12 italic">2026 - 2028</p>
+                                            </span>
+                                        </div>                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tech-record flex-item mission-log skills-log">
+                        <div class="skills-log-inner">
+                            <!-- HEADER -->
+                            <div class="tech-record-header">
+                                <p class="meta-title">CAPABILITY SYSTEM</p>
+                                <div class="skills-log-status">
+                                    <span>ONLINE</span>
+                                </div>
+                            </div>
+
+                            <!-- DASHBOARD BODY -->
+                            <div class="skills-dashboard">
+                                <!-- LEFT: SKILL MAP -->
+                                <div class="skills-map">
+                                <svg
+                                    class="skills-map-lines"
+                                    viewBox="0 0 200 260"
+                                    preserveAspectRatio="none"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        class="skills-s-path"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="8"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        d="
+                                            M 155 12
+                                            L 50 60
+                                            L 160 180
+                                            L 45 230
+                                        "
+                                    ></path>
+                                </svg>
+
+
+                                    <button
+                                        class="skills-map-node skills-map-node-center active"
+                                        data-skill="product"
+                                        type="button"
+                                        aria-label="Product Design"
+                                    >
+                                        <span class="skills-node-dot"></span>
+                                        <span>PRODUCT</span>
+                                    </button>
+
+                                    <button
+                                        class="skills-map-node skills-map-node-top"
+                                        data-skill="research"
+                                        type="button"
+                                        aria-label="User Research"
+                                    >
+                                        <span class="skills-node-dot"></span>
+                                        <span>RESEARCH</span>
+                                    </button>
+
+                                    <button
+                                        class="skills-map-node skills-map-node-left"
+                                        data-skill="development"
+                                        type="button"
+                                        aria-label="Development"
+                                    >
+                                        <span class="skills-node-dot"></span>
+                                        <span>DEV</span>
+                                    </button>
+
+                                    <button
+                                        class="skills-map-node skills-map-node-bottom-right"
+                                        data-skill="xr"
+                                        type="button"
+                                        aria-label="HCI and XR"
+                                    >
+                                        <span class="skills-node-dot"></span>
+                                        <span>HCI/XR</span>
+                                    </button>
+
+                                    <button
+                                        class="skills-map-node skills-map-node-bottom-left"
+                                        data-skill="making"
+                                        type="button"
+                                        aria-label="Making"
+                                    >
+                                        <span class="skills-node-dot"></span>
+                                        <span>MAKING</span>
+                                    </button>
+
+                                    <button
+                                        class="skills-map-node skills-map-node-right"
+                                        data-skill="visual"
+                                        type="button"
+                                        aria-label="Visual Design"
+                                    >
+                                        <span class="skills-node-dot"></span>
+                                        <span>VISUAL</span>
+                                    </button>
+                                </div>
+
+
+                                <!-- RIGHT: READOUT -->
+                                <div class="skills-readout">
+                                    <div class="skills-readout-heading">
+                                        <div>
+                                            <p class="meta-title">ACTIVE MODULE</p>
+                                            <h3 id="skill-title">Product Design</h3>
+                                        </div>
+                                        <span id="skill-number">01</span>
+                                    </div>
+
+                                    <div id="skill-list"class="skills-readout-list">
+                                        <span>Interaction Design</span>
+                                        <span>UX/UI Design</span>
+                                        <span>Prototyping</span>
+                                    </div>
+
+                                    <div class="skills-readout-projects">
+                                        <p class="meta-title">DEPLOYED IN</p>
+                                        <div id="skill-projects">
+                                            <span>FADE;</span>
+                                            <span>HAUFE</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- BOTTOM SYSTEM READOUT -->
+                            <div class="skills-system-log">
+
+                                <span class="skills-system-arrow">
+                                    &gt;
+                                </span>
+
+                                <span id="skills-system-text">
+                                    PRODUCT DESIGN MODULE LOADED
+                                </span>
+
+                                <span class="skills-system-cursor"></span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="flex-container-row align-items-stretch">
+                    <!-- Experience -->
+                    <div id="experience-container" class="tech-record mission-log locked-section">
+                        <!-- LOCK OVERLAY -->
+                        <button class="section-lock-overlay" type="button">
+                            <div class="section-lock-content">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="16" r="1"/>
+                                    <rect x="3" y="10" width="18" height="12" rx="2"/>
+                                    <path d="M7 10V7a5 5 0 0 1 10 0v3"/>
+                                </svg>
+
+                                <div>
+                                    <p class="section-lock-title">RESTRICTED ACCESS</p>
+                                    <p class="section-lock-subtitle">Click to decrypt personnel records</p>
+                                </div>
+                            </div>
+                        </button>
+
+                        <div class="tech-record-header">
+                            <p class="meta-title">Experience</p>
+                            <p class="meta-title">[5 Missions]</p>
+                        </div>
+
+                        <!-- ESN -->
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/esn-logo-white.webp" alt="ESN Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Events Manager & Interim Web Admin</b> - ESN Timișoara</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Feb 2025 - June 2026</p>
+                                            <p class="font-12">Timișoara, Romania</p>
+                                        </span>
+                                    </div>
+
+                                    <button class="record-expand-button" type="button" aria-label="Expand record">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+
+                                        <p class="meta-title record-label">MISSION BRIEF</p>
+
+                                        <p class="font-12">
+                                            Led event operations and digital initiatives for an international student organisation,
+                                            combining event design, volunteer coordination, process improvement and web administration.
+                                        </p>
+
+
+                                        <p class="meta-title record-label">CONTRIBUTIONS</p>
+
+                                        <ul class="record-details">
+                                            <li>Planned and delivered more than 85 social, cultural and student-integration events.</li>
+                                            <li>Coordinated volunteer teams of approximately 15–30 people across event planning and execution.</li>
+                                            <li>Introduced feedback surveys and post-event reviews to improve future programming and internal processes.</li>
+                                            <li>Led the migration and restructuring of ESN Timișoara’s website, reorganising information architecture, navigation and content.</li>
+                                            <li>Built small internal tools to reduce repetitive administrative work and streamline team workflows.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>Event Design</span>
+                                            <span>Leadership</span>
+                                            <span>UX</span>
+                                            <span>Web</span>
+                                            <span>Operations</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- HAUFE -->
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/haufe-logo.webp" alt="Haufe Logo" class="tech-record-logo"
+                                >
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>UX Intern</b> - Haufe Group Romania</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Nov 2024 - May 2025</p>
+                                            <p class="font-12">Timișoara, Romania</p>
+                                        </span>
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">MISSION BRIEF</p>
+                                        <p class="font-12">
+                                            Worked at the intersection of UX and full-stack development on internal business tools,
+                                            taking features from requirements and interface design through implementation.
+                                        </p>
+                                        
+                                        <p class="meta-title record-label">CONTRIBUTIONS</p>
+                                        <ul class="record-details">
+                                            <li>Conducted user and stakeholder research to establish requirements and identify workflow pain points.</li>
+                                            <li>Created wireframes and interactive prototypes to explore and communicate design solutions.</li>
+                                            <li>Designed interfaces with usability and consistency across internal workflows in mind.</li>
+                                            <li>Implemented product features using Laravel, Filament, Livewire, Alpine and Tailwind.</li>
+                                            <li>Iterated on solutions based on stakeholder feedback and technical constraints.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>UX/UI</span>
+                                            <span>Laravel</span>
+                                            <span>Filament</span>
+                                            <span>Livewire</span>
+                                            <span>Alpine</span>
+                                            <span>Tailwind</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Creative Fabrica -->
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class ="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/creative-fabrica-logo.webp" alt="Creative Fabrica Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Marketplace Coordinator</b> - Creative Fabrica</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Sep 2022 - Aug 2023</p>
+                                            <p class="font-12">Remote, Romania</p>
+                                        </span>                            
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">MISSION BRIEF</p>
+                                        <p class="font-12">
+                                            Supported the operation of a large digital marketplace by coordinating content,
+                                            maintaining catalogue quality and helping keep marketplace information accurate and organised.
+                                        </p>
+
+
+                                        <p class="meta-title record-label">CONTRIBUTIONS</p>
+                                        <ul class="record-details">
+                                            <li>Coordinated marketplace content and digital product information across the platform.</li>
+                                            <li>Reviewed listings for consistency, quality and adherence to marketplace requirements.</li>
+                                            <li>Managed high-volume administrative workflows while maintaining accuracy across product data.</li>
+                                            <li>Worked across internal systems and processes supporting marketplace operations.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>Marketplace</span>
+                                            <span>Operations</span>
+                                            <span>Content</span>
+                                            <span>Data</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cell & Beats -->
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class ="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/cell&beats-logo.webp" alt="Cell & Beats Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Sales Representative</b> - Cell & Beats</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Part-time: Aug 2018 - Oct 2021</p>
+                                            <p class="font-12">St. George, Grenada</p>
+                                        </span>
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">MISSION BRIEF</p>
+                                        <p class="font-12">
+                                            Worked in customer-facing technology retail, helping customers evaluate products,
+                                            troubleshoot issues and select solutions suited to their needs.
+                                        </p>
+
+
+                                        <p class="meta-title record-label">CONTRIBUTIONS</p>
+                                        <ul class="record-details">
+                                            <li>Advised customers on consumer technology products based on their needs and budget.</li>
+                                            <li>Explained technical product differences in clear, accessible language.</li>
+                                            <li>Supported customers with basic troubleshooting and product setup.</li>
+                                            <li>Developed strong customer communication, sales and problem-solving skills in a fast-paced retail environment.</li>
+                                        </ul>
+
+
+                                        <div class="record-tags">
+                                            <span>Customer Experience</span>
+                                            <span>Sales</span>
+                                            <span>Technology</span>
+                                            <span>Communication</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Infinity Grenada -->
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class ="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/infinity-grenada-logo.webp" alt="Infinity Grenada Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Database Administrator</b> - Infinity Grenada</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Part-time: Nov 2020 - Oct 2021</p>
+                                            <p class="font-12">St. George, Grenada</p>
+                                        </span>
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">MISSION BRIEF</p>
+                                        <p class="font-12">
+                                            Designed and built a company-wide database, ensuring data accuracy and integrity while keeping
+                                            internal information accurate, structured, and easily accessible.
+                                        </p>
+
+                                        <p class="meta-title record-label">CONTRIBUTIONS</p>
+                                        <ul class="record-details">
+                                            <li>Built an internal database using Microsoft Access</li>
+                                            <li>Collaborated with stakeholders to identify data needs and requirements.</li>
+                                            <li>Reviewed records for completeness, consistency and accuracy.</li>
+                                            <li>Developed early experience working with structured data and internal information systems.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>Databases</span>
+                                            <span>Data Management</span>
+                                            <span>Administration</span>
+                                            <span>Information Systems</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Education -->
+                    <div id="education-container" class="tech-record mission-log locked-section">
+                        <!-- LOCK OVERLAY -->
+                        <button class="section-lock-overlay" type="button">
+                            <div class="section-lock-content">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="16" r="1"/>
+                                    <rect x="3" y="10" width="18" height="12" rx="2"/>
+                                    <path d="M7 10V7a5 5 0 0 1 10 0v3"/>
+                                </svg>
+
+                                <div>
+                                    <p class="section-lock-title">RESTRICTED ACCESS</p>
+                                    <p class="section-lock-subtitle">Click to decrypt personnel records</p>
+                                </div>
+                            </div>
+                        </button>
+
+                        <div class="tech-record-header">
+                            <p class="meta-title">Education</p>
+                            <p class="meta-title">[4 Entries]</p>
+                        </div>
+
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class ="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/eit-logo.png" alt="ESN Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Master of Science</b> - Human Computer Interaction and Design with Extended Reality</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Aug 2026 - May 2028</p>
+                                            <p class="font-12">KTH Royal Institute of Technology, Sweden & University of Twente, Netherlands</p>
+                                        </span>
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">PROGRAM BRIEF</p>
+                                        <p class="font-12">
+                                            Two-year EIT Digital master’s programme focused on human-computer interaction,
+                                            interaction design and emerging immersive technologies, studied across KTH Royal
+                                            Institute of Technology and the University of Twente.
+                                        </p>
+
+
+                                        <p class="meta-title record-label">FOCUS AREAS</p>
+                                        <ul class="record-details">
+                                            <li>Human-computer interaction and interaction design.</li>
+                                            <li>Extended reality and emerging interactive technologies.</li>
+                                            <li>User research, prototyping and evaluation of interactive systems.</li>
+                                            <li>Exploration of AI-supported design workflows and new forms of human-computer interaction.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>HCI</span>
+                                            <span>XR</span>
+                                            <span>Interaction Design</span>
+                                            <span>User Research</span>
+                                            <span>Prototyping</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class ="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/uvt-logo.webp" alt="ESN Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Bachelor of Science</b> - Computer Science</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Oct 2022 - July 2026</p>
+                                            <p class="font-12">Universitatea de Vest din Timișoara, Romania</p>
+                                        </span>
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">PROGRAM BRIEF</p>
+                                        <p class="font-12">
+                                            Computer Science degree combining software development and technical foundations
+                                            with an increasing focus on user experience, interface design and product development.
+                                        </p>
+
+
+                                        <p class="meta-title record-label">FOCUS AREAS</p>
+                                        <ul class="record-details">
+                                            <li>Software engineering, web development and database systems.</li>
+                                            <li>Human-computer interaction and user-centred interface design.</li>
+                                            <li>Designed and developed FADE, a secure AI-assisted email client, as the bachelor thesis project.</li>
+                                            <li>Combined UX research, usability testing, AI-assisted features and email security concepts in a full-stack product.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>Computer Science</span>
+                                            <span>UX/UI</span>
+                                            <span>Web Development</span>
+                                            <span>AI</span>
+                                            <span>Security</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class ="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/tamcc-logo.webp" alt="ESN Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Associate Degree</b> - Information Technology</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Aug 2018 - May 2020</p>
+                                            <p class="font-12">T.A. Marryshow Community College, Grenada</p>
+                                        </span>
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">PROGRAM BRIEF</p>
+                                        <p class="font-12">
+                                            Foundational programme in information technology covering computing,
+                                            software, databases and digital systems.
+                                        </p>
+
+                                        <p class="meta-title record-label">FOCUS AREAS</p>
+                                        <ul class="record-details">
+                                            <li>Programming and computational problem solving.</li>
+                                            <li>Database and information systems fundamentals.</li>
+                                            <li>Web and general computing technologies.</li>
+                                            <li>Technical foundations that later developed into computer science and product design work.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>Information Technology</span>
+                                            <span>Programming</span>
+                                            <span>Databases</span>
+                                            <span>Web</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-container-row glass-panel expandable-record">
+                            <div class ="tech-record-logo-container border-broken">
+                                <img src="assets/images/logos/google-logo.webp" alt="ESN Logo" class="tech-record-logo">
+                            </div>
+
+                            <div class="flex-item">
+                                <div class="tech-record-main">
+                                    <div>
+                                        <p class="font-14"><b>Certification</b> - UX Design Professional Certificate</p>
+                                        <span class="tech-record-subtext">
+                                            <p class="font-12">Jun 2025</p>
+                                            <p class="font-12">Google</p>
+                                        </span>
+                                    </div>
+                                    <button class="record-expand-button" type="button" aria-label="Expand record" aria-expanded="false">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                    </button>
+                                </div>
+
+                                <div class="tech-record-extra-info">
+                                    <div class="record-extra-inner">
+                                        <p class="meta-title record-label">PROGRAM BRIEF</p>
+                                        <p class="font-12">
+                                            Professional UX design programme covering the end-to-end user-centred design
+                                            process from research and problem definition through prototyping and usability testing.
+                                        </p>
+
+                                        <p class="meta-title record-label">FOCUS AREAS</p>
+                                        <ul class="record-details">
+                                            <li>User research and problem definition.</li>
+                                            <li>Personas, user journeys and information architecture.</li>
+                                            <li>Wireframing and interactive prototyping.</li>
+                                            <li>Usability testing and iterative design.</li>
+                                            <li>Accessible and responsive interface design.</li>
+                                        </ul>
+
+                                        <div class="record-tags">
+                                            <span>UX Research</span>
+                                            <span>UX/UI</span>
+                                            <span>Prototyping</span>
+                                            <span>Usability Testing</span>
+                                            <span>Accessibility</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- =========================================================
+            CUSTOM CURSOR
+            ========================================================= -->
+        <div class="custom-cursor"><span></span></div>
+
+        <!-- =========================================================
+            SCRIPTS
+            ========================================================= -->
+        <script type="module" src="scripts/base.js"></script>
+        <script type="text/javascript" src="scripts/projects/about.js"></script>
     </body>
 </html>

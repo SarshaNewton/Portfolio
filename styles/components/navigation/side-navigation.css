@@ -1,0 +1,123 @@
+/* =========================================================
+   MENU BUTTON
+========================================================= */
+
+#menu {
+    position: fixed;
+    right: 50px;
+    bottom: 20px;
+
+    z-index: 999;
+
+    will-change: transform;
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+#menu:hover {
+    transform: scale(1.1);
+}
+
+#menu img {
+    width: 100px;
+}
+/* =========================================================
+   SIDE NAV
+========================================================= */
+
+#side-nav {
+    position: fixed;
+
+    z-index: 0;
+
+    width: 100%;
+    height: 100%;
+
+    transition: transform 1s ease;
+}
+
+#side-nav-panel {
+    position: absolute;
+    right: 0;
+
+    width: 20%;
+    height: 100%;
+
+    color: white;
+
+    box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.18);
+}
+
+#panel-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+
+    gap: 40px;
+}
+
+
+/* =========================================================
+   CLICK COLLECTORS
+========================================================= */
+
+.click-collector {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+}
+
+#side-nav .click-collector {
+    position: relative;
+
+    z-index: 0;
+
+    height: auto;
+}
+
+
+/* =========================================================
+   SIDE NAV ITEMS
+========================================================= */
+
+.side-nav-item {
+    transition: transform 0.3s ease;
+}
+
+.side-nav-item:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+@media (max-width: 1000px) {
+     #side-nav-panel {
+        position: absolute;
+        bottom: -25%;
+
+        width: 100%;
+        height: 25%;
+
+        padding: 0;
+
+        will-change: transform;
+
+        transition: transform 1s ease;
+    }
+
+    #panel-inner {
+        flex-direction: row;
+
+        justify-content: space-around;
+    }
+}

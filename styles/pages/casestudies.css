@@ -53,10 +53,10 @@ section{
     font-weight: bold;
     color: rgb(97, 97, 97);
 }
-.flex-container, .flex-containerd, .paragraph, .tools-container{
+.flex-container-row, .paragraph, .tools-container{
     margin-bottom: 120px;
 }
-#prob-solution.flex-containerd{
+#prob-solution.flex-container-row{
     margin-bottom: 0px;
 }
 .role-snapshot{
@@ -288,6 +288,9 @@ section{
         width: clamp(150px, 45%, 500px); /* scale between 150px and 500px */
         height: auto;
     }
+    .flex-container-row{
+        flex-direction: column;
+    }
 }
 @media (max-width: 768px) {
     .double-up{
@@ -301,7 +304,7 @@ section{
     #prob-solution{
         padding: 0px 10px;
     }
-    .flex-container, .flex-containerd, .centered-container, .wireframes, .paragraph{
+    .flex-container-row, .centered-container, .wireframes, .paragraph{
          padding: 0px 10px;
     }
     .rounded{
