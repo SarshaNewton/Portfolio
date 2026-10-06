@@ -15,7 +15,7 @@ if (!token) {
 
 } else {
     restrictedAccess.style.display = 'none';
-    tokenContent.style.display = 'flex';
+    tokenContent.style.display = '';
 
     fileStatuses.forEach(status => {
         status.textContent = 'File Status: Token Unlocked';
