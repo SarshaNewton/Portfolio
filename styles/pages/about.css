@@ -22,6 +22,12 @@
 #hero-container {
     margin: 0px;
 }
+#hero-info > .flex-container-column{
+    gap: 40px;
+}
+#hero-additional-info {
+    gap: 20px;
+}
 #hero-image-container {
     position: relative;
     overflow: hidden;
@@ -29,6 +35,7 @@
     width: fit-content;
     height: fit-content;
 
+    min-width: 300px;
     max-width: 300px;
 
     align-self: start;
@@ -51,7 +58,7 @@
 #hero-text-container {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 10px;
 }
 #hero-text-container h2{
     margin: 0;
@@ -60,6 +67,7 @@
 
 #hero-text-container p{
     margin: 0;
+    font-size: 14px;
 }
 
 #hero-location{
@@ -381,7 +389,11 @@
 /* =========================================================
    TABLET / SMALL DESKTOP
 ========================================================= */
-
+@media (max-width: 1032px) {
+  #contact-info-container {
+    flex: 1 1 500px;
+  }
+}
 @media (max-width: 1000px) {
 
     #hero-info {
@@ -415,9 +427,24 @@
 /* =========================================================
    MOBILE
 ========================================================= */
-
+@media (max-width: 768px) {
+    #hero-additional-info {
+        flex-direction: column;
+    }
+    #hero-image-container{
+        width: 275px;
+        min-width: 275px;
+    }
+    #contact-info-container {
+        width: auto;
+        flex: 0 0 50px;
+        min-width: 50px;
+    }
+}
 @media (max-width: 600px) {
-
+    #hero-additional-info {
+        flex-direction: row;
+    }
     #hero-info, #hero-additional-info {
         flex-wrap: wrap;
     }
@@ -433,6 +460,7 @@
     }
     #contact-info-logo-container{
         justify-content:space-between;
+        flex-direction: row;
     }
     #contact-info-logo-container .tech-record-logo-container{
         width: 50px;

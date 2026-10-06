@@ -3,12 +3,15 @@
 @import url("./base/global.css");
 @import url("./base/cursor.css");
 
+@import url("./base/zoom-inspector.css");
+
 @import url("./components/navigation/main-navigation.css");
 @import url("./components/navigation/side-navigation.css");
 
 @import url("./components/holo-card.css");
 @import url("./components/holo-target.css");
 @import url("./components/modern-card.css");
+@import url("./components/terminal-button.css");
 @import url("./components/glass-button.css");
 @import url("./components/mission-log.css");
 @import url("./components/tech-record.css");

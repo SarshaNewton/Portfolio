@@ -204,23 +204,23 @@
 
     background:
         linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
-        top left / 30px 1px no-repeat,
+        top left / 50% 1px no-repeat,
 
         linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
-        top right / 30px 1px no-repeat,
+        top right / 50% 1px no-repeat,
 
         linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
-        bottom left / 30px 1px no-repeat,
+        bottom left / 50% 1px no-repeat,
 
         linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.28))
-        bottom right / 30px 1px no-repeat;
+        bottom right / 50% 1px no-repeat;
 }
 
 .border-nodes::before {
     inset: -2px;
 
     background:
-        radial-gradient(circle, #d84b9b 0 2px, transparent 3px)
+        radial-gradient(circle, rgba(255, 255, 255, 0.8) 0 2px, transparent 3px)
         top left / 6px 6px no-repeat,
 
         radial-gradient(circle, rgba(255,255,255,.8) 0 2px, transparent 3px)
@@ -229,6 +229,6 @@
         radial-gradient(circle, rgba(255,255,255,.8) 0 2px, transparent 3px)
         bottom left / 6px 6px no-repeat,
 
-        radial-gradient(circle, #d84b9b 0 2px, transparent 3px)
+        radial-gradient(circle, rgba(255,255,255,.8) 0 2px, transparent 3px)
         bottom right / 6px 6px no-repeat;
 }

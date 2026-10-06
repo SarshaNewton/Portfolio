@@ -35,9 +35,9 @@
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
                 <picture>
-                    <source srcset="../assets/images/avatars/avatar.webp" type="image/webp">
-                    <source srcset="../assets/images/avatars/avatar.webp" type="image/png">
-                    <img src="../assets/images/avatars/avatar.webp" alt="Open menu"/>
+                    <source srcset="../assets/images/logos/avatar.webp" type="image/webp">
+                    <source srcset="../assets/images/logos/avatar.webp" type="image/png">
+                    <img src="../assets/images/logos/avatar.webp" alt="Open menu"/>
                 </picture>
             </button>
         </div>
@@ -53,9 +53,8 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="../index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="../index.html?section=all-projects"><p>Projects</p></a>
                     <a class="side-nav-item" href="../about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="../resume.html"><p>Resume</p></a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
@@ -240,10 +239,7 @@
                 </div>
 
                 <div class="case-content" id="tada-naughty">
-                    <picture>
-                        <source srcset="../assets/images/projects/naughty/naughty-fabulous.webp" type="image/webp">
-                        <img class="zoomable" src="../assets/images/projects/naughty/naughty-fabulous.webp" alt="Happy Naughty Pose" loading="lazy" decoding="async"/>
-                    </picture>
+                    <img class="zoomable" src="../assets/images/projects/naughty/naughty-fabulous.webp" alt="Happy Naughty Pose" loading="lazy" decoding="async"/>
                 </div>
 
                 <div class="case-study-carousel-container">
@@ -331,13 +327,35 @@
                 </div>
             </div>
         </div>    
-        <div id="zoomed" class="zoom-overlay" role="dialog" aria-modal="true">
-                <img id="zoomed-image" src="" alt=""/>
+        <!-- =========================================================
+            IMAGE INSPECTOR
+        ========================================================= -->
+
+        <div class="image-inspector">
+
+            <div class="image-inspector-header">
+                <p class="meta-title">VISUAL INSPECTION</p>
+                <p class="meta-title">LIVE</p>
+            </div>
+
+            <div id="inspection-view">
+
+                <p class="inspection-placeholder">
+                    Hover over an image to inspect
+                </p>
+
+            </div>
+
         </div>
 
-        <script src="../scripts/ui/sparkle-on-click.js"></script>
-        <script src="../scripts/ui/rocket-launch-redirect.js"></script>
-        <script src="../scripts/ui/image-zoom.js"></script>
-        <script src="../scripts/navigation/side-menu.js"></script>
-        <script src="../scripts/layout/case-study-carousel.js"></script>
+        
+        <!-- =========================================================
+            CUSTOM CURSOR
+            ========================================================= -->
+        <div class="custom-cursor"><span></span></div>
+
+        <!-- =========================================================
+            SCRIPTS
+            ========================================================= -->
+        <script type="module" src="../scripts/base.js"></script>
     </body>

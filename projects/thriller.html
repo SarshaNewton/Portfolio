@@ -10,30 +10,12 @@
         <link rel="stylesheet" href="../styles/pages/casestudies.css">
         <link rel="stylesheet" href="../styles/pages/case-studies/thriller.css">
         <link rel="stylesheet" href="../styles/utilities/case-study-carousel.css">
-        <link rel="preload" href="../fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     </head>
     <body id="thriller" class="case-study">
-        <canvas id="starCanvas"
-            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
-        </canvas>
-        
-        <!-- Fullscreen rocket video overlay -->
-        <video id="rocketVideo"
-            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
-            playsinline
-            muted>
-            <!-- Main (transparent) -->
-            <source src="../assets/videos/backgrounds/rocketlaunch.webm" type="video/webm">
-            <!-- Fallback (Safari, no alpha) -->
-                    </video>
-
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
-                <img src="../assets/images/avatars/avatar.webp" alt="Open menu"/>
+                <img src="../assets/images/logos/avatar.webp" alt="Open menu"/>
             </button>
         </div>
 
@@ -48,9 +30,8 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="../index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="../index.html?section=all-projects"><p>Projects</p></a>
                     <a class="side-nav-item" href="../about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="../resume.html"><p>Resume</p></a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
@@ -97,7 +78,7 @@
                     </div>
                 </div>
                 <div>
-                    <img class="mockup" src="../assets/images/projects/thriller/mockup-thriller.webp" alt="Thriller mockup"/>
+                    <img class="mockup" src="../assets/images/projects/thriller/utilities/mockup-thriller.webp" alt="Thriller mockup"/>
                 </div>
             </div>
 
@@ -234,10 +215,6 @@
                                 </picture>
                             </div>
                         </div>
-                    </div>
-
-                    <div class="paragraph" style="margin-bottom: 0;">
-                        <p style="font-style: italic;">Prototype coming soon: currently rebuilding a lightweight interactive demo that can be embedded</p>
                     </div>
                 </section>
 
@@ -434,8 +411,13 @@
             <img id="zoomed-image" src="" alt=""/>
         </div>
 
-        <script src="../scripts/ui/sparkle-on-click.js"></script>
-        <script src="../scripts/ui/rocket-launch-redirect.js"></script>
-        <script src="../scripts/navigation/side-menu.js"></script>
-        <script src="../scripts/ui/image-zoom.js"></script>
+        <!-- =========================================================
+            CUSTOM CURSOR
+            ========================================================= -->
+        <div class="custom-cursor"><span></span></div>
+
+        <!-- =========================================================
+            SCRIPTS
+            ========================================================= -->
+        <script type="module" src="../scripts/base.js"></script>
     </body>

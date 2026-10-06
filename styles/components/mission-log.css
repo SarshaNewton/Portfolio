@@ -240,6 +240,20 @@
     color: rgba(255, 255, 255, 0.95);
 }
 
+.mission-log-entry.typing::after,
+#field-note.typing::after {
+    content: "";
+    display: inline-block;
+
+    width: 5px;
+    height: 0.9em;
+
+    margin-left: 4px;
+
+    background: currentColor;
+
+    animation: terminal-blink 0.7s steps(1) infinite;
+}
 
 /* ==========================================================================
    Graph Area
@@ -445,5 +459,11 @@
 
     to {
         transform: translateX(8%);
+    }
+}
+
+@keyframes terminal-blink {
+    50% {
+        opacity: 0;
     }
 }

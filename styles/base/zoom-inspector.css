@@ -1,0 +1,115 @@
+/* =========================================================
+   IMAGE INSPECTOR
+========================================================= */
+
+.image-inspector {
+    position: fixed;
+
+    left: 30px;
+    bottom: 30px;
+
+    width: min(480px, calc(100vw - 60px));
+    height: 340px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 15px;
+
+    background: rgba(11, 0, 18, 0.568);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    z-index: 50;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* visible when inspecting */
+
+.image-inspector.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* header */
+
+.image-inspector-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-shrink: 0;
+
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+/* image viewport */
+
+#inspection-view {
+    position: relative;
+
+    flex: 1;
+
+    width: 100%;
+    min-height: 0;
+
+    overflow: hidden;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 220%;
+}
+
+
+/* initial text */
+
+.inspection-placeholder {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    margin: 0;
+
+    font-size: 11px;
+    opacity: 0.35;
+
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+/* mobile */
+
+@media (max-width: 768px) {
+
+    .image-inspector {
+        left: 15px;
+        top: 50%;
+
+        width: calc(100vw - 30px);
+        height: 260px;
+    }
+
+}

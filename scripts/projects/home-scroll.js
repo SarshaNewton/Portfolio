@@ -342,4 +342,32 @@ export function initHomeScroll() {
        ============================================================== */
 
     update();
+    const params =
+        new URLSearchParams(window.location.search);
+
+        if (params.get('section') === 'all-projects') {
+
+            const scrollDistance =
+                featuredZone.offsetHeight -
+                window.innerHeight;
+
+            const targetProgress = 0.79;
+
+            const featuredTop =
+                featuredZone.getBoundingClientRect().top +
+                window.scrollY;
+
+            const targetY =
+                featuredTop +
+                (scrollDistance * targetProgress);
+
+            window.scrollTo({
+                top: targetY,
+                behavior: 'auto'
+            });
+
+            requestAnimationFrame(() => {
+                update();
+            });
+        }
 }

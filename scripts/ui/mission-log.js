@@ -10,7 +10,8 @@ export function initMissionLog() {
 
     let projectTimeouts = [];
     let currentProject = null;
-
+    let logQueue = Promise.resolve();
+    
     const ambientMessages = [
         'Scanning archive telemetry...',
         'Signal integrity nominal.',
@@ -27,8 +28,10 @@ export function initMissionLog() {
         'Peripheral systems responsive.',
         'Maintaining orbital connection...',
         'Mission records secured.',
+        'Analyzing mission data...',
 
-        'Obtaining coffee... ew I hate coffee.',
+        'Ew. A bug. Ew.',
+        'Coffee levels above acceptable threshold. Acceptable threshold: zero.',
         'Recalculating trajectory for dramatic effect.',
         'Nothing exploded. Excellent.',
         'Detecting suspicious levels of competence.',
@@ -84,26 +87,66 @@ export function initMissionLog() {
         [
             'Calculating probability of success...',
             'Probability classified.'
+        ],
+        [
+            'Running self-diagnostic...',
+            'Self-diagnostic complete. All systems: super slay.',
         ]
     ];
 
-    function addLogEntry(message) {
-        const entry = document.createElement('p');
+   function addLogEntry(message) {
+        logQueue = logQueue.then(() =>
+            createAndTypeLogEntry(message)
+        );
 
-        entry.className = 'mission-log-entry';
-        entry.textContent = `> ${message}`;
+        return logQueue;
+    }
+
+
+    async function createAndTypeLogEntry(message) {
+        const entry =
+            document.createElement('p');
+
+        entry.className =
+            'mission-log-entry';
 
         logBody.appendChild(entry);
 
-        while (logBody.children.length > MAX_LOG_ENTRIES) {
-            logBody.removeChild(logBody.firstElementChild);
+        while (
+            logBody.children.length >
+            MAX_LOG_ENTRIES
+        ) {
+            logBody.removeChild(
+                logBody.firstElementChild
+            );
         }
 
-        requestAnimationFrame(() => {
-            logBody.scrollTo({
-                top: logBody.scrollHeight,
-                behavior: 'smooth'
-            });
+        /*
+        * Give the browser a frame to actually
+        * add the new line before we scroll.
+        */
+        await new Promise(resolve =>
+            requestAnimationFrame(resolve)
+        );
+
+        scrollLogToBottom(false);
+
+        await typeText(
+            entry,
+            `> ${message}`,
+            18
+        );
+
+        scrollLogToBottom(true);
+    }
+
+
+    function scrollLogToBottom(smooth = false) {
+        logBody.scrollTo({
+            top: logBody.scrollHeight,
+            behavior: smooth
+                ? 'smooth'
+                : 'auto'
         });
     }
 
@@ -132,12 +175,14 @@ export function initMissionLog() {
         addLogEntry(`Target acquired: ${name}`);
 
         const classificationTimeout = setTimeout(() => {
-            addLogEntry(`Classification: ${type} / ${year}`);
-        }, 700);
+            addLogEntry(
+                `Classification: ${type} / ${year}`
+            );
+        }, 1200);
 
         const noteTimeout = setTimeout(() => {
             addLogEntry(note);
-        }, 1400);
+        }, 2400);
 
         projectTimeouts.push(
             classificationTimeout,
@@ -169,7 +214,7 @@ export function initMissionLog() {
 
                 setTimeout(() => {
                     addLogEntry(sequence[1]);
-                }, 1400);
+                }, 1800);
 
             } else {
                 const randomIndex =
@@ -187,4 +232,45 @@ export function initMissionLog() {
     }
 
     scheduleAmbientMessage();
+
+    function typeText(
+        element,
+        text,
+        speed = 22
+    ) {
+        return new Promise(resolve => {
+            element.textContent = "";
+            element.classList.add("typing");
+
+            let index = 0;
+
+            function typeCharacter() {
+                element.textContent +=
+                    text[index];
+
+                index++;
+
+                /*
+                * Keep the currently typing
+                * line visible.
+                */
+                scrollLogToBottom(false);
+
+                if (index < text.length) {
+                    setTimeout(
+                        typeCharacter,
+                        speed
+                    );
+                } else {
+                    element.classList.remove(
+                        "typing"
+                    );
+
+                    resolve();
+                }
+            }
+
+            typeCharacter();
+        });
+    }
 }

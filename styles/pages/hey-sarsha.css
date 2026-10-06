@@ -1,0 +1,921 @@
+/* ==========================================================================
+   ABOUT / MINI SARSHA PERSONNEL RECORD
+   ========================================================================== */
+
+#hey-sarsha {
+    min-height: 100vh;
+    color: white;
+}
+
+#main {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+
+/* ==========================================================================
+   MAIN TERMINAL
+   ========================================================================== */
+
+.personnel-terminal {
+    width: min(1180px, calc(100% - 40px));
+
+    margin-inline: auto;
+    padding:
+        30px
+        0
+        80px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+
+/* ==========================================================================
+   NFC STATUS
+   ========================================================================== */
+
+.nfc-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 10px 14px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.051);
+
+    background:
+        rgba(3, 3, 3, 0.39);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+
+    color:
+        rgba(255, 255, 255, 0.743);
+}
+
+.nfc-status-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #d84b9b;
+
+    box-shadow:
+        0 0 0 0 rgba(216, 75, 155, 0.5);
+
+    animation:
+        statusPulse
+        2s
+        infinite;
+}
+
+@keyframes statusPulse {
+
+    0% {
+        box-shadow:
+            0 0 0 0
+            rgba(216, 75, 155, 0.45);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 8px
+            rgba(216, 75, 155, 0);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0
+            rgba(216, 75, 155, 0);
+    }
+
+}
+
+
+/* ==========================================================================
+   MAIN RECORD
+   ========================================================================== */
+
+.personnel-record {
+    position: relative;
+
+    padding:
+        clamp(22px, 4vw, 42px);
+
+    overflow: hidden;
+}
+
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+
+.tech-record-header {
+    margin-bottom:20px;
+}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+
+.personnel-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(280px, 0.8fr);
+
+    align-items: center;
+
+    gap:
+        clamp(35px, 6vw, 90px);
+}
+
+.personnel-copy {
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    margin:
+        0
+        0
+        12px;
+
+    color: #d84b9b;
+
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.tech-record-title {
+    max-width: 700px;
+
+    margin:
+        0
+        0
+        14px;
+
+    font-size:
+        clamp(56px, 8vw, 120px);
+
+    line-height: 0.88;
+
+    letter-spacing: -0.055em;
+}
+
+.role-line {
+    margin:
+        0
+        0
+        28px;
+
+    font-size:
+        clamp(11px, 1.5vw, 15px);
+
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+
+    color:
+        rgba(255, 255, 255, 0.58);
+}
+
+.personnel-intro {
+    max-width: 620px;
+
+    margin: 0;
+
+    font-size:
+        clamp(15px, 1.5vw, 18px);
+
+    line-height: 1.7;
+
+    color:
+        rgba(255, 255, 255, 0.76);
+}
+
+
+/* ==========================================================================
+   BUTTONS
+   ========================================================================== */
+
+.primary-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 34px;
+}
+
+
+
+
+/* ==========================================================================
+   MINI SARSHA ARTIFACT
+   ========================================================================== */
+
+.mini-sarsha-module {
+    position: relative;
+
+    max-width: 390px;
+    width: 100%;
+
+    margin-inline: auto;
+}
+
+.mini-sarsha-image-container {
+    position: relative;
+
+    min-height: 390px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 28px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.14);
+
+    background:
+        rgba(255, 255, 255, 0.025);
+
+    overflow: hidden;
+}
+
+.mini-sarsha-image {
+    position: relative;
+
+    z-index: 2;
+
+    width:
+        min(80%, 270px);
+
+    height: auto;
+
+    filter:
+        drop-shadow(
+            0
+            26px
+            28px
+            rgba(0, 0, 0, 0.35)
+        );
+
+    animation:
+        miniFloat
+        5s
+        ease-in-out
+        infinite;
+}
+
+@keyframes miniFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0)
+            rotate(-1deg);
+    }
+
+    50% {
+        transform:
+            translateY(-9px)
+            rotate(1deg);
+    }
+
+}
+
+.scan-line {
+    position: absolute;
+
+    z-index: 3;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 1px;
+
+    background:
+        rgba(216, 75, 155, 0.65);
+
+    box-shadow:
+        0
+        0
+        14px
+        rgba(216, 75, 155, 0.6);
+
+    animation:
+        artifactScan
+        5s
+        ease-in-out
+        infinite;
+}
+
+@keyframes artifactScan {
+
+    0%,
+    15% {
+        top: 0;
+        opacity: 0;
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    75% {
+        opacity: 1;
+    }
+
+    85%,
+    100% {
+        top: 100%;
+        opacity: 0;
+    }
+
+}
+
+
+/* ==========================================================================
+   CORNERS
+   ========================================================================== */
+
+.corner {
+    position: absolute;
+
+    width: 22px;
+    height: 22px;
+
+    z-index: 4;
+
+    pointer-events: none;
+}
+
+.corner-top-left {
+    top: 10px;
+    left: 10px;
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+
+    border-left:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+}
+
+.corner-top-right {
+    top: 10px;
+    right: 10px;
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+
+    border-right:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+}
+
+.corner-bottom-left {
+    bottom: 10px;
+    left: 10px;
+
+    border-bottom:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+
+    border-left:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+}
+
+.corner-bottom-right {
+    bottom: 10px;
+    right: 10px;
+
+    border-bottom:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+
+    border-right:
+        1px solid
+        rgba(255, 255, 255, 0.55);
+}
+
+
+/* ==========================================================================
+   ARTIFACT DATA
+   ========================================================================== */
+
+.artifact-data {
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.12);
+
+    border-top: none;
+}
+
+.artifact-data-row {
+    display: grid;
+
+    grid-template-columns:
+        90px
+        1fr;
+
+    gap: 20px;
+
+    padding:
+        10px
+        12px;
+
+    border-bottom:
+        1px solid
+        rgba(255, 255, 255, 0.07);
+
+    font-size: 10px;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.artifact-data-row:last-child {
+    border-bottom: none;
+}
+
+.artifact-data-row span:first-child {
+    color:
+        rgba(255, 255, 255, 0.38);
+}
+
+.artifact-data-row span:last-child {
+    text-align: right;
+
+    color:
+        rgba(255, 255, 255, 0.75);
+}
+
+.active-value {
+    color: #d84b9b !important;
+}
+
+
+/* ==========================================================================
+   GENERIC SECTION
+   ========================================================================== */
+
+.terminal-section {
+    padding:
+        clamp(20px, 3vw, 32px);
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 22px;
+}
+
+.section-number {
+    color:
+        rgba(255, 255, 255, 0.2);
+
+    font-size: 30px;
+    line-height: 1;
+}
+
+.section-subtitle {
+    margin:
+        0
+        0
+        10px;
+
+    color:
+        rgba(255, 255, 255, 0.7);
+
+    font-size: 14px;
+}
+
+.social-section.mission-log {
+    width: 100%;
+}
+
+/* ==========================================================================
+   OPERATOR NOTES
+   ========================================================================== */
+
+.operator-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+.operator-card {
+    min-height: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: flex-start;
+
+    padding: 15px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    background:
+        rgba(255, 255, 255, 0.025);
+}
+
+.operator-card-wide {
+    grid-column:
+        1 / -1;
+
+    min-height: 90px;
+    border:none;
+}
+
+.operator-label {
+    font-size: 9px;
+
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+
+    color:
+        rgba(255, 255, 255, 0.38);
+}
+
+.operator-card strong {
+    max-width: 300px;
+
+    font-size:
+        clamp(14px, 1.5vw, 18px);
+
+    font-weight: 500;
+}
+
+
+/* ==========================================================================
+   SOCIAL CARDS
+   ========================================================================== */
+
+#contact-info-logo-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+.social-terminal-card {
+    display: grid;
+
+    grid-template-columns:
+        auto
+        1fr
+        auto;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 12px;
+
+    color: white;
+
+    text-decoration: none;
+
+    background:
+        rgba(255, 255, 255, 0.025);
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    transition:
+        background-color 180ms ease,
+        transform 180ms ease;
+}
+
+.social-terminal-card:hover {
+    transform:
+        translateY(-2px);
+
+    background:
+        rgba(255, 255, 255, 0.065);
+}
+
+.tech-record-logo-container {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        rgba(255, 255, 255, 0.04);
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+}
+
+.tech-record-logo {
+    width: 25px;
+    height: 25px;
+
+    object-fit: contain;
+}
+
+.social-terminal-copy {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.social-terminal-copy strong {
+    font-size: 13px;
+}
+
+.social-terminal-copy span {
+    color:
+        rgba(255, 255, 255, 0.42);
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.social-arrow {
+    color:
+        rgba(255, 255, 255, 0.45);
+}
+
+
+/* ==========================================================================
+   SECRET
+   ========================================================================== */
+
+.secret-section {
+    padding: 0;
+}
+
+.secret-trigger {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 17px 20px;
+
+    border: none;
+
+    background:
+        transparent;
+
+    color:
+        rgba(255, 255, 255, 0.6);
+
+    font: inherit;
+
+    font-size: 10px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.secret-trigger:hover {
+    color: white;
+}
+
+.secret-file {
+    padding:
+        25px
+        20px
+        24px;
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    animation:
+        secretReveal
+        300ms
+        ease;
+}
+
+.secret-warning {
+    margin:
+        0
+        0
+        9px;
+
+    color: #d84b9b;
+
+    font-size: 10px;
+
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.secret-file h2 {
+    margin:
+        0
+        0
+        14px;
+
+    font-size:
+        clamp(22px, 4vw, 38px);
+}
+
+.secret-file p {
+    max-width: 650px;
+
+    margin:
+        0
+        0
+        22px;
+
+    color:
+        rgba(255, 255, 255, 0.7);
+
+    line-height: 1.65;
+}
+
+@keyframes secretReveal {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+/* ==========================================================================
+   MOBILE
+   ========================================================================== */
+
+@media (max-width: 800px) {
+
+    .personnel-terminal {
+        width:
+            min(100% - 22px, 700px);
+
+        padding-top: 70px;
+    }
+
+    .token-id {
+        display: none;
+    }
+
+    .personnel-record {
+        padding:
+            18px;
+    }
+
+    .tech-record-header {
+        align-items: flex-start;
+
+        margin-bottom: 28px;
+    }
+
+    .tech-record-header .meta-title:last-child {
+        text-align: right;
+    }
+
+    .personnel-layout {
+        display: flex;
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 36px;
+    }
+
+    .tech-record-title {
+        font-size:
+            clamp(55px, 17vw, 90px);
+    }
+
+    .mini-sarsha-module {
+        max-width: 100%;
+    }
+
+    .mini-sarsha-image-container {
+        min-height: 330px;
+    }
+
+    .operator-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+    .operator-card-wide {
+        grid-column: auto;
+    }
+
+    #contact-info-logo-container {
+        grid-template-columns:
+            1fr;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .personnel-terminal {
+        width:
+            calc(100% - 16px);
+
+        gap: 10px;
+
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    .nfc-status {
+        padding:
+            9px
+            10px;
+
+        font-size: 8px;
+    }
+
+    .tech-record-header {
+        gap: 8px;
+    }
+
+    .meta-title {
+        font-size: 8px;
+    }
+
+    .role-line {
+        line-height: 1.6;
+    }
+
+    .primary-actions {
+        flex-direction: column;
+    }
+
+    .terminal-button {
+        width: 100%;
+        padding: 0;
+    }
+
+    .mini-sarsha-image-container {
+        min-height: 290px;
+    }
+
+    .operator-card {
+        min-height: 100px;
+    }
+
+    .section-number {
+        font-size: 23px;
+    }
+
+}

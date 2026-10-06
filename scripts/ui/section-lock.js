@@ -1,5 +1,5 @@
 export function initSectionLock() {
-    console.log("INIT SECTION LOCK");
+    console.log("[SYS] Section locks activated.");
     const lockedSections = document.querySelectorAll(".locked-section");
 
     if (!lockedSections.length) return;
@@ -9,7 +9,7 @@ export function initSectionLock() {
         if (!overlay) return;
 
         overlay.addEventListener("click", () => {
-            console.log("UNLOCK CLICKED");
+            console.log("[SYS] WARNING: UNLOCKED SECTION DETECTED. THIS IS A SECURITY RISK!");
             section.classList.add("unlocking");
             setTimeout(() => {
                 section.classList.remove("unlocking");

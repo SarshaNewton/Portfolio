@@ -51,10 +51,8 @@ const skillData = {
         title: "Development",
 
         skills: [
-            "Front-End Development",
             "Full-Stack Development",
             "API Integration",
-            "Responsive Design",
             "HTML / CSS",
             "JavaScript",
             "Laravel",
@@ -65,7 +63,8 @@ const skillData = {
             "PHP",
             "Python",
             "React",
-
+            "C / C++",
+            "Java",
         ],
 
         projects: [

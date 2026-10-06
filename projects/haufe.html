@@ -31,7 +31,7 @@
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
-                <img src="../assets/images/avatars/avatar.webp" alt="Open menu"/>
+                <img src="../assets/images/logos/avatar.webp" alt="Open menu"/>
             </button>
         </div>
 
@@ -46,9 +46,8 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="../index.html#projects-container"><p>Projects</p></a>
+                    <a class="side-nav-item" href="../index.html?section=all-projects"><p>Projects</p></a>
                     <a class="side-nav-item" href="../about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="../resume.html"><p>Resume</p></a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
@@ -96,7 +95,7 @@
                     </div>
                 </div>
                 <div class="case-intro-image">
-                    <img class="mockup" src="../assets/images/projects/haufe/mockup-haufe.webp" alt="Haufe mockup"/>
+                    <img class="mockup" src="../assets/images/projects/haufe/utilities/mockup-haufe.webp" alt="Haufe mockup"/>
                 </div>
             </div>
 
@@ -286,8 +285,14 @@
             </div>
         </div>
 
-        <script src="../scripts/ui/sparkle-on-click.js"></script>
-        <script src="../scripts/ui/rocket-launch-redirect.js"></script>
-        <script src="../scripts/navigation/side-menu.js"></script>
+        <!-- =========================================================
+            CUSTOM CURSOR
+            ========================================================= -->
+        <div class="custom-cursor"><span></span></div>
+
+        <!-- =========================================================
+            SCRIPTS
+            ========================================================= -->
+        <script type="module" src="../scripts/base.js"></script>
     </body>
 </html>

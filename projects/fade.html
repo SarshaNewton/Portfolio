@@ -5,42 +5,18 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>FADE Case Study </title>
         <meta name="description" content="A deep dive into FADE, an AI enhanced email client focused on usability and accessibility.">
-        <link rel="icon" type="image/x-icon" href="Assets/Logo.ico">
-        <link rel="stylesheet" href="Styles/main.css">
-        <link rel="stylesheet" href="Styles/casestudies.css">
-        <link rel="stylesheet" href="Styles/fade.css">
-        <link rel="stylesheet" href="Styles/casestudy-carousel.css">
-        <link rel="preload" href="Fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">       
-        <link rel="stylesheet" href="Styles/devices.min.css" type="text/css">
-    </head>
+        <link rel="icon" type="image/x-icon" href="../assets/icons/logo.ico">
+        <link rel="stylesheet" href="../styles/main.css">
+        <link rel="stylesheet" href="../styles/pages/casestudies.css">
+        <link rel="stylesheet" href="../styles/pages/case-studies/fade.css">
+        <link rel="stylesheet" href="../styles/utilities/case-study-carousel.css">
     </head>
     <body id="fade" class="case-study">
-        <canvas id="starCanvas"
-            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
-        </canvas>
         
-        <!-- Fullscreen rocket video overlay -->
-        <video id="rocketVideo"
-            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
-            playsinline
-            muted>
-            <!-- Main (transparent) -->
-            <source src="Assets/rocketlaunch.webm" type="video/webm">
-            <!-- Fallback (Safari, no alpha) -->
-            <source src="Assets/rocketlaunch.mp4" type="video/mp4">
-        </video>
-
         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
-                <picture>
-                    <source srcset="Assets/Avatar.webp" type="image/webp">
-                    <source srcset="Assets/Avatar.png" type="image/png">
-                    <img src="Assets/Avatar.png" alt="Open menu"/>
-                </picture>
+                <img src="../assets/images/logos/avatar.webp" alt="Open menu"/>
             </button>
         </div>
 
@@ -55,14 +31,13 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="index.html#projects-container"><p>Projects</p></a>
-                    <a class="side-nav-item" href="about.html"><p>About</p></a>
-                    <a class="side-nav-item" href="resume.html"><p>Resume</p></a>
+                    <a class="side-nav-item" href="../index.html?section=all-projects"><p>Projects</p></a>
+                    <a class="side-nav-item" href="../about.html"><p>About</p></a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
-                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="Assets/MovingStars-poster.png">
-                        <source src="Assets/MovingStars.mp4" type="video/mp4" />
+                    <video class="video-background" autoplay muted loop playsinline preload="auto" poster="../assets/images/backgrounds/movingstars-poster.webp">
+                        <source src="../assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
                     </video>
                     <div class="gradient"></div>
                 </div>
@@ -72,14 +47,10 @@
         <div id="slide-container">
             <div class="click-collector" hidden></div>
             
-            <div class="intro" id="fade-intro">
-                <div class="intro-content">
+            <div class="case-intro" id="fade-intro">
+                <div class="case-intro-content">
                     <div class="gradient fade-aura"></div>
-                    <picture>
-                        <source srcset="Assets/Fade/fade-logo.webp" type="image/webp">
-                        <source srcset="Assets/Fade/fade-logo.png" type="image/png">
-                        <img src="Assets/Fade/fade-logo.png" alt="Fade logo"/>
-                    </picture>
+                    <img id="logo" src="../assets/images/projects/fade/logo-fade.webp" alt="Fade logo"/>
                     <p id="intro-description">A Secure AI-Enhanced Email Client</p>
                     <div class ="role-snapshot">
                         <div class = "role-item">
@@ -109,11 +80,7 @@
                     </div>
                 </div>
                 <div>
-                    <picture>
-                        <source srcset="Assets/Fade/fade-mockup.webp" type="image/webp">
-                        <source srcset="Assets/Fade/fade-mockup.png" type="image/png">
-                        <img class="mockup" src="Assets/Fade/fade-mockup.png" alt="FADE mockup"/>
-                    </picture>
+                    <img class="mockup" src="../assets/images/projects/fade/utilities/mockup-fade.webp" alt="Fade mockup"/>
                 </div>
             </div>
 
@@ -125,24 +92,20 @@
                     </div>
                     <div class="flex-item">
                         <h3>The Solution</h3>
-                        <p>FADE combines AI-assisted email management with layered security analysis, surfacing clear, actionable insights without requiring users to understand the technical details behind them.</p>
+                        <p>Fade combines AI-assisted email management with layered security analysis, surfacing clear, actionable insights without requiring users to understand the technical details behind them.</p>
                     </div>
                 </div>
 
-                <div class="heading" id="content-intro">
+                <div class="case-heading" id="content-intro">
                     <h3>INTRODUCING <br/> FADE</h3>
                 </div>
 
                 <!-- The Solution-->
                 <section id="the-solution">
-                    <div class="content">     
-                        <div class="flex-container-row align-items-centered right">
+                    <div class="case-content">     
+                        <div class="flex-container-row align-start right">
                             <div class="flex-item">
-                                <picture>
-                                    <source srcset="Assets/Thriller/thrillersign.webp">
-                                    <source srcset="Assets/Thriller/thrillersign.png">
-                                    <img class="rounded" src="Assets/Thriller/thrillersign.png" alt="Thriller's Sign"/>
-                                </picture>
+                                <img class="zoomable" src="../assets/images/projects/fade/fade.webp" alt="Fade Onboarding"/>
                             </div>
                             <div class="flex-item">
                                 <h3>Let's Get Started</h3>
@@ -150,35 +113,23 @@
                             </div>
                         </div>
 
-                        <div class="flex-container-row align-items-centered">
+                        <div class="flex-container-row-row align-center">
                             <div class="flex-item">
                                 <h3>Classic when you want it. Fade when you need it.</h3>
                                 <p>Instead of forcing AI into every interaction, I separated the experience into two modes. Classic Mode retains the familiar email experience, while Fade Mode adds AI-generated context including summaries, intent, urgency and suggested actions.</p>
                                     <span class="note">
-                                        <picture>
-                                            <source srcset="Assets/Thriller/thrillerinfo.webp">
-                                            <source srcset="Assets/Thriller/thrillerinfo.png">
-                                            <img class="note-icon" src="Assets/Thriller/thrillerinfo.png" alt="Note">
-                                        </picture>
+                                        <img class="note-icon" src="../assets/images/projects/tools/info/info-light-blue.webp" alt="Note">
                                         <span class="note-text">Preliminary research revealed that users want AI, but want to be in control of when and how it's used.</span>
                                     </span>
                             </div>
                             <div class="flex-item">
-                                <picture>
-                                    <source srcset="Assets/Thriller/herosection.webp">
-                                    <source srcset="Assets/Thriller/herosection.png">
-                                    <img class="zoomable" src="Assets/Thriller/herosection.png" alt="Hero Section"/>
-                                </picture>
+                                <img class="zoomable" src="../assets/images/projects/fade/fade-mode.webp" alt="Fade Mode Inbox"/>
                             </div>
                         </div>
 
-                        <div class="flex-container-row align-items-centered right">
+                        <div class="flex-container-row right">
                             <div class="flex-item">
-                                <picture>
-                                    <source srcset="Assets/Thriller/thrillersign.webp">
-                                    <source srcset="Assets/Thriller/thrillersign.png">
-                                    <img class="rounded" src="Assets/Thriller/thrillersign.png" alt="Thriller's Sign"/>
-                                </picture>
+                                <img class="zoomable" src="../assets/images/projects/fade/fade-mode-analyzed.webp" alt="Fade Mode Analyzed Email"/>
                             </div>
                             <div class="flex-item">
                                 <h3>Quick! What's Important?</h3>
@@ -189,13 +140,9 @@
                         <div class="paragraph">
                             <h3>Security Made Easy</h3>
                             <p>Simply identifying a risky email was not enough. The interface also needed to explain why the message was suspicious and what the user should do next. I focused the security experience on clear explanations, actionable guidance and clear iconography rather than relying only on technical terminology or generic warning states.</p>
-                            <div class="flex-container-row align-items-centered bottom-margin-20">
+                            <div class="flex-container-row bottom-margin-20">
                                 <div class="flex-item">
-                                    <picture>
-                                        <source srcset="Assets/Thriller/apartmentselect.webp">
-                                        <source srcset="Assets/Thriller/apartmentselect.png">
-                                        <img class="zoomable" src="Assets/Thriller/apartmentselect.png" alt="Apartment Select Page"/>
-                                    </picture>
+                                    <img class="zoomable" src="../assets/images/projects/fade/fade-mode-security.webp" alt="Fade Mode Security"/>
                                 </div>
                                 <div class="flex-item">
                                     <picture>
@@ -207,7 +154,7 @@
                             </div>
                         </div>
 
-                        <div class="flex-container-row align-items-centered right">
+                        <div class="flex-container-row right">
                             <div class="flex-item">
                                 <picture>
                                     <source srcset="Assets/Thriller/contactus.webp">
@@ -229,7 +176,7 @@
                             </div>
                         </div>
 
-                        <div class="flex-container-row align-items-centered">
+                        <div class="flex-container-row">
                             <div class="flex-item">
                                 <h3>Check Your Info</h3>
                                 <p>A simple tenant hub for updates today, designed to scale tomorrow.</p>
@@ -253,60 +200,733 @@
                     </div>
                 </section>
 
+                <!-- The Process -->
                 <section id="the-process">
-                    <div class="heading" id="process">
-                        <h3>THE PROCESS: <br/><span>Research, Definition, Ideation</span></h3>
+
+                    <div class="case-heading" id="process">
+                        <h3>THE PROCESS: <br/><span>Research, Definition, Iteration</span></h3>
                     </div>
 
-                    <div class="content">
+
+                    <div class="case-content">
+
+                        <!-- Tools -->
                         <div class="tools-container">
                             <p>Tools Used</p>
                             <div class="tools-used">
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Oz/ozpennpaper.png" alt="Pen and Paper"></div>
-                                    <p>Pen and Paper</p>
-                                    <span class="tooltip">Nothing beats good ole pen n'paper. Used in both the hackathon and redesign for quick iteration</span>
-                                </div>
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img id="excalidraw" src="Assets/Oz/ozexcalidraw.png" alt="Excalidraw Icon"/></div>
-                                    <p>Excalidraw</p>
-                                    <span class="tooltip">Used in the redesign to transform paper wireframes into clear, easy-to-read digital wireframes.</span>
-                                </div>
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Oz/ozfigma.png" alt="Figma Icon"/></div>
+                                <div class="tool-card">
+                                    <div class="tool-card__icon">
+                                        <img src="../assets/images/projects/tools/figma/figma-purple.webp" alt="Figma Icon"/>
+                                    </div>
                                     <p>Figma</p>
-                                    <span class="tooltip">Used in both design processes for creating high-fidelity prototypes and user testing</span>
+                                    <span class="tooltip">
+                                        Used to design interface flows, explore interaction patterns and iterate on the visual system.
+                                    </span>
                                 </div>
-                                <div class="tool-item">
-                                    <div class="tool-icon"><img src="Assets/Oz/ozreact.png" alt="React Icon"/></div>
+
+                                <div class="tool-card">
+                                    <div class="tool-card__icon">
+                                        <img src="../assets/images/projects/tools/laravel/laravel-purple.webp" alt="Laravel Icon"/>
+                                    </div>
                                     <p>Laravel</p>
-                                    <span class="tooltip">Used in hackathon to build a dynamic and responsive user interface</span>
+                                    <span class="tooltip">
+                                        The core application framework powering FADE's mail, authentication and application logic.
+                                    </span>
                                 </div>
+
+                                <div class="tool-card">
+                                    <div class="tool-card__icon">
+                                        <img src="../assets/images/projects/tools/tailwind/tailwind-purple.webp" alt="Tailwind CSS Icon"/>
+                                    </div>
+                                    <p>Tailwind</p>
+                                    <span class="tooltip">
+                                        Used to build and rapidly iterate on the responsive interface.
+                                    </span>
+                                </div>
+
+                                <div class="tool-card">
+                                    <div class="tool-card__icon">
+                                        <img src="../assets/images/projects/tools/postgresql/postgresql-purple.webp" alt="PostgreSQL Icon"/>
+                                    </div>
+                                    <p>PostgreSQL</p>
+                                    <span class="tooltip">
+                                        Used to store application data and support FADE's backend architecture.
+                                    </span>
+                                </div>
+
                             </div>
                         </div>
 
+
+                        <!-- My Role -->
                         <div class="paragraph">
+
                             <h4>I Built Everything!</h4>
-                            <p>Built at <strong>HackUPC (48h)</strong> by a 4-person team. I led Information Architecture, Interaction, Visual System, and the React UI. My teammates handled scanning, AR mapping, and backend. The 2025 pass adds deeper research and accessibility rigor.</p>
+
+                            <p>
+                                FADE was my bachelor's thesis and a solo end-to-end project. I was responsible for the
+                                <strong>research, UX, visual design, system architecture and implementation</strong>,
+                                taking the product from an initial problem around email overload and phishing to a working
+                                email client.
+                            </p>
+
                             <ul>
-                                <li><p><strong>Research:</strong> Brainstormed needs, then did secondary research on accessibility standards and first-person accounts.</p></li>
-                                <li><p><strong>Personas & Wireframes:</strong> Created personas to focus decisions and iterated low-fi → high-fi.</p></li>
-                                <li><p><strong>Prototyping:</strong> High-fidelity flows in Figma; iterated based on informal user feedback.</p></li>
-                                <li><p><strong>Implementation:</strong> Built the UI in React for responsiveness and speed.</p></li>
+
+                                <li>
+                                    <p>
+                                        <strong>Research:</strong>
+                                        Investigated email overload, phishing behaviour, trust and user attitudes toward AI-assisted email.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <p>
+                                        <strong>UX & Interaction:</strong>
+                                        Designed the inbox architecture, Classic/Fade modes, security warnings and message analysis flows.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <p>
+                                        <strong>Prototyping & Testing:</strong>
+                                        Iterated the interface through usability testing with five participants.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <p>
+                                        <strong>Development:</strong>
+                                        Built the application with Laravel, Livewire, Alpine, Tailwind and PostgreSQL,
+                                        integrating Gmail, SMTP and email security analysis.
+                                    </p>
+                                </li>
+
                             </ul>
+
                         </div>
+
+
+                        <!-- Research -->
+                        <div class="flex-container-row align-items-centered right">
+
+                            <div class="flex-item">
+
+                                <!-- Replace with your research / affinity map / screenshot -->
+                                <picture>
+                                    <source srcset="../assets/images/projects/fade/research-fade.webp">
+                                    <img
+                                        class="zoomable"
+                                        src="../assets/images/projects/fade/research-fade.webp"
+                                        alt="FADE research findings"
+                                    />
+                                </picture>
+
+                            </div>
+
+
+                            <div class="flex-item">
+
+                                <h3>Understanding the Problem</h3>
+
+                                <p>
+                                    Email has two problems happening at the same time: users receive too much information,
+                                    while increasingly convincing phishing attempts demand more security awareness.
+                                </p>
+
+                                <p>
+                                    My research therefore focused on a central question:
+                                    <strong>How can an email client help people understand both their messages and their risk without adding more complexity?</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Key Research Insights -->
+                        <div class="flex-container-row align-items-centered">
+
+                            <div class="flex-item">
+
+                                <h3>Key Insights</h3>
+
+                                <p>
+                                    The research shaped four principles that followed the project from early concepts to implementation:
+                                </p>
+
+                                <ul>
+
+                                    <li>
+                                        <p>
+                                            <strong>AI should assist, not take over.</strong>
+                                            Users were interested in AI-generated support, but still wanted control over when it appeared.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Warnings need explanations.</strong>
+                                            Telling someone that an email is dangerous means little if they do not understand why.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Important information should be glanceable.</strong>
+                                            Summary, intent and urgency need to reduce reading effort rather than create another layer to interpret.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Familiarity matters.</strong>
+                                            FADE still needed to behave like email. New intelligence could not come at the expense of established mental models.
+                                        </p>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+
+                            <div class="flex-item">
+
+                                <!-- Replace with persona, survey result or research graphic -->
+                                <picture>
+                                    <source srcset="../assets/images/projects/fade/research-insights.webp">
+                                    <img
+                                        class="zoomable"
+                                        src="../assets/images/projects/fade/research-insights.webp"
+                                        alt="FADE research insights"
+                                    />
+                                </picture>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Goals / Constraints -->
+                        <div id="goals-cons" class="flex-container-row">
+
+                            <div id="goals" class="flex-item">
+
+                                <h3>Goals</h3>
+
+                                <p>FADE needed to:</p>
+
+                                <ul class="tile-list">
+
+                                    <li>
+                                        <p>
+                                            <strong>Reduce Information Overload:</strong>
+                                            Surface the meaning of an email before users commit time to reading it.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Make Security Understandable:</strong>
+                                            Translate technical signals into clear warnings and actions.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Preserve User Control:</strong>
+                                            Keep AI optional rather than making it the default interaction model.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Support Real Email:</strong>
+                                            Go beyond a prototype and connect the experience to actual inboxes.
+                                        </p>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+
+                            <div id="constraints" class="flex-item">
+
+                                <h3>Constraints</h3>
+
+                                <p>And unfortunately, I am only one woman.</p>
+
+                                <ul class="tile-list">
+
+                                    <li>
+                                        <p>
+                                            <strong>Solo Development:</strong>
+                                            Research, design, frontend, backend and integrations were all completed independently.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Limited Testing:</strong>
+                                            Five participants provided useful usability feedback, but the sample was too small for broad generalization.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>Third-Party Email Systems:</strong>
+                                            Gmail and Microsoft authentication introduced platform-specific restrictions and integration complexity.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            <strong>AI Limitations:</strong>
+                                            Generated summaries and classifications support user judgement; they cannot be treated as infallible security decisions.
+                                        </p>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Classic vs Fade -->
+                        <div class="paragraph">
+
+                            <h3>One Product, Two Experiences</h3>
+
+                            <p>
+                                One of the most important design decisions came directly from the research:
+                                <strong>AI would not replace the traditional inbox.</strong>
+                            </p>
+
+                            <p>
+                                Instead, FADE uses two modes. <strong>Classic Mode</strong> provides the familiar email experience,
+                                while <strong>Fade Mode</strong> reveals additional context including summaries, intent,
+                                urgency, tone and recommended actions.
+                            </p>
+
+                            <span class="note">
+
+                                <picture>
+                                    <source srcset="../assets/images/projects/tools/info/info-purple.webp">
+                                    <img
+                                        class="note-icon"
+                                        src="../assets/images/projects/tools/info/info-purple.webp"
+                                        alt="Note"
+                                    />
+                                </picture>
+
+                                <span class="note-text">
+                                    Separating the modes allowed AI to remain visible and useful without becoming unavoidable.
+                                </span>
+
+                            </span>
+
+                        </div>
+
+
+                        <!-- Security -->
+                        <div class="flex-container-row align-items-centered right">
+
+                            <div class="flex-item">
+
+                                <!-- Replace with security scan screenshot -->
+                                <picture>
+                                    <source srcset="../assets/images/projects/fade/security-analysis.webp">
+                                    <img
+                                        class="zoomable"
+                                        src="../assets/images/projects/fade/security-analysis.webp"
+                                        alt="FADE security analysis"
+                                    />
+                                </picture>
+
+                            </div>
+
+
+                            <div class="flex-item">
+
+                                <h3>Security Without the Jargon</h3>
+
+                                <p>
+                                    FADE checks multiple signals behind the scenes, including authentication results,
+                                    suspicious links, sender inconsistencies and language commonly associated with phishing.
+                                </p>
+
+                                <p>
+                                    The difficult UX problem was not collecting those signals. It was translating them.
+                                </p>
+
+                                <p>
+                                    Rather than presenting users with raw technical results, FADE combines them into understandable
+                                    risk states and explains <strong>what was detected, why it matters and what the user can do next.</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Technical security details -->
+                        <div class="paragraph">
+
+                            <h3>Layered Security Analysis</h3>
+
+                            <p>
+                                No single signal reliably identifies a malicious email, so FADE evaluates several indicators together.
+                            </p>
+
+                            <ul>
+
+                                <li>
+                                    <p>
+                                        <strong>Sender Authentication:</strong>
+                                        DMARC, SPF, DKIM and ARC results help determine whether a sender can be trusted.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <p>
+                                        <strong>Link Analysis:</strong>
+                                        Detects HTTP links, obfuscated URLs and other suspicious link behaviour.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <p>
+                                        <strong>Content Analysis:</strong>
+                                        Looks for urgency, financial pressure and credential-related language.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <p>
+                                        <strong>Structural Signals:</strong>
+                                        Flags characteristics such as reply-to mismatches and unusually image-heavy messages.
+                                    </p>
+                                </li>
+
+                            </ul>
+
+                            <span class="note">
+
+                                <picture>
+                                    <source srcset="../assets/images/projects/tools/info/info-purple.webp">
+                                    <img
+                                        class="note-icon"
+                                        src="../assets/images/projects/tools/info/info-purple.webp"
+                                        alt="Note"
+                                    />
+                                </picture>
+
+                                <span class="note-text">
+                                    The goal was not to turn users into cybersecurity experts. It was to make the expertise happening underneath the interface useful to them.
+                                </span>
+
+                            </span>
+
+                        </div>
+
+
+                        <!-- Testing -->
+                        <div class="paragraph">
+
+                            <h3>Test. Fix. Test Again.</h3>
+
+                            <p>
+                                I conducted usability testing with <strong>five participants</strong>,
+                                asking them to navigate core email flows and interpret FADE's AI and security features.
+                            </p>
+
+                            <p>
+                                The tests highlighted several areas where features made sense to me as the designer,
+                                but were less obvious to someone encountering the product for the first time.
+                            </p>
+
+                        </div>
+
+
+                        <div class="flex-container-row">
+
+                            <div class="flex-item">
+
+                                <h3>What Users Flagged</h3>
+
+                                <ul>
+
+                                    <li>
+                                        <p>
+                                            The <strong>Fade Mode toggle</strong> needed to communicate its purpose more clearly.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Security warnings needed more explicit explanations and stronger recommended actions.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            The <strong>send button placement</strong> did not always match user expectations.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Some names and icons needed clearer wording before users understood their function.
+                                        </p>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+
+                            <div class="flex-item">
+
+                                <h3>What Changed</h3>
+
+                                <ul>
+
+                                    <li>
+                                        <p>
+                                            Increased the visibility and clarity of the Classic/Fade distinction.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Reworked warning language around explanation + action rather than severity alone.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Adjusted interface placement where established email conventions were stronger than my original layout.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Simplified labels and supporting iconography where interpretation was inconsistent.
+                                        </p>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Development -->
+                        <div class="paragraph">
+
+                            <h3>Then I Had to Actually Build It</h3>
+
+                            <p>
+                                FADE was not designed as a static concept. I developed it as a working web application using
+                                <strong>Laravel 12, Blade, Livewire, Alpine.js, Tailwind CSS and PostgreSQL.</strong>
+                            </p>
+
+                            <p>
+                                Gmail authentication and mail access were integrated through OAuth, while SMTP supported outgoing mail.
+                                The application also includes inboxes, drafts, sent mail, multiple accounts, message viewing
+                                and the security analysis system behind FADE's warnings.
+                            </p>
+
+                        </div>
+
+
+                        <!-- Development reality -->
+                        <div class="flex-container-row">
+
+                            <div class="flex-item">
+
+                                <h3>What Worked</h3>
+
+                                <ul class="tile-list">
+
+                                    <li>
+                                        <p>Gmail OAuth and mailbox access</p>
+                                    </li>
+
+                                    <li>
+                                        <p>Sending email through SMTP</p>
+                                    </li>
+
+                                    <li>
+                                        <p>Inbox, Sent and Draft flows</p>
+                                    </li>
+
+                                    <li>
+                                        <p>Classic and Fade email views</p>
+                                    </li>
+
+                                    <li>
+                                        <p>AI-assisted message analysis</p>
+                                    </li>
+
+                                    <li>
+                                        <p>Layered security checks and risk warnings</p>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+
+                            <div class="flex-item">
+
+                                <h3>The Demo-Day Villain</h3>
+
+                                <p>
+                                    Microsoft OAuth authentication worked and tokens were successfully returned,
+                                    but Microsoft IMAP refused the connection during the final implementation.
+                                </p>
+
+                                <p>
+                                    Rather than disguising the limitation, I documented it as part of the technical outcome:
+                                    third-party integrations can fail independently of the surrounding UX,
+                                    and resilient products need fallbacks for those dependencies.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Architecture / optional image -->
+                        <div class="paragraph" style="margin-bottom: 0px;">
+
+                            <h3>From Interface to System</h3>
+
+                            <!-- Replace with architecture diagram or user flow -->
+                            <picture>
+                                <source srcset="../assets/images/projects/fade/fade-architecture.webp">
+                                <img
+                                    class="img-contain zoomable"
+                                    src="../assets/images/projects/fade/fade-architecture.webp"
+                                    alt="FADE system architecture"
+                                />
+                            </picture>
+
+                            <span class="caption">
+                                FADE connects mail services, AI-assisted analysis and security checks behind a single email interface.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- The Conclusion -->
+                <section id="the-conclusion">
+
+                    <div class="case-heading" id="conclusion">
+                        <h3>THE CONCLUSION: <br/><span>Outcomes, Reflections, Next Steps</span></h3>
+                    </div>
+
+
+                    <div class="case-content">
+
+                        <div class="flex-container-row" style="margin-bottom: 20px;">
+
+                            <div class="flex-item">
+
+                                <h3>What Went Well</h3>
+
+                                <p>
+                                    FADE grew from a broad question about email overload into a functioning system that combines
+                                    AI assistance, security analysis and conventional email without making any one layer dominate
+                                    the experience.
+                                </p>
+
+                            </div>
+
+
+                            <div class="flex-item">
+
+                                <h3>What I'd Improve</h3>
+
+                                <p>
+                                    I would test with a larger and more diverse participant group, particularly users with lower
+                                    technical confidence, and evaluate whether FADE's security explanations actually improve
+                                    phishing detection over time.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="paragraph">
+
+                            <h3>What I Learnt</h3>
+
+                            <p>
+                                FADE taught me that adding intelligence to an interface is usually easier than deciding
+                                <strong>when that intelligence deserves the user's attention.</strong>
+                                AI, security signals and automation only become useful when the interface translates them
+                                into something understandable, trustworthy and actionable.
+                            </p>
+
+                            <p>
+                                It also became my first project where UX decisions could not live separately from engineering.
+                                Authentication restrictions, email protocols, security signals and AI limitations directly affected
+                                what could be designed, forcing me to think about the experience as an entire system rather than
+                                a collection of screens.
+                            </p>
+
+                        </div>
+
+
+                        <div class="paragraph" style="margin-bottom: 0;">
+
+                            <h3>What's Next?</h3>
+
+                            <p>
+                                With more time, I would expand FADE's security evaluation, test the product longitudinally,
+                                improve Microsoft account support and explore whether the system can adapt the amount of assistance
+                                it provides based on a user's behaviour and preferences.
+                            </p>
+
+                        </div>
+
+                    </div>
+
                 </section>
             </div>
         </div> 
 
-        <div id="zoomed" class="zoom-overlay" role="dialog" aria-modal="true">
-            <img id="zoomed-image" src="" alt=""/>
+        <div class="image-inspector">
+            <div class="image-inspector-header">
+                <p class="meta-title">VISUAL INSPECTION</p>
+                <p class="meta-title">LIVE</p>
+            </div>
+
+            <div id="inspection-view">
+                <p class="inspection-placeholder">
+                    Hover over an image to inspect
+                </p>
+            </div>
         </div>
 
-        <script src="Scripts/cosmic.js"></script>
-        <script src="Scripts/rocketlaunch.js"></script>
-        <script src="Scripts/zoom.js"></script>
-        <script src="Scripts/side-menu.js"></script>
-        <script src="Scripts/casestudy-carousel.js"></script>
+        <!-- =========================================================
+            CUSTOM CURSOR
+            ========================================================= -->
+        <div class="custom-cursor"><span></span></div>
+
+        <!-- =========================================================
+            SCRIPTS
+            ========================================================= -->
+        <script type="module" src="../scripts/base.js"></script>
     </body>
 </html>
