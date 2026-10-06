@@ -94,10 +94,7 @@ if (secretTrigger && secretFile) {
             );
             secretFile.hidden =
                 isOpen;
-            const actionText =
-                secretTrigger.querySelector(
-                    "span:last-child"
-                );
+            const actionText = secretTrigger.querySelector(":scope > span:last-child");
             if (actionText) {
                 actionText.textContent =
                     isOpen
