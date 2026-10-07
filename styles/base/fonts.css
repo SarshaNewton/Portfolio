@@ -3,7 +3,7 @@
    ========================================================================== */
 @font-face {
   font-family: 'Backso';
-  src: url('/assets/fonts/backso.woff2') format('woff2');
+  src: url('../../assets/fonts/backso.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -13,14 +13,14 @@
    ========================================================================== */
 @font-face {
   font-family: 'figtree';
-  src: url('/assets/fonts/figtree/figtree.woff2') format('woff2');
+  src: url('../../assets/fonts/figtree/figtree.woff2') format('woff2');
   font-weight: 300 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'figtree';
-  src: url('/assets/fonts/figtree/figtree-italic.woff2') format('woff2');
+  src: url('../../assets/fonts/figtree/figtree-italic.woff2') format('woff2');
   font-weight: 300 900;
   font-style: italic;
   font-display: swap;
@@ -30,7 +30,7 @@
    ========================================================================== */
 @font-face {
   font-family: 'Fjalla One';
-  src: url('/assets/fonts/fjallaone-regular.woff2') format('woff2');
+  src: url('../../assets/fonts/fjallaone-regular.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -40,7 +40,7 @@
    ========================================================================== */
 @font-face {
   font-family: 'Magical Neverland';
-  src: url('/assets/fonts/magicalneverland.woff2') format('woff2');
+  src: url('../../assets/fonts/magicalneverland.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -50,14 +50,14 @@
    ========================================================================== */
 @font-face {
   font-family: 'Plus Jakarta Sans';
-  src: url('/assets/fonts/plus-jakarta-sans/plusjakartasans.woff2') format('woff2');
+  src: url('../../assets/fonts/plus-jakarta-sans/plusjakartasans.woff2') format('woff2');
   font-weight: 200 800;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Plus Jakarta Sans';
-  src: url('/assets/fonts/plus-jakarta-sans/plusjakartasans-italic.woff2') format('woff2');
+  src: url('../../assets/fonts/plus-jakarta-sans/plusjakartasans-italic.woff2') format('woff2');
   font-weight: 200 800;
   font-style: italic;
   font-display: swap;
@@ -67,7 +67,7 @@
    ========================================================================== */
 @font-face {
   font-family: 'Space Grotesk';
-  src: url('/assets/fonts/SpaceGrotesk.woff2') format('woff2');
+  src: url('../../assets/fonts/SpaceGrotesk.woff2') format('woff2');
   font-weight: 300 700;
   font-style: normal;
   font-display: swap;
@@ -77,7 +77,7 @@
    ========================================================================== */
 @font-face {
   font-family: 'Starbim';
-  src: url('/assets/fonts/Starbim.woff2') format('woff2');
+  src: url('../../assets/fonts/Starbim.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -88,7 +88,7 @@
    ========================================================================== */
 @font-face {
   font-family: 'Syne';
-  src: url('/assets/fonts/syne.woff2') format('woff2');
+  src: url('../../assets/fonts/syne.woff2') format('woff2');
   font-weight: 400 800;
   font-style: normal;
   font-display: swap;
