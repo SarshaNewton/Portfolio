@@ -232,17 +232,17 @@ section {
 }
 
 #explanation {
-    background-image: url('../../../assets/images/projects/backgrounds/question.svg');
+    background-image: url('../../assets/images/projects/backgrounds/question.svg');
     background-repeat: repeat;
 }
 
 #process {
-    background-image: url('../../../assets/images/projects/backgrounds/plot.svg');
+    background-image: url('../../assets/images/projects/backgrounds/plot.svg');
     background-repeat: repeat;
 }
 
 #solution {
-    background-image: url('../../../assets/images/projects/backgrounds/grid.svg');
+    background-image: url('../../assets/images/projects/backgrounds/grid.svg');
     background-repeat: repeat;
 }
 
@@ -251,7 +251,7 @@ section {
 }
 
 #confidential {
-    background-image: url('../../../assets/images/projects/backgrounds/confidential.svg');
+    background-image: url('../../assets/images/projects/backgrounds/confidential.svg');
     background-repeat: repeat;
     background-size: 30px 50px;
 }
