@@ -1,0 +1,107 @@
+/* ==========================================================================
+   Case Study Charts
+   ========================================================================== */
+
+.case-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    padding: 24px;
+
+    border: 1px solid #3b83f6a6;
+    background: #3b83f61a;
+}
+
+.case-chart-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.case-chart-header p {
+    margin: 0;
+}
+
+.case-chart-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.case-chart-row {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.case-chart-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.case-chart-label span:last-child {
+    opacity: 0.65;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+}
+
+.case-chart-track {
+    position: relative;
+
+    width: 100%;
+    height: 8px;
+
+    overflow: hidden;
+
+    background: #1e3b8a2c;
+}
+
+.case-chart-fill {
+    width: var(--value);
+    height: 100%;
+
+    background: #3B82F6;
+
+    transform-origin: left;
+    animation: chart-grow 1s ease-out both;
+}
+
+@keyframes chart-grow {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.case-chart-caption {
+    margin: 0;
+
+    font-size: 12px;
+    line-height: 1.6;
+
+    opacity: 0.7;
+}
+
+
+/* Mobile */
+@media (max-width: 700px) {
+
+    .case-chart {
+        padding: 18px;
+    }
+
+    .case-chart-bars {
+        gap: 14px;
+    }
+
+    .case-chart-label {
+        gap: 10px;
+    }
+}

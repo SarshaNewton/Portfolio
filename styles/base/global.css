@@ -127,6 +127,19 @@ body::-webkit-scrollbar {
     letter-spacing: 1px;
     margin: 0;
 }
+.link{
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    line-height: 1;
+    color: var(--pink-accent-2);
+    transition: scale 0.2s ease, text-decoration 0.2s ease;
+}
+.link:hover{
+    color: var(--pink-accent);
+    text-decoration: underline;
+    scale: 1.02;
+}
 .pop-in{
     animation: pop-in 300ms ease forwards;
     opacity: 1;
@@ -313,6 +326,9 @@ body::-webkit-scrollbar {
 }
 .left{
     text-align: left;
+}
+.bottom-margin-20{
+    margin-bottom: 20px !important;
 }
 /* ==========================================================================
                                 MEDIA QUERIES

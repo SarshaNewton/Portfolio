@@ -378,20 +378,6 @@
     text-align: left;
 }
 
-.projects-page-link{
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    line-height: 1;
-    color: var(--pink-accent-2);
-    transition: scale 0.2s ease, text-decoration 0.2s ease;
-}
-.projects-page-link:hover{
-    color: var(--pink-accent);
-    text-decoration: underline;
-    scale: 1.02;
-}
-
 /* ==========================================================================
    Featured Project Decorative Header
    ========================================================================== */

@@ -48,6 +48,10 @@ h2{
     }
 }
 
+h3{
+    font-family: 'Syne', sans-serif;
+}
+
 img{ 
     object-fit: cover;
     width: 100%;

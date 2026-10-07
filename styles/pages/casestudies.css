@@ -1,333 +1,727 @@
-body{
+/* ==========================================================================
+   1. Base / Typography
+   ========================================================================== */
+
+body,
+.case-study .meta-title {
     color: #4f4f4f;
 }
-.case-study h3{
+
+.case-study h3 {
     font-size: 2rem;
 }
-.case-study h4{
+
+.case-study h4 {
+    margin-bottom: 10px;
+
     font-size: 2rem;
     font-weight: bolder;
-    margin-bottom: 10px;
 }
-section{
-    width: 100%;
+
+.case-content p,
+#prob-solution p {
+    font-size: 18px;
+}
+
+.explained {
+    text-align: center;
+
+    font-size: 20px !important;
+    font-style: italic;
+}
+
+
+/* ==========================================================================
+   2. Shared Layout
+   ========================================================================== */
+
+section {
     display: flex;
-    align-content: center;
     flex-direction: column;
     flex-wrap: wrap;
+    align-content: center;
+
+    width: 100%;
 }
-#content-intro{
-    --angle: 0deg;
-    animation: spin-angle 20s linear infinite;
-    display: flex;
-    flex-wrap: wrap;
-}
-#content-intro h3{
-    font-weight: 200;
-    font-size: clamp(2.7rem, 6.5vw, 7rem);
-    margin: 0px;
-}
+
 .case-intro,
 .case-content,
 .case-heading {
     position: relative;
     align-self: center;
 }
-.case-intro{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-    padding: 10px 0px;
-    align-items: center;
-    padding-top: 30px;
-    width: 100%;
-}
-.case-intro-content{
-    padding: 0px 60px;
-}
-.case-intro-content img{
-    width: 35%;
-}
- #intro-description{
-    font-size: 35px;
-    font-weight: bold;
-    color: rgb(97, 97, 97);
-}
-.flex-container-row, .paragraph, .tools-container{
+
+.flex-container-row,
+.paragraph,
+.tools-container {
     margin-bottom: 120px;
 }
-#prob-solution.flex-container-row{
-    margin-bottom: 0px;
+
+.flex-container-row.no-margin {
+    margin-bottom: 20px;
 }
-.role-snapshot{
+
+#prob-solution.flex-container-row {
+    margin-bottom: 0;
+}
+
+.case-content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+}
+
+.case-content {
+    width: 70%;
+}
+
+#prob-solution {
+    padding: 0 50px;
+}
+
+.center-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.double-up {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 1rem;
+
+    margin-bottom: 40px;
+}
+
+.double-up img {
+    width: 100%;
+    height: auto;
+}
+
+.small-picture {
+    width: clamp(150px, 45%, 500px);
+    max-width: 80%;
+    height: auto;
+}
+
+
+/* ==========================================================================
+   3. Case Intro / Hero
+   ========================================================================== */
+
+.case-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 1rem;
+
+    width: 100%;
+    padding: 30px 0 10px;
+}
+
+.case-intro-content {
+    padding: 0 60px;
+}
+
+.case-intro-content img {
+    width: 35%;
+}
+
+#intro-description {
+    color: rgb(97, 97, 97);
+
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.role-snapshot {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-start;
-    color: rgb(44, 44, 44);
     gap: 20px;
+
+    color: rgb(44, 44, 44);
 }
 
-.role-item{
-    border-radius: 40px;
+.role-item {
     display: flex;
     align-items: center;
     gap: 0.2rem;
+
+    border-radius: 40px;
+
     font-size: 16px;
 }
-.role-item svg{
-  width: 24px;
-  height: 24px;
+
+.role-item svg {
+    width: 24px;
+    height: 24px;
 }
 
-.mockup{
-    object-fit: cover;
+.mockup {
     max-width: 100%;
+    object-fit: cover;
 }
-.case-content-container{
-    width: 100%;
+
+.hero-statement {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-direction: column;
-}
-.case-content{
-    width: 70%;
-}
-.case-content p{
-    font-size: 18px;
-}
-#prob-solution{
-    padding: 0px 50px;
-}
 
-#prob-solution p{
-    font-size: 18px;
-}
-.hero-statement{
-    text-align: center;
-    display: flex;
     width: 100%;
     height: 30vh;
+
+    text-align: center;
+}
+
+.hero-statement h3 {
+    font-size: 6rem;
+}
+
+
+/* ==========================================================================
+   4. Section Headings / Motifs
+   ========================================================================== */
+
+.case-heading {
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-}
-.hero-statement h3{
-     font-size: 6rem;
-}
-.explained{
+
+    width: 100%;
+    min-height: 35vh;
+    margin: 80px 0;
+
+    background-repeat: repeat;
+    background-position: center;
+    background-size: 50px 50px;
+
     text-align: center;
-    font-size: 20px !important;
-    font-style: italic;
+
+    animation: bg-pan 5s linear infinite;
 }
 
-.tools-container{  
-    text-align:center; 
-}
-.tools-used{
-    display:grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap:32px 24px;
-    align-items:start;        
+.case-heading h3 {
+    font-size: 4rem;
+    font-weight: bold;
 }
 
-.tool-card{
-  display:grid;
-  gap:10px;
-  justify-items:center;
-}
-.tool-card__icon{
-    width:140px;               
-    aspect-ratio:1 / 1;        
-    display:grid;
-    place-items:center;
-    border-radius:18px;       
-    /* background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.06); */
-    transition: transform .25s ease;
-}
-.tool-card:hover .tool-card__icon{ 
-    transform: translateY(-4px) scale(1.03); 
-    z-index: 0; 
-}
-.tool-card__icon img{
-    max-width:70%;
-    max-height:70%;
-    object-fit:contain;        
+.case-heading h3 span {
+    font-size: 3rem;
 }
 
-.tool-card p{
-  margin:0;
-  font-size:1rem;
-  line-height:1.2;
-  max-width:140px;
+#content-intro {
+    --angle: 0deg;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    animation: spin-angle 20s linear infinite;
 }
 
+#content-intro h3 {
+    margin: 0;
 
-#explanation{
+    font-size: clamp(2.7rem, 6.5vw, 7rem);
+    font-weight: 200;
+}
+
+#explanation {
     background-image: url('../../../assets/images/projects/backgrounds/question.svg');
     background-repeat: repeat;
 }
-#process{
+
+#process {
     background-image: url('../../../assets/images/projects/backgrounds/plot.svg');
     background-repeat: repeat;
-
 }
-#solution{
+
+#solution {
     background-image: url('../../../assets/images/projects/backgrounds/grid.svg');
     background-repeat: repeat;
 }
-#conclusion{
+
+#conclusion {
     background-image: url('../../../assets/images/projects/backgrounds/starsmotif4.svg');
-    
 }
-#confidential{
+
+#confidential {
     background-image: url('../../../assets/images/projects/backgrounds/confidential.svg');
     background-repeat: repeat;
     background-size: 30px 50px;
 }
-.inspo-board{
-    width: 100%;
-    display: flex;
-    justify-content: center;
-}
-.inspo-board img{
-    object-fit: contain;
-    width: 100%;
+
+.blurb {
+    margin: 50px 0;
 }
 
-/* mobile tune */
-@media (max-width:600px){
-  .tools-used{ gap:20px 14px; }
-    .tool-card__icon{ width:120px; }
-    .tool-card p{ font-size:.95rem; }
-}
 
-.case-heading{
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* ==========================================================================
+   5. Tools
+   ========================================================================== */
+
+.tools-container {
     text-align: center;
-    flex-wrap: wrap;
+}
+
+.tools-used {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    align-items: start;
+    gap: 32px 24px;
+}
+
+.tool-card {
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+}
+
+.tool-card__icon {
+    display: grid;
+    place-items: center;
+
+    width: 140px;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 18px;
+
+    transition: transform 0.25s ease;
+}
+
+.tool-card:hover .tool-card__icon {
+    z-index: 0;
+    transform: translateY(-4px) scale(1.03);
+}
+
+.tool-card__icon img {
+    max-width: 70%;
+    max-height: 70%;
+    object-fit: contain;
+}
+
+.tool-card p {
+    max-width: 140px;
+    margin: 0;
+
+    font-size: 1rem;
+    line-height: 1.2;
+}
+
+
+/* ==========================================================================
+   6. Inspiration Board
+   ========================================================================== */
+
+.inspo-board {
+    display: flex;
+    justify-content: center;
+
     width: 100%;
-    background-repeat: repeat;
-    background-position: center;
-    background-size: 50px 50px;
-    min-height: 35vh;
-    margin: 80px 0px;
-    animation: bg-pan 5s linear infinite;
-    
 }
-.case-heading h3{
-    font-family: 'Fjalla One','Poppins', sans-serif;
-    font-weight: bold;
-    font-size: 4rem;
+
+.inspo-board img {
+    width: 100%;
+    object-fit: contain;
 }
-.case-heading h3 span{
-    font-size: 3rem;
+
+
+/* ==========================================================================
+   7. Research Snapshot
+   ========================================================================== */
+
+.research-snapshot {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    margin-top: 10px;
 }
-.blurb{
-    margin: 50px 0px;
-}
-.double-up{
+
+.research-stat {
     display: flex;
-    justify-content: center;
-    gap: 1rem;
-    flex-wrap: nowrap;
-    margin-bottom: 40px;
+    flex-direction: column;
+    gap: 6px;
+
+    padding: 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.03);
 }
-.double-up img{
-    width: 100%; 
-    height: auto;
+
+.research-number {
+    color: #3B82F6;
+
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
 }
-.small-picture{
-    max-width: 80%; /* never exceed container */
-    width: clamp(150px, 45%, 500px); /* scale between 150px and 500px */
-    height: auto;
+
+.research-stat p {
+    margin: 0;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+
+    opacity: 0.7;
 }
-.center-image{
+
+.research-snapshot-icon {
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
 }
 
-/* Media Queries*/
-@media (max-width: 1000px) {
-    .case-study p{
-        font-size: 16px;
-    }
-    .case-intro {
-        display: flex;    
-        flex-direction: column-reverse;
-        justify-content: center;
-        text-align: center;
-        gap: 0.5rem;
-    }
-    .case-intro-content{
-        padding: 0px;
-    }
-    .role-snapshot{
-        gap: 15px;
-        padding: 0px 10px;
-        justify-content: center;
-    }
-    .role-item{
-        font-size: 12px;
-    }
-    .hero-statement h3{
-        font-size: 3rem;
-    }
-    .case-heading h3{
-        width: 100%;
-        font-size: 2.5rem;
-    }
-    .explained{
-        font-size: 16px !important;
-    }
-    
-    .small-picture{
-        max-width: 150px; /* never exceed container */
-        width: clamp(150px, 45%, 500px); /* scale between 150px and 500px */
-        height: auto;
-    }
-    .flex-container-row{
-        flex-direction: column;
-    }
-}
-@media (max-width: 768px) {
-    .double-up{
-        flex-wrap: wrap;
-    }
-}
-@media (max-width: 400px) {
-    .case-content{
-        width: 100%;
-    }
-    #prob-solution{
-        padding: 0px 10px;
-    }
-    .flex-container-row, .centered-container, .wireframes, .paragraph{
-         padding: 0px 10px;
-    }
-    .rounded{
-        border-radius: 20px !important;
-    }
+.research-snapshot-icon svg {
+    width: 100px;
 
+    transform-origin: center;
+
+    animation: research-arrow-bounce-x 1.4s ease-in-out infinite;
 }
 
-/* Animations */
+
+/* ==========================================================================
+   8. Research Findings
+   ========================================================================== */
+
+.research-findings {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+
+    margin-top: 10px;
+}
+
+.research-finding {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    align-items: start;
+    justify-content: start;
+    gap: 14px;
+
+    padding: 12px 0;
+}
+
+.research-finding > span {
+    letter-spacing: 0.12em;
+    opacity: 0.45;
+}
+
+.research-finding p {
+    margin: 0;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.research-finding-title {
+    color: #3B82F6;
+
+    font-size: 16px;
+}
+
+.research-finding b {
+    display: block;
+
+    margin-bottom: 2px;
+
+    font-weight: 600;
+}
+
+
+/* ==========================================================================
+   9. Research Response
+   ========================================================================== */
+
+.research-response {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    margin-top: 10px;
+}
+
+.research-response > p {
+    margin: 0;
+}
+
+.research-response ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.research-response li {
+    position: relative;
+
+    padding-left: 18px;
+
+    line-height: 1.6;
+}
+
+.research-response li::before {
+    content: "→";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    opacity: 0.5;
+}
+
+.research-response b {
+    font-weight: 600;
+}
+
+
+/* ==========================================================================
+   10. Final Prototype
+   ========================================================================== */
+
+.final-prototype-block {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.final-prototype-header {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.final-prototype-header p {
+    margin: 0;
+}
+
+.final-prototype-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 24px;
+}
+
+.final-prototype-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px 0;
+    line-height: 1.4;
+    font-size: 18px;
+}
+
+.final-prototype-check {
+    flex-shrink: 0;
+    font-weight: 700;
+    line-height: 1;
+
+    opacity: 0.8;
+}
+
+
+/* ==========================================================================
+   11. Animations
+   ========================================================================== */
+
 @property --angle {
-  syntax: '<angle>';
-  inherits: false;
-  initial-value: 0deg;
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: 0deg;
 }
 
 @keyframes bg-pan {
-  0% {
-    background-position: 0 0; /* start position */
-  }
-  100% {
-    background-position: 50px 0; /* how far to slide horizontally */
-  }
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 50px 0;
+    }
 }
+
 @keyframes spin-angle {
-  to { --angle: 360deg; }
+    to {
+        --angle: 360deg;
+    }
+}
+
+@keyframes research-arrow-bounce-x {
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(10px);
+    }
+}
+
+@keyframes research-arrow-bounce-y {
+    0%,
+    100% {
+        transform: rotate(90deg) translateX(0);
+    }
+
+    50% {
+        transform: rotate(90deg) translateX(10px);
+    }
+}
+
+
+/* ==========================================================================
+   12. Responsive
+   ========================================================================== */
+
+/* Tablet / compact desktop */
+@media (max-width: 1000px) {
+
+    .case-study p {
+        font-size: 16px;
+    }
+
+    .case-intro {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        gap: 0.5rem;
+
+        text-align: center;
+    }
+
+    .case-intro-content {
+        padding: 0;
+    }
+
+    .role-snapshot {
+        justify-content: center;
+        gap: 15px;
+
+        padding: 0 10px;
+    }
+
+    .role-item {
+        font-size: 12px;
+    }
+
+    .hero-statement h3 {
+        font-size: 3rem;
+    }
+
+    .case-heading h3 {
+        width: 100%;
+
+        font-size: 2.5rem;
+    }
+
+    .explained {
+        font-size: 16px !important;
+    }
+
+    .small-picture {
+        width: clamp(150px, 45%, 500px);
+        max-width: 150px;
+        height: auto;
+    }
+
+    .flex-container-row {
+        flex-direction: column;
+    }
+
+    .research-snapshot-icon {
+        margin-block: 12px;
+        margin-top: 0;
+    }
+
+    .research-snapshot-icon svg {
+        animation-name: research-arrow-bounce-y;
+    }
+}
+
+
+/* Small tablet */
+@media (max-width: 768px) {
+
+    .double-up {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 700px) {
+
+    .research-snapshot {
+        grid-template-columns: 1fr;
+    }
+
+    .research-number {
+        font-size: 24px;
+    }
+
+    .research-finding {
+        grid-template-columns: 26px 1fr;
+        gap: 10px;
+    }
+
+    .final-prototype-block {
+        padding: 18px;
+    }
+
+    .final-prototype-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Tool cards */
+@media (max-width: 600px) {
+
+    .tools-used {
+        gap: 20px 14px;
+    }
+
+    .tool-card__icon {
+        width: 120px;
+    }
+
+    .tool-card p {
+        font-size: 0.95rem;
+    }
+}
+
+
+/* Very small screens */
+@media (max-width: 400px) {
+
+    .case-content {
+        width: 100%;
+    }
+
+    #prob-solution {
+        padding: 0 10px;
+    }
+
+    .flex-container-row,
+    .centered-container,
+    .wireframes,
+    .paragraph {
+        padding: 0 10px;
+    }
+
+    .rounded {
+        border-radius: 20px !important;
+    }
 }
