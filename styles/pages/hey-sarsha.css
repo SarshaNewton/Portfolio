@@ -220,7 +220,7 @@
         14px;
 
     font-size:
-        clamp(56px, 8vw, 120px);
+        clamp(56px, 8vw, 90px);
 
     line-height: 0.88;
 
@@ -631,6 +631,9 @@
 /* ==========================================================================
    SOCIAL CARDS
    ========================================================================== */
+#social-reconnaissance {
+    margin-bottom: 60px;
+}
 
 #contact-info-logo-container {
     display: grid;
@@ -878,7 +881,7 @@
 
     .tech-record-title {
         font-size:
-            clamp(55px, 17vw, 90px);
+            clamp(55px, 17vw, 60px);
     }
 
     .mini-sarsha-module {

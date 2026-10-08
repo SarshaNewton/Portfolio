@@ -10,7 +10,7 @@ if (!token) {
     tokenContent.style.display = 'none';
 
     fileStatuses.forEach(status => {
-        status.textContent = 'File Status: Token Locked';
+        status.textContent = 'FILE STATUS: TOKEN LOCKED';
     });
 
 } else {
@@ -18,7 +18,7 @@ if (!token) {
     tokenContent.style.display = '';
 
     fileStatuses.forEach(status => {
-        status.textContent = 'File Status: Token Unlocked';
+        status.textContent = 'FILE STATUS: TOKEN UNLOCKED';
     });
 
     // Full token: MS-001
