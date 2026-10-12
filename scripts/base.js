@@ -1,6 +1,7 @@
 import './navigation/cursor.js';
 import { initMobileNav } from './navigation/mobile-nav.js';
 import { initImageInspector } from './ui/zoom-inspector.js';
+import { initPointerParallax } from './ui/pointer-parallax.js';
 
 // Home Functionality //
 import { initJumpToProjects } from './navigation/jump-to-projects.js';
@@ -31,6 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
     initSectionLock();
     initExpandableRecord();
     initSideNav();
+    initPointerParallax();
 });
 
 if (!window.__sarshaConsoleInitialized) {

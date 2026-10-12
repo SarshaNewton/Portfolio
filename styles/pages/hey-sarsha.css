@@ -326,28 +326,6 @@
             rgba(0, 0, 0, 0.35)
         );
 
-    animation:
-        miniFloat
-        5s
-        ease-in-out
-        infinite;
-}
-
-@keyframes miniFloat {
-
-    0%,
-    100% {
-        transform:
-            translateY(0)
-            rotate(-1deg);
-    }
-
-    50% {
-        transform:
-            translateY(-9px)
-            rotate(1deg);
-    }
-
 }
 
 .scan-line {

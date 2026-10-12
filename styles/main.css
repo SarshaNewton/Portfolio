@@ -8,6 +8,8 @@
 @import url("./components/navigation/main-navigation.css");
 @import url("./components/navigation/side-navigation.css");
 
+@import url("./components/parallax-image.css");
+
 @import url("./components/holo-card.css");
 @import url("./components/holo-target.css");
 @import url("./components/modern-card.css");

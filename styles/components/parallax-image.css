@@ -1,0 +1,23 @@
+
+.parallax-image {
+    position: relative;
+    animation: parallaxFloat 5s ease-in-out infinite;
+    transition: transform 0.15s ease-out;
+}
+
+@keyframes parallaxFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .parallax-image {
+        animation: none;
+        transition: none;
+    }
+}
