@@ -107,6 +107,9 @@
   opacity: 0.9;
 }
 
+.research-number {
+    color: #3B82F6;
+}
 /* Responsive: stack to one column, rotate arrows downward */
 @media (max-width: 900px) {
   .logo-grid {

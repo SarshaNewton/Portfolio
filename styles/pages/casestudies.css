@@ -108,7 +108,32 @@ section {
     height: auto;
 }
 
+.flex-item .image-hugger {
+    width: 80%;
+    max-width: 100%;
+    line-height: 0;
+}
 
+.flex-item .image-hugger img, .flex-item .image-hugger video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+/* Matching image containers */
+.equal-height-images .image-hugger {
+    width: 100%;
+    height: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.equal-height-images .flex-item .image-hugger img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
 /* ==========================================================================
    3. Case Intro / Hero
    ========================================================================== */
@@ -208,7 +233,7 @@ section {
 
 .case-heading h3 {
     font-size: 4rem;
-    font-weight: bold;
+    font-weight: 600;
 }
 
 .case-heading h3 span {
@@ -228,7 +253,7 @@ section {
     margin: 0;
 
     font-size: clamp(2.7rem, 6.5vw, 7rem);
-    font-weight: 200;
+    font-weight: 600;
 }
 
 #explanation {
@@ -355,9 +380,8 @@ section {
 }
 
 .research-number {
-    color: #3B82F6;
 
-    font-size: 28px;
+    font-size: 38px;
     font-weight: 700;
     line-height: 1;
     letter-spacing: -0.02em;
@@ -531,7 +555,6 @@ section {
     opacity: 0.8;
 }
 
-
 /* ==========================================================================
    11. Animations
    ========================================================================== */
@@ -647,6 +670,9 @@ section {
 
     .research-snapshot-icon svg {
         animation-name: research-arrow-bounce-y;
+    }
+    .flex-item .image-hugger {
+        width: 100%;
     }
 }
 

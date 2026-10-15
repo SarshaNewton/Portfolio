@@ -92,6 +92,17 @@ body::-webkit-scrollbar {
     padding-bottom: 20px;
     min-height: 100dvh;
 }
+.equal-height-images {
+    align-items: center;
+}
+
+.equal-height-images .flex-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
 .flex-container-row{
     display: flex;
     gap: 2rem;
