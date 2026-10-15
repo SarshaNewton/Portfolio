@@ -10,6 +10,8 @@
         <link rel="stylesheet" href="../../styles/pages/casestudies.css">
         <link rel="stylesheet" href="../../styles/pages/sarshas-lab/mini-sarsha.css">
         <link rel="stylesheet" href="../../styles/utilities/case-study-carousel.css">
+
+        <link rel="preload" as="image" href="../../assets/images/projects/sarshas-lab/mini-sarsha/mini-sarsha-design.webp" fetchpriority="high">
     </head>
     <body id="mini-sarsha" class="case-study">
         
@@ -44,7 +46,7 @@
             </div>
         </aside>
 
-        <div id="slide-container">
+        <main id="slide-container">
             <div class="click-collector" hidden></div>
             
             <div class="case-intro" id="mini-sarsha-intro">
@@ -262,8 +264,10 @@
                                     <p>The final result was a bit... handmade, but she worked! I had a photo-shoot with Mini-Sarsha to get some mockup shots and made a super cute wristlet so she could be worn on my wrist or dangle from my bag.</p>
                             <div class="flex-container-row equal-height-images">
                                 <div class="flex-item">
-                                    <div class="border-angular border-black image-hugger gif-hugger">
-                                        <img src="../../assets/images/projects/sarshas-lab/mini-sarsha/behind-the-scenes.gif" alt="Behind the Scenes"/>
+                                    <div class="border-angular border-black image-hugger">
+                                        <video autoplay muted loop playsinline preload="auto">
+                                            <source src="../../assets/videos/projects/sarshas-lab/mini-sarsha/behind-the-scenes.webm" type="video/webm" />
+                                        </video>
                                     </div>
                                 </div>
                                 <div class="flex-item">
@@ -347,10 +351,7 @@
                     </div>
                 </section>
             </div>
-
-            
-            
-        </div>
+        </main>
 
         <div class="image-inspector">
             <div class="image-inspector-header">
