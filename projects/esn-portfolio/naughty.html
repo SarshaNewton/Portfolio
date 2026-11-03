@@ -5,40 +5,21 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Naughty Design Spotlight</title>
         <meta name="description" content="Design Spotlight highlighting the digitalization of the ESN Timisoara mascot, Naughty!">
-        <link rel="icon" type="image/x-icon" href="../assets/icons/logo.ico">
-        <link rel="stylesheet" href="../styles/main.css">
-        <link rel="stylesheet" href="../styles/pages/casestudies.css">
-        <link rel="stylesheet" href="../styles/pages/case-studies/naughty.css">
-        <link rel="stylesheet" href="../styles/utilities/case-study-carousel.css">
-        <noscript><link rel="stylesheet" href="../styles/utilities/case-study-carousel.css"></noscript>
-        <link rel="preload" href="../fonts/Backso.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="../../assets/icons/logo.ico">
+        <link rel="stylesheet" href="../../styles/main.css">
+        <link rel="stylesheet" href="../../styles/pages/casestudies.css">
+        <link rel="stylesheet" href="../../styles/pages/case-studies/esn-portfolio.css">
+        <link rel="stylesheet" href="../../styles/utilities/case-study-carousel.css">
+        <noscript><link rel="stylesheet" href="../../styles/utilities/case-study-carousel.css"></noscript>
     </head>
 
     <body id="naughty" class="case-study">
-        <canvas id="starCanvas"
-            style="position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
-        </canvas>
-        
-        <!-- Fullscreen rocket video overlay -->
-        <video id="rocketVideo"
-            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:99999; background:transparent;"
-            playsinline
-            muted>
-            <!-- Main (transparent) -->
-            <source src="../assets/videos/backgrounds/rocketlaunch.webm" type="video/webm">
-            <!-- Fallback (Safari, no alpha) -->
-                    </video>
-        
-        <!-- Go Back -->
+         <!-- Go Back -->
         <div id="menu">
             <button id="menu-button" aria-haspopup="dialog" aria-controls="side-nav" aria-expanded="false">
                 <picture>
-                    <source srcset="../assets/images/logos/avatar.webp" type="image/webp">
-                    <source srcset="../assets/images/logos/avatar.webp" type="image/png">
-                    <img src="../assets/images/logos/avatar.webp" alt="Open menu"/>
+                    <source srcset="../../assets/images/logos/avatar.webp" type="image/webp">
+                    <img src="../../assets/images/logos/avatar.webp" alt="Open menu"/>
                 </picture>
             </button>
         </div>
@@ -54,16 +35,16 @@
                     </button>
                 </div>
                 <div id="panel-inner">
-                    <a class="side-nav-item" href="../index.html?section=all-projects"><p>Projects</p></a>
-                    <a class="side-nav-item" href="../about.html"><p>About</p></a>
+                    <a class="side-nav-item" href="../../index.html?section=all-projects">Projects</a>
+                    <a class="side-nav-item" href="../../about.html">About</a>
                 </div>
                 <!-- Background inside panel -->
                 <div >
-                    <video class="video-background" autoplay muted loop playsinline preload="none" poster="../assets/images/backgrounds/movingstars-poster.webp">
-                        <source src="../assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
+                    <video class="video-background" autoplay muted loop playsinline preload="none" poster="../../assets/images/backgrounds/movingstars-poster.webp">
+                        <source src="../../assets/videos/backgrounds/movingstars.mp4" type="video/mp4" />
                     </video>
                     <div class="gradient"></div>
-                    <link rel="preload" as="image" href="../assets/images/backgrounds/movingstars-poster.webp">
+                    <link rel="preload" as="image" href="../../assets/images/backgrounds/movingstars-poster.webp">
                 </div>
             </div>
         </aside>
@@ -73,8 +54,8 @@
             
             <div class="case-intro" id="naughty-intro">
                 <div class="case-intro-content">
-                    <img id="intro-logo" src="../assets/images/projects/naughty/logo-esn.webp" alt="ESN logo"/>
-                    <p id="intro-description">ESN Timisoara Mascot Design</p>
+                    <img id="intro-logo" src="../../assets/images/projects/esn-portfolio/logo-esn.webp" alt="ESN logo"/>
+                    <h1 id="intro-description">ESN Timisoara Mascot Design</h1>
                     <div class ="role-snapshot">
                         <div class = "role-item">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
@@ -104,8 +85,8 @@
                 </div>
                 <div class="intro-image">
                     <picture>
-                        <source srcset="../assets/images/projects/naughty/mockup-naughty.webp" type="image/webp">
-                        <img class="mockup" src="../assets/images/projects/naughty/mockup-naughty.webp" alt="Naughty mockup"/>
+                        <source srcset="../../assets/images/projects/esn-portfolio/mockup-naughty.webp" type="image/webp">
+                        <img class="mockup" src="../../assets/images/projects/esn-portfolio/mockup-naughty.webp" alt="Naughty mockup"/>
                     </picture>
                 </div>
             </div>
@@ -129,8 +110,8 @@
                     <div class="flex-container-row align-items-centered">
                         <div class="flex-item">
                             <picture>
-                                <source srcset="../assets/images/projects/naughty/naughty-plush-outside.webp" type="image/webp">
-                                <img class="rounded" src="../assets/images/projects/naughty/naughty-plush-outside.webp" alt="Naughty Outside"/>
+                                <source srcset="../../assets/images/projects/esn-portfolio/naughty-plush-outside.webp" type="image/webp">
+                                <img class="rounded" src="../../assets/images/projects/esn-portfolio/naughty-plush-outside.webp" alt="Naughty Outside"/>
                             </picture>
                         </div>
                         <div class="flex-item">
@@ -141,7 +122,7 @@
                 </div>
                 <!-- The process -->
                 <div class="case-heading" id="process">
-                    <h3>THE PROCESS: <br/><span>Inspiration, Ideation, Design</span></h3>
+                    <h2>THE PROCESS: <br/><span>Inspiration, Ideation, Design</span></h2>
                 </div>
 
                 <div class="case-content">
@@ -152,8 +133,8 @@
                             <div class="tool-card">
                                 <div class="tool-card__icon">
                                     <picture>
-                                        <source srcset="../assets/icons/tools/pennpaper/pennpaper-sky-blue.webp" type="image/webp">
-                                        <img src="../assets/icons/tools/pennpaper/pennpaper-sky-blue.webp" alt="Pen and Paper" loading="lazy" decoding="async">
+                                        <source srcset="../../assets/icons/tools/pennpaper/pennpaper-sky-blue.webp" type="image/webp">
+                                        <img src="../../assets/icons/tools/pennpaper/pennpaper-sky-blue.webp" alt="Pen and Paper" loading="lazy" decoding="async">
                                     </picture>
                                     
                                 </div>
@@ -163,8 +144,8 @@
                             <div class="tool-card tool-card--illustrator">
                                 <div class="tool-card__icon">
                                     <picture>
-                                        <source srcset="../assets/icons/tools/illustrator/illustrator-sky-blue.webp" type="image/webp">
-                                        <img src="../assets/icons/tools/illustrator/illustrator-sky-blue.webp" alt="Illustrator Icon" loading="lazy" decoding="async">
+                                        <source srcset="../../assets/icons/tools/illustrator/illustrator-sky-blue.webp" type="image/webp">
+                                        <img src="../../assets/icons/tools/illustrator/illustrator-sky-blue.webp" alt="Illustrator Icon" loading="lazy" decoding="async">
                                     </picture>
                                 </div>
                                 <p>Illustrator</p>
@@ -173,8 +154,8 @@
                             <div class="tool-card tool-card--figma">
                                 <div class="tool-card__icon">
                                     <picture>
-                                        <source srcset="../assets/icons/tools/figma/figma-sky-blue.webp" type="image/png">
-                                        <img src="../assets/icons/tools/figma/figma-sky-blue.webp" alt="Figma Icon" loading="lazy" decoding="async">
+                                        <source srcset="../../assets/icons/tools/figma/figma-sky-blue.webp" type="image/png">
+                                        <img src="../../assets/icons/tools/figma/figma-sky-blue.webp" alt="Figma Icon" loading="lazy" decoding="async">
                                     </picture>
                                 </div>
                                 <p>Figma</p>
@@ -186,8 +167,8 @@
                     <!-- Naughty Design Process -->
                     <div class="inspo-board">
                         <picture>
-                            <source srcset="../assets/images/projects/naughty/inspoboard.webp" type="image/webp">
-                            <img class="zoomable" src="../assets/images/projects/naughty/inspoboard.webp" alt="The Inspiration Board" loading="lazy" decoding="async"/>
+                            <source srcset="../../assets/images/projects/esn-portfolio/inspoboard.webp" type="image/webp">
+                            <img class="zoomable" src="../../assets/images/projects/esn-portfolio/inspoboard.webp" alt="The Inspiration Board" loading="lazy" decoding="async"/>
                         </picture>
                     </div>
 
@@ -209,8 +190,8 @@
                         </div>
                         <div class="flex-item center-image">
                             <picture>
-                                <source srcset="../assets/images/projects/naughty/sketches.webp" type="image/webp">
-                                <img class="eighty" src="../assets/images/projects/naughty/sketches.webp" alt="Naughty Sketches" loading="lazy" decoding="async"/>
+                                <source srcset="../../assets/images/projects/esn-portfolio/sketches.webp" type="image/webp">
+                                <img class="eighty" src="../../assets/images/projects/esn-portfolio/sketches.webp" alt="Naughty Sketches" loading="lazy" decoding="async"/>
                             </picture>
                         </div>
                     </div>
@@ -218,8 +199,8 @@
                     <div class="flex-container-row align-items-centered right">
                         <div class="flex-item">
                             <picture>
-                                <source srcset="../assets/images/projects/naughty/naughty-unrendered.webp" type="image/webp">
-                                <img class="rounded" src="../assets/images/projects/naughty/naughty-unrendered.webp" alt="Naughty Sketches" loading="lazy" decoding="async"/>
+                                <source srcset="../../assets/images/projects/esn-portfolio/naughty-unrendered.webp" type="image/webp">
+                                <img class="rounded" src="../../assets/images/projects/esn-portfolio/naughty-unrendered.webp" alt="Naughty Sketches" loading="lazy" decoding="async"/>
                             </picture>
                         </div>
                         <div class="flex-item">
@@ -236,11 +217,11 @@
                 </div>
 
                 <div class="case-heading" id="content-intro">
-                    <h3>HERE'S NAUGHTY!</h3>
+                    <h2>HERE'S NAUGHTY!</h2>
                 </div>
 
                 <div class="case-content" id="tada-naughty">
-                    <img class="zoomable" src="../assets/images/projects/naughty/naughty-fabulous.webp" alt="Happy Naughty Pose" loading="lazy" decoding="async"/>
+                    <img class="zoomable" src="../../assets/images/projects/esn-portfolio/naughty-fabulous.webp" alt="Happy Naughty Pose" loading="lazy" decoding="async"/>
                 </div>
 
                 <div class="case-study-carousel-container">
@@ -249,62 +230,62 @@
                         <div class="case-study-carousel-track">
                             <div class="case-study-carousel-slide">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-normal.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-normal.webp" class="zoomable" alt="Normal Naughty Pose" loading="lazy" decoding="async">
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-normal.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-normal.webp" class="zoomable" alt="Normal Naughty Pose" loading="lazy" decoding="async">
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-point-left.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-point-left.webp" class="zoomable" alt="Left Pointing Naughty Pose" loading="lazy" decoding="async"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-point-left.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-point-left.webp" class="zoomable" alt="Left Pointing Naughty Pose" loading="lazy" decoding="async"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-pointing-right.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-pointing-right.webp" class="zoomable" alt="Right Pointing Naughty Pose" loading="lazy" decoding="async"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-pointing-right.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-pointing-right.webp" class="zoomable" alt="Right Pointing Naughty Pose" loading="lazy" decoding="async"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-mewing.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-mewing.webp" class="zoomable" alt="Confident Naughty Pose"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-mewing.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-mewing.webp" class="zoomable" alt="Confident Naughty Pose"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide case-study-carousel-slide--narrow">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-regular.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-regular.webp" class="zoomable" alt="Normal Naughty Face"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-regular.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-regular.webp" class="zoomable" alt="Normal Naughty Face"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide case-study-carousel-slide--narrow">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-pleased.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-pleased.webp" class="zoomable" alt="Pleased Naughty Face"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-pleased.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-pleased.webp" class="zoomable" alt="Pleased Naughty Face"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide case-study-carousel-slide--narrow">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-star-eyes.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-star-eyes.webp" class="zoomable" alt="Starry Eyed Naughty Face"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-star-eyes.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-star-eyes.webp" class="zoomable" alt="Starry Eyed Naughty Face"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide case-study-carousel-slide--narrow">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-confused.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-confused.webp" class="zoomable" alt="Confused Naughty Face"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-confused.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-confused.webp" class="zoomable" alt="Confused Naughty Face"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide case-study-carousel-slide--narrow">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-crying.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-crying.webp" class="zoomable" alt="Crying Naughty Face"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-crying.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-crying.webp" class="zoomable" alt="Crying Naughty Face"/>
                                 </picture>
                             </div>
                             <div class="case-study-carousel-slide case-study-carousel-slide--narrow">
                                 <picture>
-                                    <source srcset="../assets/images/projects/naughty/naughty-chad.webp" type="image/webp">
-                                    <img src="../assets/images/projects/naughty/naughty-chad.webp" class="zoomable" alt="Confident Naughty Face"/>
+                                    <source srcset="../../assets/images/projects/esn-portfolio/naughty-chad.webp" type="image/webp">
+                                    <img src="../../assets/images/projects/esn-portfolio/naughty-chad.webp" class="zoomable" alt="Confident Naughty Face"/>
                                 </picture>
                             </div>
                         </div>
@@ -313,13 +294,79 @@
                 </div>
 
                 <div class="case-heading" id="conclusion">
-                        <h3>THE CONCLUSION: <br/><span>Outcomes and Next Steps</span></h3>
+                        <h2>THE CONCLUSION: <br/><span>Outcomes and Next Steps</span></h2>
                 </div>
 
                 <div class="case-content">
                     <div class="paragraph">
                         <h3>Outcomes</h3>
                         <p>Naughty will soon be featured across all our informational materials, with plans to expand his presence into promotional items such as collectible pins for volunteers</p>
+                        <section id="work-in-action">
+                            <div class="evidence-header">
+                                <h4>Design in Action</h4>
+                                <p>
+                                    A selection of some of the current materials Naughty has been featured in!
+                                </p>
+                            </div>
+
+                            <div class="evidence-grid">
+                                <!-- INSTAGRAM: ESN TIMISOARA -->
+                                <article class="evidence-card">
+                                    <div class="instagram-embed-wrapper">
+                                        <blockquote
+                                            class="instagram-media"
+                                            data-instgrm-permalink="https://www.instagram.com/p/DVZDmrnDCNS/"
+                                            data-instgrm-version="14">
+                                        </blockquote>
+                                    </div>
+
+                                    <div class="evidence-card-text">
+                                        <h5>Recruitment Post</h5>
+                                        <p>
+                                            Naughty featured in ESN Timișoara's recruitement post for the second recruitment cycle of the 2025/2026 mandate.
+                                        </p>
+                                    </div>
+                                </article>
+
+                                <!-- INSTAGRAM: BANELLO -->
+                                <article class="evidence-card">
+                                    <div class="instagram-embed-wrapper">
+                                        <blockquote
+                                            class="instagram-media"
+                                            data-instgrm-permalink="https://www.instagram.com/p/DdUTf-bjawp/"
+                                            data-instgrm-version="14">
+                                        </blockquote>
+                                    </div>
+
+                                    <div class="evidence-card-text">
+                                        <h5>Naughty Merch</h5>
+                                        <p>
+                                            Naughty was featured on merchandise created for ESN Romania's National General Assembly, bringing his digital form physical.
+                                        </p>
+                                    </div>
+                                </article>
+
+                                <!-- CANVA PRESENTATION -->
+                                <article class="evidence-card evidence-card-wide">
+                                    <div class="canva-embed-wrapper">
+                                        <iframe
+                                            loading="lazy"
+                                            src="https://www.canva.com/design/DAGzPobn5A4/tc4VD2T_FkrOVII5AGKgwQ/view?embed"
+                                            title="ESN Timișoara Promotional Materials"
+                                            allow="fullscreen"
+                                            allowfullscreen>
+                                        </iframe>
+                                    </div>
+
+                                    <div class="evidence-card-text">
+                                        <h5>Digital Informational Materials</h5>
+                                        <p>
+                                           Naughty starred as the main character in ESN Timișoara’s Event Department Guide, showing new volunteers how to organize an event.
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
 
                         <h3>Next Steps</h3>
                         <p>Next, I plan to expand Naughty's digital wardrobe with seasonal looks (Christmas, New Years, Easter, etc.) to support PR campaigns year-round. With both digital and physical applications, Naughty is now a versatile brand asset.
@@ -358,7 +405,8 @@
         <!-- =========================================================
             SCRIPTS
             ========================================================= -->
-        <script type="module" src="../scripts/base.js"></script>
+        <script type="module" src="../../scripts/base.js"></script>
+        <script async src="https://www.instagram.com/embed.js"></script>
         <!-- Cloudflare Web Analytics -->
             <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6c74e041bfc04f54a3bc74009003e0b1"}'></script>
         <!-- End Cloudflare Web Analytics -->

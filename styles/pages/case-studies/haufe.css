@@ -65,7 +65,7 @@
 #haufe #content-intro{
     background: linear-gradient(var(--angle), #D2FF5A, #789B1A);
 }
-#haufe #content-intro h3{
+#haufe #content-intro h2{
   color: white;
 }
 
@@ -97,4 +97,12 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .rotor:hover { animation: none; }
+}
+@media (max-width: 1000px) {
+    #haufe .flex-item-graphic img:hover{
+        animation: none;
+    }
+    #haufe .flex-container-row{
+        flex-direction: row;
+    }
 }

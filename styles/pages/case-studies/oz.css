@@ -1,7 +1,7 @@
 /* Oz Specific Styles */
-#oz h2{
+/* #oz h2{
     color: #7CA3FF;
-}
+} */
 /* #oz{
     background-color: #FFFAED;
 } */
@@ -33,7 +33,7 @@
 #oz .case-intro-content picture{
     justify-content: flex-start;
 }
-#oz #content-intro h3{
+#oz #content-intro h2{
   font-family: "Magical Neverland";
   color: white;
 }

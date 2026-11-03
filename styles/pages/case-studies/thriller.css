@@ -64,7 +64,7 @@
 #thriller #content-intro{
     background: linear-gradient(var(--angle), #F3BA29, #EA313F);
 }
-#thriller #content-intro h3{
+#thriller #content-intro h2{
   font-family: "Eras ITC", "Eras Medium ITC",  sans-serif ;
   font-weight: 500;
   color: white;

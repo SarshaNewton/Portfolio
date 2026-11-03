@@ -1,0 +1,266 @@
+/* ==========================================================================
+   ESN PORTFOLIO AND NAUGHTY STYLES
+   ========================================================================== */
+#esn-portfolio #slide-container, #naughty #slide-container{
+    background-color: #E2F6FF;
+    color: #313131;
+}
+#naughty-intro, #esn-portfolio-intro{
+    background: linear-gradient(to top, #E2F6FF, #FFFFFF);
+    background-repeat: no-repeat;
+    background-position: top center;
+    padding-top: 0px;
+}
+
+#naughty-intro{
+    background-image: 
+        url('../../../assets/images/projects/esn-portfolio/design-naughty.webp'),
+        linear-gradient(to top, #E2F6FF, #FFFFFF);
+        background-size: contain;
+}
+
+#esn-portfolio-intro{
+    background-image: 
+        url('../../../assets/images/projects/esn-portfolio/design-esn-portfolio.webp'),
+        linear-gradient(to top, #E2F6FF, #FFFFFF);
+        background-size: contain;
+}
+
+/* ==========================================================================
+    ESN PORTFOLIO SPECIFIC STYLES
+   ========================================================================== */
+#esn-portfolio .role-snapshot{
+    color: rgb(4, 79, 112)
+}
+#esn-portfolio h4{
+    font-size: 1 rem;
+}
+#preamble{
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px clamp(16px, 4vw, 48px);
+}
+#media-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px clamp(16px, 4vw, 48px);
+    box-sizing: border-box;
+}
+
+/* Each project card */
+#media-container > div {
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.035);
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+#media-container > div:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-4px);
+}
+
+/* Make links behave as full-height cards */
+#naughty-wrapper > a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Consistent media sizing */
+#naughty-wrapper img,
+#survival-guide-wrapper iframe,
+#competisoara-video-wrapper,
+#presentation-wrapper > div:first-child {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    border: 0;
+    border-radius: 0;
+    margin: 0;
+    box-shadow: none;
+}
+
+/* Naughty thumbnail */
+#naughty-wrapper img {
+    object-fit: cover;
+}
+
+/* Flipbook */
+#survival-guide-wrapper iframe {
+    min-height: 0;
+}
+
+/* CompetiSoara video */
+#competisoara-video-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #080b15;
+}
+
+#competisoara-video-wrapper video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Canva presentation wrapper */
+#presentation-wrapper > div:first-child {
+    position: relative;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+#presentation-wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Project descriptions */
+#media-container .project-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px 24px 26px;
+    flex: 1;
+}
+
+#media-container .project-card-text h2 {
+    margin: 0;
+    font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+#media-container .project-card-text p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    opacity: 0.75;
+}
+#media-container .project-card-text .record-tags {
+    margin-top: 0;
+}
+#media-container .project-card-text .record-tags span {
+    background-color: rgba(8, 117, 150, 0.1);
+    border-color: rgba(8, 117, 150, 0.116);
+}
+/* Tablet */
+@media (max-width: 800px) {
+    #media-container {
+        gap: 22px;
+        padding: 16px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    #media-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    #media-container .project-card-text {
+        padding: 20px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    #media-container > div {
+        transition: none;
+    }
+}
+
+/* ==========================================================================
+   NAUGHTY SPECIFIC STYLES
+   ========================================================================== */
+#intro-logo{
+    width: 70%;
+    height: auto;
+}
+#naughty .role-snapshot{
+    color: rgb(8, 117, 150);
+}
+#naughty #intro-description{
+    color: #313131;
+}
+@media (max-width: 1000px) {
+    #naughty .role-snapshot{
+    justify-content: center;
+}
+}
+#naughty .intro-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+#naughty .mockup{
+    max-width: 40%;
+}
+#naughty .tools-container{
+    margin-bottom: 60px;
+}
+@media (max-width: 1000px) {
+    #naughty-intro{
+        max-width: 100%;
+    }
+    #naughty .mockup{
+        max-width: 100%;
+    }
+}
+#naughty #content-intro{
+    background: linear-gradient(var(--angle), #5EC4EF, #249fd4);
+}
+#naughty #content-intro h2{
+  color: white;
+  font-weight: bold;
+}
+#naughty .inspo-board img{
+    max-width: 80%;
+    height: auto;
+}
+@media (max-width: 1000px) {
+    #naughty .inspo-board img{
+        max-width: 100%;
+    }
+}
+#tada-naughty{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#tada-naughty img{
+  max-width:50%;
+  height: auto;
+}
+@media (max-width: 1000px) {
+    #tada-naughty img{
+        max-width: 100%;
+    }
+}
+#naughty .flex-container-row, #thriller .centered-container{
+    margin-bottom: 150px;
+}
+

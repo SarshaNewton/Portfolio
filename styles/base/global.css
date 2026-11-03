@@ -102,7 +102,11 @@ body::-webkit-scrollbar {
     align-items: center;
 }
 
-
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(300px, 1fr));
+    width: 100%;
+}
 .flex-container-row{
     display: flex;
     gap: 2rem;
