@@ -164,6 +164,43 @@
     background-color: rgba(8, 117, 150, 0.1);
     border-color: rgba(8, 117, 150, 0.116);
 }
+
+
+/* PROMOTIONAL & WEB GRAPHICS*/
+
+#promotional-graphics {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Full-width Canva presentation */
+#promotional-graphics .presentation-embed {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    background: #e7edf2;
+}
+
+/* Canva iframe */
+#promotional-graphics .presentation-embed iframe {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Description */
+#promotional-graphics .project-card-text {
+    padding: 24px 30px 30px;
+}
+
 /* Tablet */
 @media (max-width: 800px) {
     #media-container {
@@ -180,6 +217,14 @@
     }
 
     #media-container .project-card-text {
+        padding: 20px;
+    }
+
+    #promotional-graphics {
+        grid-column: 1 / -1;
+    }
+
+    #promotional-graphics .project-card-text {
         padding: 20px;
     }
 }
