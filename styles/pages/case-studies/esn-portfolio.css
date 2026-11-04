@@ -219,15 +219,15 @@
         padding: 20px;
     }
 
-    #promotional-graphics {
+    #promotional-graphics-wrapper {
         grid-column: 1 / -1;
     }
 
-    #promotional-graphics .project-card-text {
+    #promotional-graphics-wrapper .project-card-text {
         padding: 20px;
     }
 
-     #promotional-graphics .presentation-embed {
+     #promotional-graphics-wrapper .presentation-embed {
         aspect-ratio: 16 / 9;
         width: 100%;
         overflow: hidden;
@@ -235,7 +235,7 @@
         background: transparent;
     }
 
-    #promotional-graphics .presentation-embed iframe {
+    #promotional-graphics-wrapper .presentation-embed iframe {
         display: block;
         width: 100%;
         height: 100%;
