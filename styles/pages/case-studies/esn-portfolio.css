@@ -168,14 +168,14 @@
 
 /* PROMOTIONAL & WEB GRAPHICS*/
 
-#promotional-graphics {
+#promotional-graphics-wrapper {
     grid-column: 1 / -1;
     width: 100%;
     min-width: 0;
 }
 
 /* Full-width Canva presentation */
-#promotional-graphics .presentation-embed {
+#promotional-graphics-wrapper .presentation-embed {
     position: relative;
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -183,11 +183,10 @@
     padding: 0;
     margin: 0;
     overflow: hidden;
-    background: #e7edf2;
 }
 
 /* Canva iframe */
-#promotional-graphics .presentation-embed iframe {
+#promotional-graphics-wrapper .presentation-embed iframe {
     position: absolute;
     inset: 0;
     display: block;
@@ -226,6 +225,23 @@
 
     #promotional-graphics .project-card-text {
         padding: 20px;
+    }
+
+     #promotional-graphics .presentation-embed {
+        aspect-ratio: 16 / 9;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 14px 14px 0 0;
+        background: transparent;
+    }
+
+    #promotional-graphics .presentation-embed iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: none;
+        margin: 0;
+        padding: 0;
     }
 }
 
